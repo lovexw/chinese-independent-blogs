@@ -1,11 +1,11 @@
 # 沉睡博客清单（确认 2 年以上未更新）
 
-> 由 `scripts/stale-report.mjs` 于 2026-11-29 生成，每周自动更新。
-> 判定标准：该博客 RSS 中最新一篇文章的时间早于 2024-11-29（距今 2 年前）。
+> 由 `scripts/stale-report.mjs` 于 2026-12-06 生成，每周自动更新。
+> 判定标准：该博客 RSS 中最新一篇文章的时间早于 2024-12-06（距今 2 年前）。
 > 这份清单**不会自动删除**，是否剔除由维护者酌情决定；确认要删的，直接删除 `blogs-original.csv` 对应行即可。
-> 另有 147 个博客没有 RSS 或 feed 中无时间，无法判定更新时间（未列入本清单，站点中显示“更新时间未知”并排在沉睡博客之后）。
+> 另有 150 个博客没有 RSS 或 feed 中无时间，无法判定更新时间（未列入本清单，站点中显示“更新时间未知”并排在沉睡博客之后）。
 
-共 190 个（站点中已自动降低排序优先级并标注 💤）。
+共 192 个（站点中已自动降低排序优先级并标注 💤）。
 
 ## 2016 年
 
@@ -37,7 +37,6 @@
 - [ ] [CRIMX Blog](https://blog.crimx.com/) — 最后更新 2020-07-14 ｜ RSS: https://blog.crimx.com/rss.xml
 - [ ] [夕泥](https://dnspod.qcloud.com/static/webblock.html?d=xinies.cn) — 最后更新 2020-07-20
 - [ ] [MouT.me](https://mout.me) — 最后更新 2020-07-24 ｜ RSS: https://ghost.mout.me/rss/
-- [ ] [crblog](https://blog.cal1.cn/) — 最后更新 2020-08-05 ｜ RSS: https://blog.cal1.cn/atom.xml
 - [ ] [not LSD](https://notlsd.github.io) — 最后更新 2020-09-01 ｜ RSS: https://notlsd.github.io/atom.xml
 - [ ] [爱写代码的小书童](https://zofun.github.io/) — 最后更新 2020-09-10 ｜ RSS: https://zofun.github.io/atom.xml
 - [ ] [挥舞思绪的博客](https://asazero.blogspot.com/) — 最后更新 2020-09-23 ｜ RSS: https://asazero.blogspot.com/feeds/posts/default
@@ -100,8 +99,10 @@
 ## 2023 年
 
 - [ ] [Livid](https://livid.v2ex.com/) — 最后更新 2023-01-03 ｜ RSS: https://livid.v2ex.com/feed.xml
+- [ ] [橘子味的心](https://www.52xml.cn/) — 最后更新 2023-01-04 ｜ RSS: https://www.52xml.cn/atom.xml
 - [ ] [TimeMachine Notes](https://timemachine.icu/) — 最后更新 2023-01-10 ｜ RSS: https://timemachine.icu/atom.xml
 - [ ] [diss带码](https://dumplingbao.github.io) — 最后更新 2023-01-11 ｜ RSS: https://dumplingbao.github.io/atom.xml
+- [ ] [Wang's Blog](https://vlight.me/) — 最后更新 2023-01-12 ｜ RSS: https://vlight.me/rss2.xml
 - [ ] [瘦人志](http://www.wuqiwen.cn/) — 最后更新 2023-01-15 ｜ RSS: http://www.wuqiwen.cn/feed/
 - [ ] [Ťhinking Null](https://awsl.blog/) — 最后更新 2023-01-22 ｜ RSS: https://awsl.blog/feed
 - [ ] [Eason Yang's Blog](https://easonyang.com/) — 最后更新 2023-02-19 ｜ RSS: https://easonyang.com/atom.xml
@@ -215,3 +216,4 @@
 - [ ] [清风菀月轩](http://qingwan.top) — 最后更新 2024-11-08
 - [ ] [wuxinhua's Blog](https://wuxinhua.com/) — 最后更新 2024-11-22 ｜ RSS: https://wuxinhua.com/atom.xml
 - [ ] [ZDDHUB 的博客](https://zddhub.com/) — 最后更新 2024-11-26 ｜ RSS: https://zddhub.com/feed
+- [ ] [Leo's blog](https://leonis.cc) — 最后更新 2024-12-01 ｜ RSS: https://leonis.cc/feed.xml

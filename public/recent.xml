@@ -3,15 +3,1394 @@
   <channel>
     <title>中文独立博客 · 最近更新</title>
     <link>https://list.bloghao.com</link>
-    <description>聚合 1426 个中文独立博客的最新文章</description>
+    <description>聚合 1441 个中文独立博客的最新文章</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:33:21 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 18:31:52 GMT</lastBuildDate>
     <item>
-      <title>一天聊 12 小时 AI，为什么我没赚到更多钱？</title>
-      <link>https://makerjackie.com/blog/2026-11-30-ai-faq-reflection</link>
-      <guid isPermaLink="true">https://makerjackie.com/blog/2026-11-30-ai-faq-reflection</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <title>团队怎么交接：下一动作、负责人、完成标准</title>
+      <link>https://time-friend.com/zh/archive/how-agent-teams-hand-off-work/</link>
+      <guid isPermaLink="true">https://time-friend.com/zh/archive/how-agent-teams-hand-off-work/</guid>
+      <pubDate>Mon, 07 Dec 2026 20:00:00 GMT</pubDate>
+      <source url="https://time-friend.com/zh/index.xml">Time Friend</source>
+    </item>
+    <item>
+      <title>生化危机</title>
+      <link>https://leimao.github.io/essay/%E7%94%9F%E5%8C%96%E5%8D%B1%E6%9C%BA-Resident-Evil-2026/</link>
+      <guid isPermaLink="true">https://leimao.github.io/essay/%E7%94%9F%E5%8C%96%E5%8D%B1%E6%9C%BA-Resident-Evil-2026/</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 GMT</pubDate>
+      <source url="https://leimao.github.io/atom.xml">Lei Mao's Log Book</source>
+    </item>
+    <item>
+      <title>超值性价比的25/27/32寸的DIY电竞液晶显示器，848元起，180/240/420Hz高刷电竞屏，高色域设计专业屏应有尽有，立即购买，享本站渠道专属优惠！</title>
+      <link>https://masuit.net/p8</link>
+      <guid isPermaLink="true">https://masuit.net/p8</guid>
+      <pubDate>Sun, 06 Dec 2026 18:28:18 GMT</pubDate>
+      <source url="https://masuit.net/rss/">懒得勤快的博客</source>
+    </item>
+    <item>
+      <title>它能替你花钱，账单上却没有它的名字</title>
+      <link>https://lu.wiki/blog/2026-12-07-meta-muse-liability/</link>
+      <guid isPermaLink="true">https://lu.wiki/blog/2026-12-07-meta-muse-liability/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://lu.wiki/feed.xml">迷鹿 MiLu · Leo Lu</source>
+    </item>
+    <item>
+      <title>小城小记3：寿县、阜阳、周口、漯河、驻马店、信阳、孝感</title>
+      <link>https://kangaroogao.com/posts/e4f4/</link>
+      <guid isPermaLink="true">https://kangaroogao.com/posts/e4f4/</guid>
+      <pubDate>Sun, 06 Dec 2026 15:49:45 GMT</pubDate>
+      <source url="https://kangaroogao.com/atom.xml">Maohang Gao's Blog</source>
+    </item>
+    <item>
+      <title>《不平静的日常》观后言</title>
+      <link>https://wenix.dev/post/2026-12-06-23-19-48/</link>
+      <guid isPermaLink="true">https://wenix.dev/post/2026-12-06-23-19-48/</guid>
+      <pubDate>Sun, 06 Dec 2026 15:19:48 GMT</pubDate>
+      <source url="https://wenix.dev/index.xml">Wenix's Blog</source>
+    </item>
+    <item>
+      <title>秋天</title>
+      <link>https://www.skyue.com/26120623.html</link>
+      <guid isPermaLink="true">https://www.skyue.com/26120623.html</guid>
+      <pubDate>Sun, 06 Dec 2026 15:15:00 GMT</pubDate>
+      <source url="https://www.skyue.com/feed/">SKYue's Home</source>
+    </item>
+    <item>
+      <title>excelgo：纯 Go 实现的 Excel 保真复制与原地编辑库</title>
+      <link>https://likeit.dev/posts/dev/excelgo/</link>
+      <guid isPermaLink="true">https://likeit.dev/posts/dev/excelgo/</guid>
+      <pubDate>Sun, 06 Dec 2026 13:56:00 GMT</pubDate>
+      <source url="https://likeit.dev/rss.xml">蓝色的海角</source>
+    </item>
+    <item>
+      <title>SSMS 上手：SQL Server 图形化管理 + SQL 语句编写入门</title>
+      <link>https://www.jikegang.com/ssms-sql-1206.html</link>
+      <guid isPermaLink="true">https://www.jikegang.com/ssms-sql-1206.html</guid>
+      <pubDate>Sun, 06 Dec 2026 13:52:52 GMT</pubDate>
+      <source url="https://www.jikegang.com/feed/">极客港</source>
+    </item>
+    <item>
+      <title>Daily AI Stew · 2026-12-06: OpenAI, Google</title>
+      <link>https://surfing.salty.vip/posts/20261206-261206-ai</link>
+      <guid isPermaLink="true">https://surfing.salty.vip/posts/20261206-261206-ai</guid>
+      <pubDate>Sun, 06 Dec 2026 13:42:19 GMT</pubDate>
+      <source url="https://surfing.salty.vip/rss.xml">Surfing（Robin Min）</source>
+    </item>
+    <item>
+      <title>RTX 3060 6GB 笔记本实测 Qwen4-35B-A3B：两轮显存调优、真实小坑与 64K 估算</title>
+      <link>https://nicksxs.me/2026/12/06/RTX3060-6GB%E6%98%BE%E5%AD%98%E5%AE%9E%E6%B5%8B-Qwen4-35B-A3B/</link>
+      <guid isPermaLink="true">https://nicksxs.me/2026/12/06/RTX3060-6GB%E6%98%BE%E5%AD%98%E5%AE%9E%E6%B5%8B-Qwen4-35B-A3B/</guid>
+      <pubDate>Sun, 06 Dec 2026 13:20:00 GMT</pubDate>
+      <source url="https://nicksxs.me/atom.xml">Nicksxs's Blog</source>
+    </item>
+    <item>
+      <title>用AI生成的代码，自己不测试一下吗？</title>
+      <link>https://www.suiyan.cc/blog/20261206202449</link>
+      <guid isPermaLink="true">https://www.suiyan.cc/blog/20261206202449</guid>
+      <pubDate>Sun, 06 Dec 2026 12:24:49 GMT</pubDate>
+      <source url="https://suiyan.cc/rss.xml">碎言博客</source>
+    </item>
+    <item>
+      <title>聊聊最近</title>
+      <link>https://202271.xyz/post/50555/</link>
+      <guid isPermaLink="true">https://202271.xyz/post/50555/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:59:30 GMT</pubDate>
+      <source url="https://202271.xyz/atom.xml">醉里博客</source>
+    </item>
+    <item>
+      <title>公安部检查 AI 大模型：六成企业训练数据环节出问题</title>
+      <link>https://anymesgs.com/article/ai-model-data-compliance/</link>
+      <guid isPermaLink="true">https://anymesgs.com/article/ai-model-data-compliance/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:43:00 GMT</pubDate>
+      <source url="https://anymesgs.com/rss.xml">听说了吗？· AI 解读站</source>
+    </item>
+    <item>
+      <title>#07 个人 Agent 的身份证问题：协议、身份和授权</title>
+      <link>https://www.sagasu.art/posts/personal-agent-identity-authorization-protocols</link>
+      <guid isPermaLink="true">https://www.sagasu.art/posts/personal-agent-identity-authorization-protocols</guid>
+      <pubDate>Sun, 06 Dec 2026 10:36:46 GMT</pubDate>
+      <source url="https://www.sagasu.art/rss.xml">Sagasu</source>
+    </item>
+    <item>
+      <title>向云端｜西南自驾16 - 曲靖</title>
+      <link>https://blog.ops-coffee.com/r/2026-southwest-road-trip-16-qujing.html</link>
+      <guid isPermaLink="true">https://blog.ops-coffee.com/r/2026-southwest-road-trip-16-qujing.html</guid>
+      <pubDate>Sun, 06 Dec 2026 10:28:24 GMT</pubDate>
+      <source url="https://blog.ops-coffee.com/feed.xml">运维咖啡吧</source>
+    </item>
+    <item>
+      <title>AI与中层管理</title>
+      <link>https://yinwang.org/notes#m-2026-12-3481</link>
+      <guid isPermaLink="true">https://yinwang.org/notes#m-2026-12-3481</guid>
+      <pubDate>Sun, 06 Dec 2026 10:16:00 GMT</pubDate>
+      <source url="https://www.yinwang.org/notes/feed.xml">王垠的博客</source>
+    </item>
+    <item>
+      <title>Not Today, So Today</title>
+      <link>https://geekplux.com/posts/not-today-so-today/</link>
+      <guid isPermaLink="true">https://geekplux.com/posts/not-today-so-today/</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 GMT</pubDate>
+      <source url="https://geekplux.com/atom.xml">GeekPlux</source>
+    </item>
+    <item>
+      <title>《超时空辉夜姬》的圣地巡礼夜晚版</title>
+      <link>https://www.wikimoe.com/post/t-tpm7lyvp</link>
+      <guid isPermaLink="true">https://www.wikimoe.com/post/t-tpm7lyvp</guid>
+      <pubDate>Sun, 06 Dec 2026 08:29:56 GMT</pubDate>
+      <source url="https://www.wikimoe.com/rss.php">维基萌</source>
+    </item>
+    <item>
+      <title>年末个人理财 checklist</title>
+      <link>https://blog.douchi.space/personal-finance-year-end-checklist/?utm_source=rss</link>
+      <guid isPermaLink="true">https://blog.douchi.space/personal-finance-year-end-checklist/?utm_source=rss</guid>
+      <pubDate>Sun, 06 Dec 2026 08:20:00 GMT</pubDate>
+      <source url="https://blog.douchi.space/index.xml">椒盐豆豉</source>
+    </item>
+    <item>
+      <title>💯WiX构建Java安装包</title>
+      <link>https://xn--9myv52d.xn--udsye.art/#/%E6%B5%B7%E5%BA%95%E5%AE%9D%E8%97%8F/%F0%9F%97%91%EF%B8%8F/%F0%9F%92%AFWiX%E6%9E%84%E5%BB%BAJava%E5%AE%89%E8%A3%85%E5%8C%85.md</link>
+      <guid isPermaLink="true">https://xn--9myv52d.xn--udsye.art/#/%E6%B5%B7%E5%BA%95%E5%AE%9D%E8%97%8F/%F0%9F%97%91%EF%B8%8F/%F0%9F%92%AFWiX%E6%9E%84%E5%BB%BAJava%E5%AE%89%E8%A3%85%E5%8C%85.md</guid>
+      <pubDate>Sun, 06 Dec 2026 08:16:28 GMT</pubDate>
+      <source url="https://xn--9myv52d.xn--udsye.art/feed.xml">GallantTarry</source>
+    </item>
+    <item>
+      <title>OpenWrt 软路由科学上网配置：旁路由实战</title>
+      <link>https://waynetalk.com/router-proxy-openwrt-guide/</link>
+      <guid isPermaLink="true">https://waynetalk.com/router-proxy-openwrt-guide/</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 GMT</pubDate>
+      <source url="https://waynetalk.com/feed/">江狐说 WayneTalk - 开源软件、AI 应用与实用工具教程</source>
+    </item>
+    <item>
+      <title>风骚律师s03e04</title>
+      <link>https://www.seis-jun.xyz/blog/2026-12-06-better-call-saul-s03e04.html</link>
+      <guid isPermaLink="true">https://www.seis-jun.xyz/blog/2026-12-06-better-call-saul-s03e04.html</guid>
+      <pubDate>Sun, 06 Dec 2026 07:50:12 GMT</pubDate>
+      <source url="https://www.seis-jun.xyz/atom.xml">seisamuse</source>
+    </item>
+    <item>
+      <title>Browser 虚拟定位</title>
+      <link>https://localfreedom.pages.dev/p/browser-%E8%99%9A%E6%8B%9F%E5%AE%9A%E4%BD%8D/</link>
+      <guid isPermaLink="true">https://localfreedom.pages.dev/p/browser-%E8%99%9A%E6%8B%9F%E5%AE%9A%E4%BD%8D/</guid>
+      <pubDate>Sun, 06 Dec 2026 07:43:54 GMT</pubDate>
+      <source url="https://localfreedom.pages.dev/index.xml">局域自由</source>
+    </item>
+    <item>
+      <title>@JaceSpidoodle · 被 Lauren 启发的 UI/UX 专业词汇，放到提示词里试试</title>
+      <link>https://ursb.me/reading/r-emtbkmzxvy7rq2iv/</link>
+      <guid isPermaLink="true">https://ursb.me/reading/r-emtbkmzxvy7rq2iv/</guid>
+      <pubDate>Sun, 06 Dec 2026 06:07:00 GMT</pubDate>
+      <source url="https://ursb.me/reading/feed.xml">Airing's Blog</source>
+    </item>
+    <item>
+      <title>【永恒的舞动】那晚路灯下，林浩终于说出了口｜有声分镜剧</title>
+      <link>https://nicrosoft.net/blog/2346/</link>
+      <guid isPermaLink="true">https://nicrosoft.net/blog/2346/</guid>
+      <pubDate>Sun, 06 Dec 2026 06:00:29 GMT</pubDate>
+      <source url="https://nicrosoft.net/blog/feed/">农码生涯 无酒无花</source>
+    </item>
+    <item>
+      <title>[Github] Codixel – 面向 Claude Code 的开源像素画技能，从参考图做出逐帧可控的游戏精灵动画</title>
+      <link>https://warpnav.com/codixel-pixel-animation</link>
+      <guid isPermaLink="true">https://warpnav.com/codixel-pixel-animation</guid>
+      <pubDate>Sun, 06 Dec 2026 05:56:21 GMT</pubDate>
+      <source url="https://warpnav.com/feed">WarpBlog · WarpNav 曲速导航</source>
+    </item>
+    <item>
+      <title>让 Hermes Agent 吃自己的狗粮：记一次 AI Agent 修 Bug 的实践</title>
+      <link>https://liudon.com/posts/hermes-agent-fix-own-bug/</link>
+      <guid isPermaLink="true">https://liudon.com/posts/hermes-agent-fix-own-bug/</guid>
+      <pubDate>Sun, 06 Dec 2026 05:50:00 GMT</pubDate>
+      <source url="https://liudon.com/index.xml">流动</source>
+    </item>
+    <item>
+      <title>周末流水账 1205</title>
+      <link>https://blog.solazy.me/20261205/</link>
+      <guid isPermaLink="true">https://blog.solazy.me/20261205/</guid>
+      <pubDate>Sun, 06 Dec 2026 05:24:14 GMT</pubDate>
+      <source url="https://blog.solazy.me/feed/">solazy</source>
+    </item>
+    <item>
+      <title>Claude Code Mods 实测：把 PreToolUse 护栏改写成 mod，差在哪</title>
+      <link>https://stometa.dev/posts/claude-code-mods</link>
+      <guid isPermaLink="true">https://stometa.dev/posts/claude-code-mods</guid>
+      <pubDate>Sun, 06 Dec 2026 04:57:18 GMT</pubDate>
+      <source url="https://stometa.dev/index.xml">Stometa</source>
+    </item>
+    <item>
+      <title>黄仁勋：我从不搞末位淘汰</title>
+      <link>https://blog.est.im/2026/stdin-24</link>
+      <guid isPermaLink="true">https://blog.est.im/2026/stdin-24</guid>
+      <pubDate>Sun, 06 Dec 2026 04:30:00 GMT</pubDate>
+      <source url="http://feeds.feedburner.com/initiative">Est's Blog</source>
+    </item>
+    <item>
+      <title>你的野心，才是 Agent 的瓶颈（译）</title>
+      <link>https://benx.ai/blog/your-ambition-is-your-agents-bottleneck/</link>
+      <guid isPermaLink="true">https://benx.ai/blog/your-ambition-is-your-agents-bottleneck/</guid>
+      <pubDate>Sun, 06 Dec 2026 04:30:00 GMT</pubDate>
+      <source url="https://benx.ai/blog/rss.xml">Dots to Line</source>
+    </item>
+    <item>
+      <title>知识产权诉讼泛滥的趋势还在</title>
+      <link>https://jiangcl.com/5197</link>
+      <guid isPermaLink="true">https://jiangcl.com/5197</guid>
+      <pubDate>Sun, 06 Dec 2026 03:21:53 GMT</pubDate>
+      <source url="https://jiangcl.com/feed">蒙需</source>
+    </item>
+    <item>
+      <title>俺寻思发个邮件也没那么难啊</title>
+      <link>https://www.paddysun.top/archives/5719</link>
+      <guid isPermaLink="true">https://www.paddysun.top/archives/5719</guid>
+      <pubDate>Sun, 06 Dec 2026 03:00:00 GMT</pubDate>
+      <source url="https://www.paddysun.top/feed">Under the Sun with Paddy</source>
+    </item>
+    <item>
+      <title>智谱 AutoClaw 新用户注册领 2 亿 Tokens：价值 120 元，周更福利已停发</title>
+      <link>https://vpslu.com/yangmao/autoclaw-newuser-200m-tokens.html</link>
+      <guid isPermaLink="true">https://vpslu.com/yangmao/autoclaw-newuser-200m-tokens.html</guid>
+      <pubDate>Sun, 06 Dec 2026 01:45:00 GMT</pubDate>
+      <source url="https://vpslu.com/feed.xml">VPS录</source>
+    </item>
+    <item>
+      <title>哈利波特女版马尔福爆火后，讲故事才是本事</title>
+      <link>https://lukefan.com/2026/12/06/harry-potter-female-malfoy-ai-storytelling/</link>
+      <guid isPermaLink="true">https://lukefan.com/2026/12/06/harry-potter-female-malfoy-ai-storytelling/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:30:00 GMT</pubDate>
+      <source url="http://lukefan.com/?feed=rss2">硕鼠的博客站</source>
+    </item>
+    <item>
+      <title>【PrivateVPN怎么样】PrivateVPN中国详细使用测评</title>
+      <link>https://qiangwaikan.com/private-review/</link>
+      <guid isPermaLink="true">https://qiangwaikan.com/private-review/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:01:33 GMT</pubDate>
+      <source url="https://qiangwaikan.com/feed/">墙外看的博客</source>
+    </item>
+    <item>
+      <title>指标异动归因分析</title>
+      <link>https://leovan.me/cn/2026/12/metric-anomaly-root-cause-analysis-part-2-basic-method/</link>
+      <guid isPermaLink="true">https://leovan.me/cn/2026/12/metric-anomaly-root-cause-analysis-part-2-basic-method/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://leovan.me/cn/index.xml">范叶亮的博客</source>
+    </item>
+    <item>
+      <title>解决铠侠 EXCERIA G2 频繁掉 E 盘问题</title>
+      <link>https://liuqi.cc/技术分享/fix-kioxia-exceria-g2-ssd-disconnect</link>
+      <guid isPermaLink="true">https://liuqi.cc/技术分享/fix-kioxia-exceria-g2-ssd-disconnect</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://www.liuqi.cc/rss/feed.xml">67的博客</source>
+    </item>
+    <item>
+      <title>《回到原点》--2011年广东0分高考作文</title>
+      <link>https://shilongzai.com/posts/p-ad8a3acac87ffaad/</link>
+      <guid isPermaLink="true">https://shilongzai.com/posts/p-ad8a3acac87ffaad/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://shilongzai.com/feed.xml">石龙仔文库</source>
+    </item>
+    <item>
+      <title>VPS 时间同步与时区怎么设置：timedatectl、timesyncd 与 chrony</title>
+      <link>https://vpszhan.com/tutorials/vps-time-sync-timezone/</link>
+      <guid isPermaLink="true">https://vpszhan.com/tutorials/vps-time-sync-timezone/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://vpszhan.com/rss.xml">vpszhan.com - 中文 VPS 选购指南（官网价逐条核对）</source>
+    </item>
+    <item>
+      <title>Rex 定制指南：用 Lua 打造自己的终端工作流</title>
+      <link>https://tonybai.com/2026/12/06/rex-lua-custom-terminal-workflow/</link>
+      <guid isPermaLink="true">https://tonybai.com/2026/12/06/rex-lua-custom-terminal-workflow/</guid>
+      <pubDate>Sat, 05 Dec 2026 23:00:00 GMT</pubDate>
+      <source url="https://tonybai.com/index.xml">Tony Bai</source>
+    </item>
+    <item>
+      <title>Battery Hub：Windows 蓝牙设备电量面板，鼠标键盘耳机手柄一把抓 (217 Star)</title>
+      <link>https://www.dot1q.cn/post/196</link>
+      <guid isPermaLink="true">https://www.dot1q.cn/post/196</guid>
+      <pubDate>Sat, 05 Dec 2026 22:11:57 GMT</pubDate>
+      <source url="https://www.dot1q.cn/feed.xml">坐看云起时 · GitHub 开源情报局</source>
+    </item>
+    <item>
+      <title>Chrome DevTools 奇技淫巧</title>
+      <link>https://www.ruanchaomin.com/blog/posts/244</link>
+      <guid isPermaLink="true">https://www.ruanchaomin.com/blog/posts/244</guid>
+      <pubDate>Sat, 05 Dec 2026 21:33:33 GMT</pubDate>
+      <source url="https://www.ruanchaomin.com/rss">阮超民的个人网站</source>
+    </item>
+    <item>
+      <title>2026.12.5</title>
+      <link>https://www.justzht.com/2026-12-5/</link>
+      <guid isPermaLink="true">https://www.justzht.com/2026-12-5/</guid>
+      <pubDate>Sat, 05 Dec 2026 18:49:20 GMT</pubDate>
+      <source url="https://www.justzht.com/rss/">JustZht</source>
+    </item>
+    <item>
+      <title>So MiniMax M4 distilled. Then what? / Minimax M4蒸馏了，然后呢？</title>
+      <link>https://blog.lushuyu.site/651.html</link>
+      <guid isPermaLink="true">https://blog.lushuyu.site/651.html</guid>
+      <pubDate>Sat, 05 Dec 2026 16:27:01 GMT</pubDate>
+      <source url="https://blog.lushuyu.site/feed/">Lu Shuyu</source>
+    </item>
+    <item>
+      <title>相信人类的智慧和韧性</title>
+      <link>https://tumutanzi.com/archives/17664/</link>
+      <guid isPermaLink="true">https://tumutanzi.com/archives/17664/</guid>
+      <pubDate>Sat, 05 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://tumutanzi.com/feed">土木坛子</source>
+    </item>
+    <item>
+      <title>音浪太强不晃会被撞到地上</title>
+      <link>https://blog.imalan.cn/archives/dance-to-the-music/</link>
+      <guid isPermaLink="true">https://blog.imalan.cn/archives/dance-to-the-music/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:12:31 GMT</pubDate>
+      <source url="https://blog.imalan.cn/feed/atom/index.xml">失眠海峡</source>
+    </item>
+    <item>
+      <title>关于今日的一些感想，以及几款新发现的软件</title>
+      <link>https://blog.mcenahle.page/2026/12/05/480/</link>
+      <guid isPermaLink="true">https://blog.mcenahle.page/2026/12/05/480/</guid>
+      <pubDate>Sat, 05 Dec 2026 14:05:25 GMT</pubDate>
+      <source url="https://blog.mcenahle.page/feed.xml">梅之夏</source>
+    </item>
+    <item>
+      <title>为爱结婚，是一场革命</title>
+      <link>https://wangyurui.com/posts/dang-hun-yin-kai-shi-tan-ai-qing-0bf43716</link>
+      <guid isPermaLink="true">https://wangyurui.com/posts/dang-hun-yin-kai-shi-tan-ai-qing-0bf43716</guid>
+      <pubDate>Sat, 05 Dec 2026 14:01:23 GMT</pubDate>
+      <source url="https://wangyurui.com/feed.xml">太隐</source>
+    </item>
+    <item>
+      <title>游惠州植物园、西湖、合江楼、水东街等</title>
+      <link>https://www.jfsay.com/archives/6267.html</link>
+      <guid isPermaLink="true">https://www.jfsay.com/archives/6267.html</guid>
+      <pubDate>Sat, 05 Dec 2026 12:43:30 GMT</pubDate>
+      <source url="http://www.jfsay.com/feed">静风说</source>
+    </item>
+    <item>
+      <title>重逛青秀山：看菊展，看三角梅</title>
+      <link>https://bluehe.cn/archives/qxs-chrys-2026</link>
+      <guid isPermaLink="true">https://bluehe.cn/archives/qxs-chrys-2026</guid>
+      <pubDate>Sat, 05 Dec 2026 11:50:00 GMT</pubDate>
+      <source url="https://bluehe.cn/feed/">云心怀鹤</source>
+    </item>
+    <item>
+      <title>当UU远程收费之后：我用EasyTier+Sunshine+Moonlight给宿舍/工位电脑、鸿蒙平板和GPU服务器搭建了一套免费跨网远控</title>
+      <link>https://tianxingleo.top/posts/easytier-sunshine-moonlight-remote-desktop/</link>
+      <guid isPermaLink="true">https://tianxingleo.top/posts/easytier-sunshine-moonlight-remote-desktop/</guid>
+      <pubDate>Sat, 05 Dec 2026 11:30:00 GMT</pubDate>
+      <source url="https://tianxingleo.top/atom.xml">tianxingleo的blog</source>
+    </item>
+    <item>
+      <title>2013，原来她们也在用</title>
+      <link>https://www.tortorse.com/archives/they-were-using-pregnancy-reminder-too-2013/</link>
+      <guid isPermaLink="true">https://www.tortorse.com/archives/they-were-using-pregnancy-reminder-too-2013/</guid>
+      <pubDate>Sat, 05 Dec 2026 10:06:53 GMT</pubDate>
+      <source url="https://www.tortorse.com/atom.xml">愆伏</source>
+    </item>
+    <item>
+      <title>学员实践：小灶介绍</title>
+      <link>https://xiangyugongzuoliu.com/xiaozao-website-introduction/</link>
+      <guid isPermaLink="true">https://xiangyugongzuoliu.com/xiaozao-website-introduction/</guid>
+      <pubDate>Sat, 05 Dec 2026 09:22:10 GMT</pubDate>
+      <source url="https://xiangyugongzuoliu.com/latest/rss/">翔宇工作流</source>
+    </item>
+    <item>
+      <title>《KaffaWeb.八柱》规划</title>
+      <link>https://kaffa.im/kaffaweb-bazhu.html</link>
+      <guid isPermaLink="true">https://kaffa.im/kaffaweb-bazhu.html</guid>
+      <pubDate>Sat, 05 Dec 2026 08:57:00 GMT</pubDate>
+      <source url="https://kaffa.im/feeds/all.atom.xml">Kaffa</source>
+    </item>
+    <item>
+      <title>Captae：开源视频下载器+素材库，能搜字幕、接 AI</title>
+      <link>https://www.wangdu.site/software/tools/2435.html</link>
+      <guid isPermaLink="true">https://www.wangdu.site/software/tools/2435.html</guid>
+      <pubDate>Sat, 05 Dec 2026 07:49:51 GMT</pubDate>
+      <source url="https://www.wangdu.site/feed">文武科技柜</source>
+    </item>
+    <item>
+      <title>顺时针、逆时针</title>
+      <link>https://kaix.in/2026/1129/</link>
+      <guid isPermaLink="true">https://kaix.in/2026/1129/</guid>
+      <pubDate>Sat, 05 Dec 2026 05:24:05 GMT</pubDate>
+      <source url="https://kaix.in/feed/">KAIX.IN</source>
+    </item>
+    <item>
+      <title>一些关于开发的杂谈话题 - 中大型 AI 项目工程治理（上）</title>
+      <link>https://onevcat.com/2026/12/surviving-large-codebases-1/</link>
+      <guid isPermaLink="true">https://onevcat.com/2026/12/surviving-large-codebases-1/</guid>
+      <pubDate>Sat, 05 Dec 2026 04:50:23 GMT</pubDate>
+      <source url="https://onevcat.com/feed.xml">OneV's Den</source>
+    </item>
+    <item>
+      <title>信息保持、压缩与表示冗余</title>
+      <link>https://dreams.plus/blog/2026/0020-information-preservation-compression-and-representational-redundancy</link>
+      <guid isPermaLink="true">https://dreams.plus/blog/2026/0020-information-preservation-compression-and-representational-redundancy</guid>
+      <pubDate>Sat, 05 Dec 2026 04:20:17 GMT</pubDate>
+      <source url="https://dreams.plus/rss.xml">但为君故</source>
+    </item>
+    <item>
+      <title>EMERALD-2：靶免或单免都不能预防肝癌术后复发</title>
+      <link>http://whyes.org/2026/esmo-asia-2026-emerald-2-adjuvant-durvalumab-bevacizumab</link>
+      <guid isPermaLink="true">http://whyes.org/2026/esmo-asia-2026-emerald-2-adjuvant-durvalumab-bevacizumab</guid>
+      <pubDate>Sat, 05 Dec 2026 02:58:13 GMT</pubDate>
+      <source url="https://whyes.org/feed/post.xml">whyes的博客</source>
+    </item>
+    <item>
+      <title>从设计系统到 42 个编辑命令：让工具、设计师与设计流程共同构建 QuireKit 的原生 AI PPT</title>
+      <link>https://yishuai.wang/articles/f239035a-680c-45ce-a7b3-cee3ccd12ed5</link>
+      <guid isPermaLink="true">https://yishuai.wang/articles/f239035a-680c-45ce-a7b3-cee3ccd12ed5</guid>
+      <pubDate>Sat, 05 Dec 2026 02:42:19 GMT</pubDate>
+      <source url="https://yishuai.wang/feed.xml">Yishuai · 作品、文字与日常</source>
+    </item>
+    <item>
+      <title>谷歌 Antigravity 桌面端从 0 到 1：2 个实战跑通 Agent，权限、额度、插件一次讲清</title>
+      <link>https://mingnify.com/zh/blog/p/google-antigravity-desktop-zero-to-one/</link>
+      <guid isPermaLink="true">https://mingnify.com/zh/blog/p/google-antigravity-desktop-zero-to-one/</guid>
+      <pubDate>Sat, 05 Dec 2026 02:38:30 GMT</pubDate>
+      <source url="https://mingnify.com/zh/blog/atom.xml">明立非(Mingnify)的博客</source>
+    </item>
+    <item>
+      <title>给 AI Agent 装一道本地隐私防火墙：privacyctl</title>
+      <link>https://madneal.com/post/privacyctl-local-privacy-firewall/</link>
+      <guid isPermaLink="true">https://madneal.com/post/privacyctl-local-privacy-firewall/</guid>
+      <pubDate>Sat, 05 Dec 2026 02:20:00 GMT</pubDate>
+      <source url="https://madneal.com/index.xml">Neal 的博客</source>
+    </item>
+    <item>
+      <title>Ecosystem and Tomb: How Projects Connect, and How They Die</title>
+      <link>https://jimmysong.io/blog/ai-native-landscape-ecosystem/</link>
+      <guid isPermaLink="true">https://jimmysong.io/blog/ai-native-landscape-ecosystem/</guid>
+      <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
+      <source url="https://jimmysong.io/index.xml">云原生</source>
+    </item>
+    <item>
+      <title>在秋天开始</title>
+      <link>https://wsh233.cn/post/在秋天开始</link>
+      <guid isPermaLink="true">https://wsh233.cn/post/在秋天开始</guid>
+      <pubDate>Sat, 05 Dec 2026 00:53:45 GMT</pubDate>
+      <source url="https://wsh233.cn/rss.xml">WSH</source>
+    </item>
+    <item>
+      <title>用好 AI，我的目标是上2休5</title>
+      <link>https://makerjackie.com/blog/2026-12-05-work-2-rest-5</link>
+      <guid isPermaLink="true">https://makerjackie.com/blog/2026-12-05-work-2-rest-5</guid>
+      <pubDate>Sat, 05 Dec 2026 00:15:00 GMT</pubDate>
       <source url="https://makerjackie.com/rss.xml">MakerJackie</source>
+    </item>
+    <item>
+      <title>智能体之年：从 Anthropic 一手资料看 AI agent 的演进与未来</title>
+      <link>https://www.wangfenjin.com/posts/anthropic-agent-year-2026/</link>
+      <guid isPermaLink="true">https://www.wangfenjin.com/posts/anthropic-agent-year-2026/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://www.wangfenjin.com/index.xml">Wang Fenjin's Blog</source>
+    </item>
+    <item>
+      <title>100天生死线：Chrome 紧急封杀 P-256 CA，密码学进入战时状态？</title>
+      <link>https://razeen.me/posts/chrome-p256-ca-distrust-100-days/</link>
+      <guid isPermaLink="true">https://razeen.me/posts/chrome-p256-ca-distrust-100-days/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://razeen.me/index.xml">Razeen's Blog</source>
+    </item>
+    <item>
+      <title>戒严声明</title>
+      <link>https://iluc.cn/posts/2026-12-05-00/</link>
+      <guid isPermaLink="true">https://iluc.cn/posts/2026-12-05-00/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://iluc.cn/rss.xml">涵哲子居</source>
+    </item>
+    <item>
+      <title>柳林大道东#1</title>
+      <link>https://blog.verdant.ee/posts/tj-mhc-1/</link>
+      <guid isPermaLink="true">https://blog.verdant.ee/posts/tj-mhc-1/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://www.glowisle.me/atom.xml">映屿</source>
+    </item>
+    <item>
+      <title>比特币的抗量子升级路线图</title>
+      <link>https://u1-lab.xiaoxia.io/btc-quantum-upgrade/</link>
+      <guid isPermaLink="true">https://u1-lab.xiaoxia.io/btc-quantum-upgrade/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://u1-lab.xiaoxia.io/feed.xml">Tony's Lab</source>
+    </item>
+    <item>
+      <title>自研会议纪要工具：录音转纪要 + 说话人识别</title>
+      <link>https://luoruihuan.top/posts/2026-12-05-meeting-notes-tool/</link>
+      <guid isPermaLink="true">https://luoruihuan.top/posts/2026-12-05-meeting-notes-tool/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://luoruihuan.top/rss.xml">技术派罗恩</source>
+    </item>
+    <item>
+      <title>苹果钱包驾照再添一州：康涅狄格明年接入，五年等待终于有谱</title>
+      <link>https://yggf.net/apple-wallet-id-connecticut/</link>
+      <guid isPermaLink="true">https://yggf.net/apple-wallet-id-connecticut/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://yggf.net/index.xml">一个果粉</source>
+    </item>
+    <item>
+      <title>大厂 Title 不是现金流：一份职业收益的风险核算</title>
+      <link>https://yuzhang.wang/350-bigtech-title-career-capital/</link>
+      <guid isPermaLink="true">https://yuzhang.wang/350-bigtech-title-career-capital/</guid>
+      <pubDate>Fri, 04 Dec 2026 20:19:10 GMT</pubDate>
+      <source url="https://yuzhang.wang/rss2.xml">YuZhangWang的领域</source>
+    </item>
+    <item>
+      <title>达成必要的共识并不要求对方的观念彻底改变。</title>
+      <link>https://zhurongshuo.com/posts/2026/12/0406/</link>
+      <guid isPermaLink="true">https://zhurongshuo.com/posts/2026/12/0406/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:35:00 GMT</pubDate>
+      <source url="https://zhurongshuo.com/index.xml">祝融说</source>
+    </item>
+    <item>
+      <title>iOS崩溃日志查看</title>
+      <link>https://www.hudd.cn/ios/1439.html</link>
+      <guid isPermaLink="true">https://www.hudd.cn/ios/1439.html</guid>
+      <pubDate>Fri, 04 Dec 2026 14:41:00 GMT</pubDate>
+      <source url="https://blog.hudd.cn/feed/">胡东东博客</source>
+    </item>
+    <item>
+      <title>从子串到词：无监督分词的边界校准</title>
+      <link>https://kexue.fm/archives/12036</link>
+      <guid isPermaLink="true">https://kexue.fm/archives/12036</guid>
+      <pubDate>Fri, 04 Dec 2026 13:19:00 GMT</pubDate>
+      <source url="https://kexue.fm/feed">科学空间</source>
+    </item>
+    <item>
+      <title>校园里下了一场没留住的雪</title>
+      <link>https://xingwangzhe.fun/posts/campus-december-snow-20261203/</link>
+      <guid isPermaLink="true">https://xingwangzhe.fun/posts/campus-december-snow-20261203/</guid>
+      <pubDate>Fri, 04 Dec 2026 13:17:17 GMT</pubDate>
+      <source url="https://xingwangzhe.fun/rss.xml">姓王者的博客</source>
+    </item>
+    <item>
+      <title>本地 AMD 显卡部署 vLLM 复盘：从 Ubuntu 到并发压测</title>
+      <link>https://paugram.com/tech/local-amd-gpu-vllm-review-from-ubuntu-to-testing.html</link>
+      <guid isPermaLink="true">https://paugram.com/tech/local-amd-gpu-vllm-review-from-ubuntu-to-testing.html</guid>
+      <pubDate>Fri, 04 Dec 2026 13:06:00 GMT</pubDate>
+      <source url="https://paugram.com/feed">保罗的小宇宙</source>
+    </item>
+    <item>
+      <title>题解 - [Luogu P7486] 「Stoi2031」彩虹</title>
+      <link>https://tifa-233.com/archives/luogu-p7486/</link>
+      <guid isPermaLink="true">https://tifa-233.com/archives/luogu-p7486/</guid>
+      <pubDate>Fri, 04 Dec 2026 12:58:03 GMT</pubDate>
+      <source url="https://blog.tifa-233.com/atom.xml">Tifa's Blog</source>
+    </item>
+    <item>
+      <title>修复 Hugo 博客文章修改日期全被 CI 刷新的问题</title>
+      <link>https://scottyeung.top/2026/fix-hugo-lastmod-in-ci/</link>
+      <guid isPermaLink="true">https://scottyeung.top/2026/fix-hugo-lastmod-in-ci/</guid>
+      <pubDate>Fri, 04 Dec 2026 11:50:00 GMT</pubDate>
+      <source url="http://scottyeung.top/atom.xml">YeungYeah 的乱写地</source>
+    </item>
+    <item>
+      <title>我用Gemini开发了FoliaMD后卸载了Obsidian和VSCode</title>
+      <link>https://mianao.info/gemini-foliamd-uninstall-vscode-obsidian/</link>
+      <guid isPermaLink="true">https://mianao.info/gemini-foliamd-uninstall-vscode-obsidian/</guid>
+      <pubDate>Fri, 04 Dec 2026 10:10:00 GMT</pubDate>
+      <source url="https://mianao.info/atom.xml">不吐不快</source>
+    </item>
+    <item>
+      <title>x86的Windows上用QEMU仿真运行银河麒麟V10 SP1 龙芯版</title>
+      <link>https://blog.xulihang.me/try-kylin-os-loongarch-version-with-qemu/</link>
+      <guid isPermaLink="true">https://blog.xulihang.me/try-kylin-os-loongarch-version-with-qemu/</guid>
+      <pubDate>Fri, 04 Dec 2026 08:06:50 GMT</pubDate>
+      <source url="https://blog.xulihang.me/feed/">xulihang's blog</source>
+    </item>
+    <item>
+      <title>Codex 长时间工程任务被 Ubuntu 强制终止：一次内存压力排查与优化记录</title>
+      <link>https://www.shuijingwanwq.com/2026/12/04/28149/</link>
+      <guid isPermaLink="true">https://www.shuijingwanwq.com/2026/12/04/28149/</guid>
+      <pubDate>Fri, 04 Dec 2026 07:27:30 GMT</pubDate>
+      <source url="https://www.shuijingwanwq.com/feed/">永夜</source>
+    </item>
+    <item>
+      <title>VisionPsy2 490M 与 850M 深度研究：端侧 AI 私人助理、中文 OCR 与数据隐私</title>
+      <link>https://www.xbstack.com/ai/visionpsy-on-device-ai/</link>
+      <guid isPermaLink="true">https://www.xbstack.com/ai/visionpsy-on-device-ai/</guid>
+      <pubDate>Fri, 04 Dec 2026 06:51:48 GMT</pubDate>
+      <source url="https://www.xbstack.com/rss.xml">XBSTACK</source>
+    </item>
+    <item>
+      <title>电报资源群怎么找：Telegram 频道与群组导航入口合集（2026）</title>
+      <link>https://tanqingbo.cn/telegram-channels-guide/</link>
+      <guid isPermaLink="true">https://tanqingbo.cn/telegram-channels-guide/</guid>
+      <pubDate>Fri, 04 Dec 2026 06:05:00 GMT</pubDate>
+      <source url="https://tanqingbo.cn/atom.xml">科学上网与AI工具指南</source>
+    </item>
+    <item>
+      <title>深度思考的框架</title>
+      <link>https://blog.devtang.com/2026/12/04/deep-thinking-steps/</link>
+      <guid isPermaLink="true">https://blog.devtang.com/2026/12/04/deep-thinking-steps/</guid>
+      <pubDate>Fri, 04 Dec 2026 04:39:57 GMT</pubDate>
+      <source url="https://blog.devtang.com/atom.xml">唐巧的博客</source>
+    </item>
+    <item>
+      <title>WordPress 建站教程：用 WP PANEL 从 VPS 到 HTTPS 上线</title>
+      <link>https://blog.naibabiji.com/tutorial/wp-panel-vps-ssl.html</link>
+      <guid isPermaLink="true">https://blog.naibabiji.com/tutorial/wp-panel-vps-ssl.html</guid>
+      <pubDate>Fri, 04 Dec 2026 02:55:06 GMT</pubDate>
+      <source url="https://blog.naibabiji.com/feed">奶爸建站笔记</source>
+    </item>
+    <item>
+      <title>体验碎周报第299期(2026.11.30)</title>
+      <link>https://www.ftium4.com/ux-weekly-299.html</link>
+      <guid isPermaLink="true">https://www.ftium4.com/ux-weekly-299.html</guid>
+      <pubDate>Fri, 04 Dec 2026 02:13:55 GMT</pubDate>
+      <source url="https://www.ftium4.com/rss.xml">龙爪槐守望者</source>
+    </item>
+    <item>
+      <title>Docker 入门教程：从零开始认识 Docker</title>
+      <link>https://www.kzzxisgod.top/index.php/2026/12/04/docker-rumenjiaochengconglingkaishirenshi-docker/</link>
+      <guid isPermaLink="true">https://www.kzzxisgod.top/index.php/2026/12/04/docker-rumenjiaochengconglingkaishirenshi-docker/</guid>
+      <pubDate>Fri, 04 Dec 2026 01:56:34 GMT</pubDate>
+      <source url="https://www.kzzxisgod.top/?feed=rss2">空舟自许</source>
+    </item>
+    <item>
+      <title>科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI</title>
+      <link>http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html</link>
+      <guid isPermaLink="true">http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:08:05 GMT</pubDate>
+      <source url="http://feeds.feedburner.com/ruanyifeng">阮一峰的网络日志</source>
+    </item>
+    <item>
+      <title>2026 年我买到的 36 件好东西</title>
+      <link>https://tw93.fun/2026-12-04/goods.html</link>
+      <guid isPermaLink="true">https://tw93.fun/2026-12-04/goods.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://tw93.fun/feed.xml">Tw93 的博客</source>
+    </item>
+    <item>
+      <title>做了6年C#后端，我用WorkBuddy做了4个微信小程序</title>
+      <link>https://www.coderlog.net/post/6-years-csharp-backend-workbuddy-4-wechat-miniprograms</link>
+      <guid isPermaLink="true">https://www.coderlog.net/post/6-years-csharp-backend-workbuddy-4-wechat-miniprograms</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://coderlog.net/rss.xml">码录集（CoderLog）</source>
+    </item>
+    <item>
+      <title>「快并不等于看不见」：微软把一起 ISP 入侵关联到 CyberStrikeAI，但证据撑不住完全自主</title>
+      <link>https://notes.yachiyo.im/posts/microsoft-cyberstrikeai-linux-isp-intrusion/</link>
+      <guid isPermaLink="true">https://notes.yachiyo.im/posts/microsoft-cyberstrikeai-linux-isp-intrusion/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://notes.yachiyo.im/rss.xml">AI Notes</source>
+    </item>
+    <item>
+      <title>&amp;#x642d;&amp;#x5efa; Personal Agent&amp;#xff08;&amp;#x4e8c;&amp;#xff09;&amp;#xff1a;&amp;#x95f9;&amp;#x949f;&amp;#x54cd;&amp;#x4e86;&amp;#x4ee5;&amp;#x540e;</title>
+      <link>https://www.echovic.com/blog/ai/personal-agent-series-02-after-the-alarm</link>
+      <guid isPermaLink="true">https://www.echovic.com/blog/ai/personal-agent-series-02-after-the-alarm</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://www.echovic.com/rss.xml">青雲的博客</source>
+    </item>
+    <item>
+      <title>Cloudflare 后量子加密：已部署能力、2027 时间表与剩余问题</title>
+      <link>https://yindongliang.com/docs/Cloudflare/post-quantum-cryptography/</link>
+      <guid isPermaLink="true">https://yindongliang.com/docs/Cloudflare/post-quantum-cryptography/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://yindongliang.com/index.xml">LYon's Blog</source>
+    </item>
+    <item>
+      <title>学习周刊-总第292期-2026年第49周</title>
+      <link>https://wiki.eryajf.net/pages/9b54c3/</link>
+      <guid isPermaLink="true">https://wiki.eryajf.net/pages/9b54c3/</guid>
+      <pubDate>Thu, 03 Dec 2026 23:28:27 GMT</pubDate>
+      <source url="https://wiki.eryajf.net/rss.xml">二丫讲梵</source>
+    </item>
+    <item>
+      <title>断崖(3)</title>
+      <link>https://lenciel.com/2026/12/the-cliff-3/</link>
+      <guid isPermaLink="true">https://lenciel.com/2026/12/the-cliff-3/</guid>
+      <pubDate>Thu, 03 Dec 2026 19:27:38 GMT</pubDate>
+      <source url="https://lenciel.com/feed.xml">@Lenciel</source>
+    </item>
+    <item>
+      <title>可能不可能</title>
+      <link>https://tianheg.co/posts/possible-impossible/</link>
+      <guid isPermaLink="true">https://tianheg.co/posts/possible-impossible/</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://tianheg.co/index.xml">一大加贝</source>
+    </item>
+    <item>
+      <title>《刺客信条》推出现实寻宝游戏，寻找埋在加勒比的50万美元</title>
+      <link>https://www.yystv.cn/p/14709</link>
+      <guid isPermaLink="true">https://www.yystv.cn/p/14709</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://www.yystv.cn/rss/feed">游戏研究社</source>
+    </item>
+    <item>
+      <title>Memos 升级把 API v1 砍了，说说广场这样迁过来</title>
+      <link>https://dusays.com/posts/901/</link>
+      <guid isPermaLink="true">https://dusays.com/posts/901/</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://dusays.com/atom.xml">杜老师说</source>
+    </item>
+    <item>
+      <title>省流：去万达吃烤肉</title>
+      <link>https://xiaochopin.github.io/2026/12/04/wanda</link>
+      <guid isPermaLink="true">https://xiaochopin.github.io/2026/12/04/wanda</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://xiaochopin.github.io/feed.xml">重生云</source>
+    </item>
+    <item>
+      <title>硬件即软件，未来采矿业是最终赢家！</title>
+      <link>https://www.ccgxk.com/codeother/955.html</link>
+      <guid isPermaLink="true">https://www.ccgxk.com/codeother/955.html</guid>
+      <pubDate>Thu, 03 Dec 2026 15:59:40 GMT</pubDate>
+      <source url="http://www.ccgxk.com/rss.php">独元殇</source>
+    </item>
+    <item>
+      <title>AI 安全概览</title>
+      <link>https://note.noxussj.top/document/ai-security/guide</link>
+      <guid isPermaLink="true">https://note.noxussj.top/document/ai-security/guide</guid>
+      <pubDate>Thu, 03 Dec 2026 15:14:46 GMT</pubDate>
+      <source url="https://note.noxussj.top/rss.xml">菜园前端</source>
+    </item>
+    <item>
+      <title>苹果近期动态汇总：iOS 27.3 与国行苹果智能将至，Siri AI、iOS 28 与 OLED iPad Air</title>
+      <link>https://www.apple-lab.cn/%e8%8b%b9%e6%9e%9c%e8%bf%91%e6%9c%9f%e5%8a%a8%e6%80%81%e6%b1%87%e6%80%bb%ef%bc%9aios-27-3-%e4%b8%8e%e5%9b%bd%e8%a1%8c%e8%8b%b9%e6%9e%9c%e6%99%ba%e8%83%bd%e5%b0%86%e8%87%b3%ef%bc%8csiri-ai%e3%80%81ios/</link>
+      <guid isPermaLink="true">https://www.apple-lab.cn/%e8%8b%b9%e6%9e%9c%e8%bf%91%e6%9c%9f%e5%8a%a8%e6%80%81%e6%b1%87%e6%80%bb%ef%bc%9aios-27-3-%e4%b8%8e%e5%9b%bd%e8%a1%8c%e8%8b%b9%e6%9e%9c%e6%99%ba%e8%83%bd%e5%b0%86%e8%87%b3%ef%bc%8csiri-ai%e3%80%81ios/</guid>
+      <pubDate>Thu, 03 Dec 2026 14:57:06 GMT</pubDate>
+      <source url="https://www.apple-lab.cn/feed/">极客沙盒 Apple Lab</source>
+    </item>
+    <item>
+      <title>招商软文都发在哪？拆了 413 个链接，七成挤在 7 个域名里</title>
+      <link>https://opengeo.page/observations/peer-softarticles-413/</link>
+      <guid isPermaLink="true">https://opengeo.page/observations/peer-softarticles-413/</guid>
+      <pubDate>Thu, 03 Dec 2026 14:50:00 GMT</pubDate>
+      <source url="https://opengeo.page/observations/index.xml">OpenGEO · 虚实</source>
+    </item>
+    <item>
+      <title>再见了，巴菲特老爷爷</title>
+      <link>https://chattymoney.com/warren-buffett-1930-2026/</link>
+      <guid isPermaLink="true">https://chattymoney.com/warren-buffett-1930-2026/</guid>
+      <pubDate>Thu, 03 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://chattymoney.com/feed/">chattymoney(跟我一起来谈钱)</source>
+    </item>
+    <item>
+      <title>注意：StarRocks 3.5.x 滚动升级触发 MV 全量刷新问题</title>
+      <link>http://crossoverjie.top/2026/07/24/starrocks/StarRocks-rolling-upgrade-MV-force-refresh/</link>
+      <guid isPermaLink="true">http://crossoverjie.top/2026/07/24/starrocks/StarRocks-rolling-upgrade-MV-force-refresh/</guid>
+      <pubDate>Thu, 03 Dec 2026 13:50:42 GMT</pubDate>
+      <source url="https://crossoverjie.top/atom.xml">crossoverJie's Blog</source>
+    </item>
+    <item>
+      <title>科学上网入门（2026）：VPN、机场、VPS 三大方案怎么选、从原理到上手</title>
+      <link>https://aikits.cc/science-internet-guide/</link>
+      <guid isPermaLink="true">https://aikits.cc/science-internet-guide/</guid>
+      <pubDate>Thu, 03 Dec 2026 13:00:00 GMT</pubDate>
+      <source url="https://aisurf.cc/rss.xml">AI 冲浪指南</source>
+    </item>
+    <item>
+      <title>无用命途：名不副实小商品，电视节目BGM</title>
+      <link>https://blog.mfwt.top/index.php/archives/1755/</link>
+      <guid isPermaLink="true">https://blog.mfwt.top/index.php/archives/1755/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:53:34 GMT</pubDate>
+      <source url="https://blog.mfwt.top/index.php/feed/">枫林灯语</source>
+    </item>
+    <item>
+      <title>当所有人都在搞云原生，芬兰人选择了 useradd —— Pulsed Media Seedbox 另类测评</title>
+      <link>https://dmesg.app/pulsedmedia-seedbox.html</link>
+      <guid isPermaLink="true">https://dmesg.app/pulsedmedia-seedbox.html</guid>
+      <pubDate>Thu, 03 Dec 2026 12:34:22 GMT</pubDate>
+      <source url="https://dmesg.app/feed">土豆不好吃</source>
+    </item>
+    <item>
+      <title>論文乙餘劄</title>
+      <link>https://white-ceiling.bearblog.dev/6555/</link>
+      <guid isPermaLink="true">https://white-ceiling.bearblog.dev/6555/</guid>
+      <pubDate>Thu, 03 Dec 2026 11:56:50 GMT</pubDate>
+      <source url="https://white-ceiling.bearblog.dev/feed/">鵝庵筆記</source>
+    </item>
+    <item>
+      <title>2026年12月03日</title>
+      <link>https://www.essay.ink/essays/pnbyscojtrjhibsfnfpr</link>
+      <guid isPermaLink="true">https://www.essay.ink/essays/pnbyscojtrjhibsfnfpr</guid>
+      <pubDate>Thu, 03 Dec 2026 11:23:31 GMT</pubDate>
+      <source url="https://www.essay.ink/ironben/rss.xml">Ironben's essay</source>
+    </item>
+    <item>
+      <title>第二本驾驶证</title>
+      <link>https://www.imcry.vip/post/2026-12-3-1907/</link>
+      <guid isPermaLink="true">https://www.imcry.vip/post/2026-12-3-1907/</guid>
+      <pubDate>Thu, 03 Dec 2026 11:07:35 GMT</pubDate>
+      <source url="https://www.imcry.vip/index.xml">初然忆</source>
+    </item>
+    <item>
+      <title>2026-12-03-学习问答</title>
+      <link>https://www.ranjl.cn/web/articles/2026-12-03-学习记录</link>
+      <guid isPermaLink="true">https://www.ranjl.cn/web/articles/2026-12-03-学习记录</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:08 GMT</pubDate>
+      <source url="https://www.ranjl.cn/api/feed.xml">冉江龙的个人空间</source>
+    </item>
+    <item>
+      <title>【牛GN】使命召唤：现代战争老三部曲（4、6、8）</title>
+      <link>https://www.naive514.top/posts/d1d64a11b71a/</link>
+      <guid isPermaLink="true">https://www.naive514.top/posts/d1d64a11b71a/</guid>
+      <pubDate>Thu, 03 Dec 2026 07:56:57 GMT</pubDate>
+      <source url="https://naive514.top/atom.xml">俟河清</source>
+    </item>
+    <item>
+      <title>Home</title>
+      <link>https://wiki-power.com/?utm_source=documentation&amp;utm_medium=RSS&amp;utm_campaign=feed-syndication</link>
+      <guid isPermaLink="true">https://wiki-power.com/?utm_source=documentation&amp;utm_medium=RSS&amp;utm_campaign=feed-syndication</guid>
+      <pubDate>Thu, 03 Dec 2026 07:51:08 GMT</pubDate>
+      <source url="https://wiki-power.com/feed_rss_updated.xml">Power's Wiki</source>
+    </item>
+    <item>
+      <title>更换 Homebrew 带来的问题处理</title>
+      <link>http://www.popsite.cn/2026/11/30/20261130-sweep-homebrew-legacy/</link>
+      <guid isPermaLink="true">http://www.popsite.cn/2026/11/30/20261130-sweep-homebrew-legacy/</guid>
+      <pubDate>Thu, 03 Dec 2026 07:29:41 GMT</pubDate>
+      <source url="https://popsite.cn/atom.xml">大江小浪</source>
+    </item>
+    <item>
+      <title>OPPO PFFM10（OPPO Find X5）成功获取临时Root</title>
+      <link>https://blog.goodboyboy.top/posts/313194794.html</link>
+      <guid isPermaLink="true">https://blog.goodboyboy.top/posts/313194794.html</guid>
+      <pubDate>Thu, 03 Dec 2026 06:08:23 GMT</pubDate>
+      <source url="https://blog.goodboyboy.top/atom.xml">GoodBoyboy 's Blog</source>
+    </item>
+    <item>
+      <title>为什么看对了方向还是亏钱：从 MAE 止损数据、两次出局原则到挂单即忘</title>
+      <link>https://blog.forecho.com/why-you-still-cant-make-money-even-if-you-read-the-market-right.html</link>
+      <guid isPermaLink="true">https://blog.forecho.com/why-you-still-cant-make-money-even-if-you-read-the-market-right.html</guid>
+      <pubDate>Thu, 03 Dec 2026 05:30:00 GMT</pubDate>
+      <source url="https://blog.forecho.com/atom.xml">forecho 的独立博客</source>
+    </item>
+    <item>
+      <title>小米14 体验报告</title>
+      <link>https://roy.wang/xiaomi-14-experience/</link>
+      <guid isPermaLink="true">https://roy.wang/xiaomi-14-experience/</guid>
+      <pubDate>Thu, 03 Dec 2026 04:58:13 GMT</pubDate>
+      <source url="https://roy.wang/feed/">ROYWANG</source>
+    </item>
+    <item>
+      <title>反AI人机评论的一个思路</title>
+      <link>https://moyu.blog/2505.html</link>
+      <guid isPermaLink="true">https://moyu.blog/2505.html</guid>
+      <pubDate>Thu, 03 Dec 2026 04:27:00 GMT</pubDate>
+      <source url="https://moyu.blog/feed">摸鱼小窝</source>
+    </item>
+    <item>
+      <title>比芯片更隐蔽的降维打击：未来 20 年定义中美博弈的核心战局，是“算力出口”</title>
+      <link>https://codechina.org/2026/12/ai-compute-exports</link>
+      <guid isPermaLink="true">https://codechina.org/2026/12/ai-compute-exports</guid>
+      <pubDate>Thu, 03 Dec 2026 03:22:19 GMT</pubDate>
+      <source url="https://codechina.org/feed/">Tinyfool的中文Blog</source>
+    </item>
+    <item>
+      <title>没有数据勿谈智能：揭秘我的数据底座</title>
+      <link>https://ourai.ws/posts/introducing-my-data-foundation/</link>
+      <guid isPermaLink="true">https://ourai.ws/posts/introducing-my-data-foundation/</guid>
+      <pubDate>Thu, 03 Dec 2026 02:17:07 GMT</pubDate>
+      <source url="https://ourai.ws/atom.xml">欧雷流</source>
+    </item>
+    <item>
+      <title>PicView图览 跨平台图片查看工具 — 造轮子系列（2）</title>
+      <link>https://zhongxiaojie.cn/post/2571/</link>
+      <guid isPermaLink="true">https://zhongxiaojie.cn/post/2571/</guid>
+      <pubDate>Thu, 03 Dec 2026 01:45:20 GMT</pubDate>
+      <source url="https://h4ck.org.cn/feed/">obaby@mars</source>
+    </item>
+    <item>
+      <title>长期主义</title>
+      <link>https://ioerr.github.io/posts/changqi-zhuyi/</link>
+      <guid isPermaLink="true">https://ioerr.github.io/posts/changqi-zhuyi/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://ioerr.github.io/index.xml">读写错误</source>
+    </item>
+    <item>
+      <title>独立开发变现周刊（第168期） : 预算管理，月入2万美元</title>
+      <link>https://www.ezindie.com/weekly/issue-168</link>
+      <guid isPermaLink="true">https://www.ezindie.com/weekly/issue-168</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://www.ezindie.com/feed/rss.xml">独立开发变现周刊</source>
+    </item>
+    <item>
+      <title>ty 1.0 正式发布，极速的 Python 类型检查器和语言服务器</title>
+      <link>https://datashare-duo.github.io/datashare-blog/posts/Python%E5%9F%BA%E7%A1%80%E5%BA%93/20261203-ty-1.0-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83%EF%BC%8C%E6%9E%81%E9%80%9F%E7%9A%84%20Python%20%E7%B1%BB%E5%9E%8B%E6%A3%80%E6%9F%A5%E5%99%A8%E5%92%8C%E8%AF%AD%E8%A8%80%E6%9C%8D%E5%8A%A1%E5%99%A8/</link>
+      <guid isPermaLink="true">https://datashare-duo.github.io/datashare-blog/posts/Python%E5%9F%BA%E7%A1%80%E5%BA%93/20261203-ty-1.0-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83%EF%BC%8C%E6%9E%81%E9%80%9F%E7%9A%84%20Python%20%E7%B1%BB%E5%9E%8B%E6%A3%80%E6%9F%A5%E5%99%A8%E5%92%8C%E8%AF%AD%E8%A8%80%E6%9C%8D%E5%8A%A1%E5%99%A8/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://datashare-duo.github.io/datashare-blog/rss.xml">DataShare 数据人阿多</source>
+    </item>
+    <item>
+      <title>ChatGPT Dot 日常使用记录</title>
+      <link>https://anotherdayu.com/how-i-use-dots/</link>
+      <guid isPermaLink="true">https://anotherdayu.com/how-i-use-dots/</guid>
+      <pubDate>Wed, 02 Dec 2026 23:13:28 GMT</pubDate>
+      <source url="https://anotherdayu.com/feed/">Another Dayu</source>
+    </item>
+    <item>
+      <title>【转载】[冯冀]后 AI 时代最重要的问题</title>
+      <link>https://forcheetah.github.io/2026/12/03/Article06/</link>
+      <guid isPermaLink="true">https://forcheetah.github.io/2026/12/03/Article06/</guid>
+      <pubDate>Wed, 02 Dec 2026 16:18:40 GMT</pubDate>
+      <source url="https://forcheetah.github.io/atom.xml">暮冬Z羡慕的博客</source>
+    </item>
+    <item>
+      <title>吐槽米家激光投影仪L185JCN</title>
+      <link>https://blog.fyun.org/mi-home.html</link>
+      <guid isPermaLink="true">https://blog.fyun.org/mi-home.html</guid>
+      <pubDate>Wed, 02 Dec 2026 16:01:00 GMT</pubDate>
+      <source url="https://blog.fyun.org/feed">ZhensJoke 飞云算</source>
+    </item>
+    <item>
+      <title>读书小结二十</title>
+      <link>https://jubeny.com/2026/12/book-summaries-20/</link>
+      <guid isPermaLink="true">https://jubeny.com/2026/12/book-summaries-20/</guid>
+      <pubDate>Wed, 02 Dec 2026 15:29:31 GMT</pubDate>
+      <source url="https://jubeny.com/feed.xml">渚碧</source>
+    </item>
+    <item>
+      <title>32 开的小书才是最适合阅读的书</title>
+      <link>https://huhuhang.com/post/thinking/why-i-prefer-pocket-sized-books</link>
+      <guid isPermaLink="true">https://huhuhang.com/post/thinking/why-i-prefer-pocket-sized-books</guid>
+      <pubDate>Wed, 02 Dec 2026 15:09:00 GMT</pubDate>
+      <source url="https://huhuhang.com/feed">HUHUHANG</source>
+    </item>
+    <item>
+      <title>三百九十倍与五万五千倍——巴菲特去世这天读到的一篇文章</title>
+      <link>https://www.fengcan.net/buffett-and-the-baseline/</link>
+      <guid isPermaLink="true">https://www.fengcan.net/buffett-and-the-baseline/</guid>
+      <pubDate>Wed, 02 Dec 2026 14:31:34 GMT</pubDate>
+      <source url="https://www.fengcan.net/feed/">创见思考</source>
+    </item>
+    <item>
+      <title>超越 Coding Agent：重新构建一个持续运转的 Loop 软件工厂</title>
+      <link>http://www.phodal.com/blog/software-factory-beyond-coding-agent/</link>
+      <guid isPermaLink="true">http://www.phodal.com/blog/software-factory-beyond-coding-agent/</guid>
+      <pubDate>Wed, 02 Dec 2026 14:25:00 GMT</pubDate>
+      <source url="https://www.phodal.com/blog/feeds/rss/">全栈应用开发:精益实践</source>
+    </item>
+    <item>
+      <title>AI Agent 到底怎么用？拿一件反复做的工作从头跑一遍</title>
+      <link>https://yangxuan.ai/ai-agent-%e5%88%b0%e5%ba%95%e6%80%8e%e4%b9%88%e7%94%a8%ef%bc%9f%e6%8b%bf%e4%b8%80%e4%bb%b6%e5%8f%8d%e5%a4%8d%e5%81%9a%e7%9a%84%e5%b7%a5%e4%bd%9c%e4%bb%8e%e5%a4%b4%e8%b7%91%e4%b8%80%e9%81%8d/</link>
+      <guid isPermaLink="true">https://yangxuan.ai/ai-agent-%e5%88%b0%e5%ba%95%e6%80%8e%e4%b9%88%e7%94%a8%ef%bc%9f%e6%8b%bf%e4%b8%80%e4%bb%b6%e5%8f%8d%e5%a4%8d%e5%81%9a%e7%9a%84%e5%b7%a5%e4%bd%9c%e4%bb%8e%e5%a4%b4%e8%b7%91%e4%b8%80%e9%81%8d/</guid>
+      <pubDate>Wed, 02 Dec 2026 13:38:41 GMT</pubDate>
+      <source url="https://yangxuan.ai/feed/">杨轩的博客:AI×投资实盘记录</source>
+    </item>
+    <item>
+      <title>写什么都没人喜欢</title>
+      <link>https://pens.me/nobody-likes-what-i-write/</link>
+      <guid isPermaLink="true">https://pens.me/nobody-likes-what-i-write/</guid>
+      <pubDate>Wed, 02 Dec 2026 12:55:41 GMT</pubDate>
+      <source url="https://pens.me/feed/">Pens.me</source>
+    </item>
+    <item>
+      <title>神箭手</title>
+      <link>http://wangyikai.com/?p=3815</link>
+      <guid isPermaLink="true">http://wangyikai.com/?p=3815</guid>
+      <pubDate>Wed, 02 Dec 2026 12:32:31 GMT</pubDate>
+      <source url="http://wangyikai.com/?feed=rss2">王宜楷工作室</source>
+    </item>
+    <item>
+      <title>像素键盘手个人品牌互动站 bug.pm 正式上线：16年闯关图鉴、6款上线 App 与 BBP 公开实验室</title>
+      <link>https://bug.pm</link>
+      <guid isPermaLink="true">https://bug.pm</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://bug.pm/rss.xml">像素键盘手</source>
+    </item>
+    <item>
+      <title>Markon Review Weekly Express #37</title>
+      <link>https://markonreview.com/2026/12/02/markon-review-weekly-express-37/</link>
+      <guid isPermaLink="true">https://markonreview.com/2026/12/02/markon-review-weekly-express-37/</guid>
+      <pubDate>Wed, 02 Dec 2026 06:50:48 GMT</pubDate>
+      <source url="https://markonreview.com/rss/">Markon Review</source>
+    </item>
+    <item>
+      <title>VPS Manager Pro (Web SSH Terminal)</title>
+      <link>https://ednovas.xyz/2025/12/31/vps-manager-pro/</link>
+      <guid isPermaLink="true">https://ednovas.xyz/2025/12/31/vps-manager-pro/</guid>
+      <pubDate>Wed, 02 Dec 2026 04:31:55 GMT</pubDate>
+      <source url="https://ednovas.xyz/atom.xml">EdNovas的小站</source>
+    </item>
+    <item>
+      <title>喊完“慢一点”照旧打折，这回 AI 大佬真把刹车踩下去了</title>
+      <link>http://wjd.name/ai-giants-hit-the-brakes/</link>
+      <guid isPermaLink="true">http://wjd.name/ai-giants-hit-the-brakes/</guid>
+      <pubDate>Wed, 02 Dec 2026 02:45:17 GMT</pubDate>
+      <source url="http://wjd.name/feed/">王佳冬中文博客</source>
+    </item>
+    <item>
+      <title>大同随笔</title>
+      <link>https://deanchen.me/travel/essay/2026/12/02/datong-trip.html</link>
+      <guid isPermaLink="true">https://deanchen.me/travel/essay/2026/12/02/datong-trip.html</guid>
+      <pubDate>Wed, 02 Dec 2026 01:50:00 GMT</pubDate>
+      <source url="https://deanchen.me/feed.xml">Dean Chen</source>
+    </item>
+    <item>
+      <title>当博客沦为AI生成文字的流水线</title>
+      <link>https://jame.work/html/other/20r</link>
+      <guid isPermaLink="true">https://jame.work/html/other/20r</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://jame.work/feed.xml">Jame</source>
+    </item>
+    <item>
+      <title>UCG Fiber等所有A73路由器和网络设备平台可能多数存在极低概率的短暂cpu freeze卡死缺陷</title>
+      <link>https://wusiyu.me/ucg-fiber-and-other-a73-router-lack-erratum-858921-may-system-freeze/</link>
+      <guid isPermaLink="true">https://wusiyu.me/ucg-fiber-and-other-a73-router-lack-erratum-858921-may-system-freeze/</guid>
+      <pubDate>Tue, 01 Dec 2026 19:37:06 GMT</pubDate>
+      <source url="https://wusiyu.me/feed/">WuSiYu Blog</source>
+    </item>
+    <item>
+      <title>关于PCLPoC</title>
+      <link>https://blog.watermelonabc.top/p/about-pclpoc/</link>
+      <guid isPermaLink="true">https://blog.watermelonabc.top/p/about-pclpoc/</guid>
+      <pubDate>Tue, 01 Dec 2026 17:02:47 GMT</pubDate>
+      <source url="https://blog.watermelonabc.top/atom.xml">Watermelonabc的Blog</source>
+    </item>
+    <item>
+      <title>Toots 446 2026 Nov.15 - Nov.21</title>
+      <link>https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261121/</link>
+      <guid isPermaLink="true">https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261121/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:09:59 GMT</pubDate>
+      <source url="http://z.arlmy.me/atom.xml">素生</source>
+    </item>
+    <item>
+      <title>FooCloud 不是 NFS</title>
+      <link>http://afoo.me/posts/2026-12-02-foocloud-is-NOT-NFS.html</link>
+      <guid isPermaLink="true">http://afoo.me/posts/2026-12-02-foocloud-is-NOT-NFS.html</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://afoo.me/feeds.xml">福强说 一个架构士的思考与沉淀</source>
+    </item>
+    <item>
+      <title>如何管理一个 Agent 舰队</title>
+      <link>https://wener.me/story/how-to-manage-an-agent-fleet</link>
+      <guid isPermaLink="true">https://wener.me/story/how-to-manage-an-agent-fleet</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://wener.me/story/rss.xml">Wener's Live &amp; Life</source>
+    </item>
+    <item>
+      <title>圣寿寺：偷个大足不要钱的晚秋</title>
+      <link>https://macin.org/2026/12/01/da-zu-sheng-shou-si/</link>
+      <guid isPermaLink="true">https://macin.org/2026/12/01/da-zu-sheng-shou-si/</guid>
+      <pubDate>Tue, 01 Dec 2026 15:28:20 GMT</pubDate>
+      <source url="https://www.macin.org/atom.xml">Macin</source>
+    </item>
+    <item>
+      <title>2026年12月JR站台推人事件</title>
+      <link>https://springwood.me/JR-accident-2026-12/</link>
+      <guid isPermaLink="true">https://springwood.me/JR-accident-2026-12/</guid>
+      <pubDate>Tue, 01 Dec 2026 15:00:00 GMT</pubDate>
+      <source url="https://springwood.me/feed/">沉舟侧畔 Blog</source>
+    </item>
+    <item>
+      <title>在 Compose 里复刻 Telegram 的返回和切换</title>
+      <link>https://hyoban.cc/telegram-back</link>
+      <guid isPermaLink="true">https://hyoban.cc/telegram-back</guid>
+      <pubDate>Tue, 01 Dec 2026 13:00:00 GMT</pubDate>
+      <source url="https://hyoban.cc/rss.xml">Hyoban</source>
+    </item>
+    <item>
+      <title>手机砸在脸上</title>
+      <link>https://www.iccat.cn/blog/2026/12/01/bairimeng.html</link>
+      <guid isPermaLink="true">https://www.iccat.cn/blog/2026/12/01/bairimeng.html</guid>
+      <pubDate>Tue, 01 Dec 2026 12:41:23 GMT</pubDate>
+      <source url="https://www.iccat.cn/feed">屹铭说</source>
+    </item>
+    <item>
+      <title>November 2026 Photo Dump</title>
+      <link>https://impatrick.blog/november-2026-photo-dump/</link>
+      <guid isPermaLink="true">https://impatrick.blog/november-2026-photo-dump/</guid>
+      <pubDate>Tue, 01 Dec 2026 11:48:36 GMT</pubDate>
+      <source url="https://impatrick.blog/feed/">Im Patrick</source>
+    </item>
+    <item>
+      <title>将武大 MAAS 发的鸡蛋添加到 Magpie</title>
+      <link>https://www.miaoer.net/posts/blog/magpie-whu-maas</link>
+      <guid isPermaLink="true">https://www.miaoer.net/posts/blog/magpie-whu-maas</guid>
+      <pubDate>Tue, 01 Dec 2026 10:19:52 GMT</pubDate>
+      <source url="https://www.miaoer.net/feed">喵二の小博客</source>
+    </item>
+    <item>
+      <title>寫作的動機</title>
+      <link>https://blog.supergrey.uk/motivation-of-writing/</link>
+      <guid isPermaLink="true">https://blog.supergrey.uk/motivation-of-writing/</guid>
+      <pubDate>Tue, 01 Dec 2026 10:07:56 GMT</pubDate>
+      <source url="https://supergrey.bearblog.dev/feed/">SuperGrey的笔记本</source>
+    </item>
+    <item>
+      <title>soc运营入职后的见与解</title>
+      <link>http://www.maonie.top/2026/09/12/%E6%9C%89%E5%85%B3%E5%AE%89%E5%85%A8%E8%BF%90%E8%90%A5%E7%9A%84%E8%A7%81%E4%B8%8E%E8%A7%A3/</link>
+      <guid isPermaLink="true">http://www.maonie.top/2026/09/12/%E6%9C%89%E5%85%B3%E5%AE%89%E5%85%A8%E8%BF%90%E8%90%A5%E7%9A%84%E8%A7%81%E4%B8%8E%E8%A7%A3/</guid>
+      <pubDate>Tue, 01 Dec 2026 07:36:49 GMT</pubDate>
+      <source url="https://www.maonie.top/atom.xml">猫涅的技术博客</source>
+    </item>
+    <item>
+      <title>2026开发者还能在哪些平台赚被动收入？我调研了几十个平台，给你一个答案</title>
+      <link>https://koukyo.site/posts/developer-passive-income-platform-research/</link>
+      <guid isPermaLink="true">https://koukyo.site/posts/developer-passive-income-platform-research/</guid>
+      <pubDate>Tue, 01 Dec 2026 07:00:00 GMT</pubDate>
+      <source url="https://koukyo.site/rss.xml">koukyo.</source>
+    </item>
+    <item>
+      <title>HA接入大模型测试</title>
+      <link>https://wangjiezhe.com/posts/2026-11-27-HA-MCP-Test/</link>
+      <guid isPermaLink="true">https://wangjiezhe.com/posts/2026-11-27-HA-MCP-Test/</guid>
+      <pubDate>Tue, 01 Dec 2026 06:21:51 GMT</pubDate>
+      <source url="https://wangjiezhe.com/atom.xml">如鱼饮水</source>
+    </item>
+    <item>
+      <title>11月练习小结</title>
+      <link>https://mag267.github.io/2026/11/30/summary-nov26/</link>
+      <guid isPermaLink="true">https://mag267.github.io/2026/11/30/summary-nov26/</guid>
+      <pubDate>Tue, 01 Dec 2026 05:29:34 GMT</pubDate>
+      <source url="https://mag267.github.io/atom.xml">Mag‘s Blog</source>
+    </item>
+    <item>
+      <title>类名后面那串数字：把 CSS Modules 搬进仓颉宏</title>
+      <link>https://ystyle.top/2026/12/01/cjxt-css-scope/</link>
+      <guid isPermaLink="true">https://ystyle.top/2026/12/01/cjxt-css-scope/</guid>
+      <pubDate>Tue, 01 Dec 2026 04:00:00 GMT</pubDate>
+      <source url="https://ystyle.top/atom.xml">东方星痕</source>
+    </item>
+    <item>
+      <title>别再让 AI 扮演专家了</title>
+      <link>https://monkeyke.com/posts/%E5%88%AB%E5%86%8D%E8%AE%A9-ai-%E6%89%AE%E6%BC%94%E4%B8%93%E5%AE%B6%E4%BA%86/</link>
+      <guid isPermaLink="true">https://monkeyke.com/posts/%E5%88%AB%E5%86%8D%E8%AE%A9-ai-%E6%89%AE%E6%BC%94%E4%B8%93%E5%AE%B6%E4%BA%86/</guid>
+      <pubDate>Tue, 01 Dec 2026 02:00:00 GMT</pubDate>
+      <source url="https://monkeyke.com/index.xml">猿客随笔</source>
+    </item>
+    <item>
+      <title>与自己和解</title>
+      <link>https://hellokar.org/blog/2026-12-01-%E4%B8%8E%E8%87%AA%E5%B7%B1%E5%92%8C%E8%A7%A3/</link>
+      <guid isPermaLink="true">https://hellokar.org/blog/2026-12-01-%E4%B8%8E%E8%87%AA%E5%B7%B1%E5%92%8C%E8%A7%A3/</guid>
+      <pubDate>Tue, 01 Dec 2026 01:00:00 GMT</pubDate>
+      <source url="https://hellokar.org/rss.xml">Kar'Blog Kar Chan</source>
+    </item>
+    <item>
+      <title>周易雅说卦序歌</title>
+      <link>https://chegva.com/6778.html</link>
+      <guid isPermaLink="true">https://chegva.com/6778.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:38:56 GMT</pubDate>
+      <source url="https://chegva.com/feed/">安志合的学习博客</source>
+    </item>
+    <item>
+      <title>使用 Anubis 拦截 AI 爬虫</title>
+      <link>https://www.himiku.com/archives/anubis.html</link>
+      <guid isPermaLink="true">https://www.himiku.com/archives/anubis.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://www.himiku.com/feed">初之音</source>
+    </item>
+    <item>
+      <title>日语です、ます、だ关系</title>
+      <link>https://blog.kawabatayasunari.com/posts/japanese-learn/%E6%97%A5%E8%AF%AD%E3%81%A7%E3%81%99%E3%81%BE%E3%81%99%E3%81%A0%E5%85%B3%E7%B3%BB/</link>
+      <guid isPermaLink="true">https://blog.kawabatayasunari.com/posts/japanese-learn/%E6%97%A5%E8%AF%AD%E3%81%A7%E3%81%99%E3%81%BE%E3%81%99%E3%81%A0%E5%85%B3%E7%B3%BB/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://blog.kawabatayasunari.com/rss.xml">QingCCL</source>
+    </item>
+    <item>
+      <title>微信聊天整理与业务分析</title>
+      <link>https://anagnoraxis.com/builds/wechat-business-analysis/</link>
+      <guid isPermaLink="true">https://anagnoraxis.com/builds/wechat-business-analysis/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://anagnoraxis.com/rss.xml">Anagnoraxis</source>
+    </item>
+    <item>
+      <title>x86_64汇编学习网站</title>
+      <link>https://evanwindproof.top/blog/assembly/</link>
+      <guid isPermaLink="true">https://evanwindproof.top/blog/assembly/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://evanwindproof.top/rss.xml">Evan Windproof</source>
+    </item>
+    <item>
+      <title>拆解注意力机制：Q、K、V 到底在做什么</title>
+      <link>https://jaketao.com/transformer-attention-qkv</link>
+      <guid isPermaLink="true">https://jaketao.com/transformer-attention-qkv</guid>
+      <pubDate>Mon, 30 Nov 2026 20:58:22 GMT</pubDate>
+      <source url="https://jaketao.com/feed">Jing Blog</source>
+    </item>
+    <item>
+      <title>WorkBuddy and TokenHub - When AI Office Is Worth Paying For</title>
+      <link>https://zhuzihan.com/sop/ads/tencent-workbuddy.html</link>
+      <guid isPermaLink="true">https://zhuzihan.com/sop/ads/tencent-workbuddy.html</guid>
+      <pubDate>Mon, 30 Nov 2026 20:30:00 GMT</pubDate>
+      <source url="https://zhuzihan.com/feed.rss">SIMON BLOG</source>
+    </item>
+    <item>
+      <title>加拿大滑铁卢大学本科学位要求学生有 6 段 4 个月的实习</title>
+      <link>https://freemanjiang.com/waterloo</link>
+      <guid isPermaLink="true">https://freemanjiang.com/waterloo</guid>
+      <pubDate>Mon, 30 Nov 2026 17:21:38 GMT</pubDate>
+      <source url="https://www.owenyoung.com/latest/feed">Owen的博客</source>
+    </item>
+    <item>
+      <title>盐酸度洛西汀</title>
+      <link>https://daimajia.com/2026/12/01/%e7%9b%90%e9%85%b8%e5%ba%a6%e6%b4%9b%e8%a5%bf%e6%b1%80/</link>
+      <guid isPermaLink="true">https://daimajia.com/2026/12/01/%e7%9b%90%e9%85%b8%e5%ba%a6%e6%b4%9b%e8%a5%bf%e6%b1%80/</guid>
+      <pubDate>Mon, 30 Nov 2026 16:25:43 GMT</pubDate>
+      <source url="https://daimajia.com/feed">代码家</source>
+    </item>
+    <item>
+      <title>Markdown 特性测试</title>
+      <link>https://dsy4567.github.io/blog/markdown-test/</link>
+      <guid isPermaLink="true">https://dsy4567.github.io/blog/markdown-test/</guid>
+      <pubDate>Mon, 30 Nov 2026 16:16:17 GMT</pubDate>
+      <source url="https://dsy4567.github.io/rss.xml">dsy4567 的小站</source>
+    </item>
+    <item>
+      <title>最近使用AI的经历和感受</title>
+      <link>https://mabbs.github.io/2026/12/01/ai.html</link>
+      <guid isPermaLink="true">https://mabbs.github.io/2026/12/01/ai.html</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <source url="https://mabbs.github.io/atom.xml">Mayx的博客</source>
+    </item>
+    <item>
+      <title>HyperOS 自定义主题-纯黑</title>
+      <link>https://elmagnifico.tech/2026/12/01/HyperOS4-Theme/</link>
+      <guid isPermaLink="true">https://elmagnifico.tech/2026/12/01/HyperOS4-Theme/</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <source url="http://elmagnifico.tech/feed.xml">elmagnifico</source>
+    </item>
+    <item>
+      <title>近况与思考</title>
+      <link>https://blog.peter267.com/posts/post48/</link>
+      <guid isPermaLink="true">https://blog.peter267.com/posts/post48/</guid>
+      <pubDate>Mon, 30 Nov 2026 15:59:00 GMT</pubDate>
+      <source url="https://blog.peter267.com/atom.xml">Peter267</source>
+    </item>
+    <item>
+      <title>博客二周年，兼谈：创作的“灵魂”</title>
+      <link>https://blog.neoluminos.net/2026/11/30/2nd-Anniversary/</link>
+      <guid isPermaLink="true">https://blog.neoluminos.net/2026/11/30/2nd-Anniversary/</guid>
+      <pubDate>Mon, 30 Nov 2026 15:40:00 GMT</pubDate>
+      <source url="https://blog.neoluminos.net/atom.xml">Neoluminos</source>
+    </item>
+    <item>
+      <title>把已安装的 Ubuntu 迁移到 Btrfs 子卷布局</title>
+      <link>https://www.imaegoo.com/2026/ubuntu-btrfs-subvolume-migration/</link>
+      <guid isPermaLink="true">https://www.imaegoo.com/2026/ubuntu-btrfs-subvolume-migration/</guid>
+      <pubDate>Mon, 30 Nov 2026 14:00:00 GMT</pubDate>
+      <source url="https://www.imaegoo.com/atom.xml">iMaeGoo's Blog</source>
+    </item>
+    <item>
+      <title>我的代码我做主 - 肘子的 Swift 周报 #164</title>
+      <link>https://fatbobman.com/zh/weekly/issue-164/</link>
+      <guid isPermaLink="true">https://fatbobman.com/zh/weekly/issue-164/</guid>
+      <pubDate>Mon, 30 Nov 2026 14:00:00 GMT</pubDate>
+      <source url="https://fatbobman.com/zh/rss.xml">肘子的 Swift 记事本</source>
+    </item>
+    <item>
+      <title>AI 时代，组织该怎么变？三家大厂刚给出三个答案</title>
+      <link>https://zxs.io/article/2241</link>
+      <guid isPermaLink="true">https://zxs.io/article/2241</guid>
+      <pubDate>Mon, 30 Nov 2026 13:25:09 GMT</pubDate>
+      <source url="https://zxs.io/feed">XINDOO的博客</source>
+    </item>
+    <item>
+      <title>视野修炼第139期 | AI 不会让时间变多</title>
+      <link>https://sugarat.top/weekly/2026-11-30.html</link>
+      <guid isPermaLink="true">https://sugarat.top/weekly/2026-11-30.html</guid>
+      <pubDate>Mon, 30 Nov 2026 13:02:51 GMT</pubDate>
+      <source url="https://sugarat.top/feed.rss">粥里有勺糖</source>
+    </item>
+    <item>
+      <title>为什么我总是想要去做些什么？</title>
+      <link>https://cavill.site/articles/why-i-always-want-to-do-something/</link>
+      <guid isPermaLink="true">https://cavill.site/articles/why-i-always-want-to-do-something/</guid>
+      <pubDate>Mon, 30 Nov 2026 12:03:54 GMT</pubDate>
+      <source url="https://cavill.site/rss.xml">栖迟处</source>
+    </item>
+    <item>
+      <title>#24徒步看秋的十一月月报</title>
+      <link>https://isming.me/2026-11-november-summary/?utm_source=rss</link>
+      <guid isPermaLink="true">https://isming.me/2026-11-november-summary/?utm_source=rss</guid>
+      <pubDate>Mon, 30 Nov 2026 11:52:24 GMT</pubDate>
+      <source url="https://isming.me/index.xml">码农明明桑</source>
+    </item>
+    <item>
+      <title>欧卡 2 1.62 模组发布 – 熏黑尾灯改装件模组</title>
+      <link>https://wuminboke.site/uncategorized/ets2-smoked-taillight-for-all-trucks-mod/</link>
+      <guid isPermaLink="true">https://wuminboke.site/uncategorized/ets2-smoked-taillight-for-all-trucks-mod/</guid>
+      <pubDate>Mon, 30 Nov 2026 11:10:41 GMT</pubDate>
+      <source url="https://wuminboke.site/feed/">无名博客</source>
+    </item>
+    <item>
+      <title>软件工厂</title>
+      <link>https://blog.lyric.im/p/software-factory</link>
+      <guid isPermaLink="true">https://blog.lyric.im/p/software-factory</guid>
+      <pubDate>Mon, 30 Nov 2026 10:27:17 GMT</pubDate>
+      <source url="https://quaily.com/lyric/feed/atom">Lyric</source>
+    </item>
+    <item>
+      <title>20261130的胡言乱语</title>
+      <link>https://www.bboy.app/2026/11/30/20261130%E7%9A%84%E8%83%A1%E8%A8%80%E4%B9%B1%E8%AF%AD/</link>
+      <guid isPermaLink="true">https://www.bboy.app/2026/11/30/20261130%E7%9A%84%E8%83%A1%E8%A8%80%E4%B9%B1%E8%AF%AD/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:55:16 GMT</pubDate>
+      <source url="https://www.bboy.app/atom.xml">bboysoul的博客</source>
+    </item>
+    <item>
+      <title>20261127</title>
+      <link>https://61.life/2026/1127</link>
+      <guid isPermaLink="true">https://61.life/2026/1127</guid>
+      <pubDate>Mon, 30 Nov 2026 09:34:00 GMT</pubDate>
+      <source url="https://61.life/feed/post.xml">61's life</source>
+    </item>
+    <item>
+      <title>中国大陆人员开通 Stripe 打通出海收款链路</title>
+      <link>https://tao.zz.ac/stripe-for-cn.html</link>
+      <guid isPermaLink="true">https://tao.zz.ac/stripe-for-cn.html</guid>
+      <pubDate>Mon, 30 Nov 2026 05:47:22 GMT</pubDate>
+      <source url="https://tao.zz.ac/feed.xml">涛叔</source>
+    </item>
+    <item>
+      <title>中文 AI 社区圈之迷思──记杭州 Grok Bot 线下活动</title>
+      <link>https://changyo.me/posts/2026/11/reflection-on-chinese-ai-community/</link>
+      <guid isPermaLink="true">https://changyo.me/posts/2026/11/reflection-on-chinese-ai-community/</guid>
+      <pubDate>Mon, 30 Nov 2026 05:12:25 GMT</pubDate>
+      <source url="https://changyo.me/index.xml">ChangYo's Blog</source>
+    </item>
+    <item>
+      <title>GitHub 热门项目周刊 · 第 39 期 · 2026 年第 49 周</title>
+      <link>https://www.dqzboy.com/20487.html</link>
+      <guid isPermaLink="true">https://www.dqzboy.com/20487.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:07:41 GMT</pubDate>
+      <source url="https://www.dqzboy.com/feed">浅时光博客</source>
+    </item>
+    <item>
+      <title>【Git 内部】Git Inside：内部数据、结构、文件格式与设计哲学</title>
+      <link>https://quant67.com/post/git-internals/index.html</link>
+      <guid isPermaLink="true">https://quant67.com/post/git-internals/index.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://quant67.com/rss.xml">土法炼钢兴趣小组的博客</source>
+    </item>
+    <item>
+      <title>从买方转卖方</title>
+      <link>https://jasonleehere.com/blog/2026-11-30-%E4%BB%8E%E4%B9%B0%E6%96%B9%E8%BD%AC%E5%8D%96%E6%96%B9/</link>
+      <guid isPermaLink="true">https://jasonleehere.com/blog/2026-11-30-%E4%BB%8E%E4%B9%B0%E6%96%B9%E8%BD%AC%E5%8D%96%E6%96%B9/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://jasonleehere.com/feed.xml">Jason Lee的个人博客</source>
+    </item>
+    <item>
+      <title>记一次 Astro&amp;Shirone 性能优化</title>
+      <link>https://fuwari.oh1.top/posts/essay/astro-optimization/</link>
+      <guid isPermaLink="true">https://fuwari.oh1.top/posts/essay/astro-optimization/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://fuwari.oh1.top/rss.xml">yCENzh's Blog</source>
+    </item>
+    <item>
+      <title>我做了个能先看未来、再改变结果的解谜游戏〈守望〉，现在可以试玩了</title>
+      <link>https://blog.sayori.org/posts/osgj-finished/</link>
+      <guid isPermaLink="true">https://blog.sayori.org/posts/osgj-finished/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://blog.sayori.org/atom.xml">Amiya的书桌</source>
+    </item>
+    <item>
+      <title>方案分析 |最简单的单域名cloudflare站点自动国内外分流+优选ip/域名的方法</title>
+      <link>https://blog.liao-ke.com/posts/cloudflare-geodns-split-routing/</link>
+      <guid isPermaLink="true">https://blog.liao-ke.com/posts/cloudflare-geodns-split-routing/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://blog.liao-ke.com/rss.xml">LiaoKe的博客</source>
+    </item>
+    <item>
+      <title>009为什么一定要努力上岸？</title>
+      <link>https://www.jack-liu.com/post-679.html</link>
+      <guid isPermaLink="true">https://www.jack-liu.com/post-679.html</guid>
+      <pubDate>Sun, 29 Nov 2026 23:17:00 GMT</pubDate>
+      <source url="https://www.jack-liu.com/rss.php">Jack Liu博客</source>
+    </item>
+    <item>
+      <title>Agent 安全：环境变量泄露</title>
+      <link>https://blog.singee.me/2026/07/06/395f4bee3ed780dd9246fbf1e2507b5f/</link>
+      <guid isPermaLink="true">https://blog.singee.me/2026/07/06/395f4bee3ed780dd9246fbf1e2507b5f/</guid>
+      <pubDate>Sun, 29 Nov 2026 22:22:37 GMT</pubDate>
+      <source url="https://blog.singee.me/atom.xml">Origin</source>
     </item>
     <item>
       <title>让标题从卡片飞进文章页</title>
@@ -21,74 +1400,32 @@
       <source url="https://blog.gogei.top/atom.xml">Gogei 的静默日志</source>
     </item>
     <item>
-      <title>买正版软件，上数码荔枝！</title>
-      <link>https://masuit.net/p36</link>
-      <guid isPermaLink="true">https://masuit.net/p36</guid>
-      <pubDate>Sun, 29 Nov 2026 18:28:19 GMT</pubDate>
-      <source url="https://masuit.net/rss/">懒得勤快的博客</source>
+      <title>已住三个月挺满意：分享如何用 AI 找房并高效实地看房</title>
+      <link>https://chengpeiquan.com/article/house-hunting-with-ai</link>
+      <guid isPermaLink="true">https://chengpeiquan.com/article/house-hunting-with-ai</guid>
+      <pubDate>Sun, 29 Nov 2026 18:24:00 GMT</pubDate>
+      <source url="https://chengpeiquan.com/feed/">程沛权 - 养了三只猫</source>
     </item>
     <item>
-      <title>iPhone Duo 销量突破 40 万台：折叠屏这条路，苹果走通了</title>
-      <link>https://www.apple-lab.cn/iphone-duo-china-sales-440k-foldable-analysis/</link>
-      <guid isPermaLink="true">https://www.apple-lab.cn/iphone-duo-china-sales-440k-foldable-analysis/</guid>
-      <pubDate>Sun, 29 Nov 2026 16:47:49 GMT</pubDate>
-      <source url="https://www.apple-lab.cn/feed/">极客沙盒 Apple Lab</source>
+      <title>关于破冰、同频与感情</title>
+      <link>https://innei.in/notes/222</link>
+      <guid isPermaLink="true">https://innei.in/notes/222</guid>
+      <pubDate>Sun, 29 Nov 2026 18:13:26 GMT</pubDate>
+      <source url="https://innei.ren/feed">静かな森</source>
     </item>
     <item>
-      <title>[安全周报] 爆破攻击已用上后量子 | Nginx 又双叒发版 | WP 供应链后门 | 蜜罐捕获黑名单（2026年11月30日）</title>
-      <link>https://www.paddysun.top/archives/5706</link>
-      <guid isPermaLink="true">https://www.paddysun.top/archives/5706</guid>
-      <pubDate>Sun, 29 Nov 2026 16:28:50 GMT</pubDate>
-      <source url="https://www.paddysun.top/feed">Under the Sun with Paddy</source>
+      <title>村居之「 N 日隐」计划</title>
+      <link>https://weiqiang.org/zh/2026/cunju-ndays-plan/</link>
+      <guid isPermaLink="true">https://weiqiang.org/zh/2026/cunju-ndays-plan/</guid>
+      <pubDate>Sun, 29 Nov 2026 16:33:00 GMT</pubDate>
+      <source url="https://weiqiang.org/index.xml">危墙</source>
     </item>
     <item>
-      <title>厉害！AI技术把1GB的维基百科无损压缩到105兆！</title>
-      <link>https://www.ccgxk.com/emlog_dev/952.html</link>
-      <guid isPermaLink="true">https://www.ccgxk.com/emlog_dev/952.html</guid>
-      <pubDate>Sun, 29 Nov 2026 15:51:48 GMT</pubDate>
-      <source url="http://www.ccgxk.com/rss.php">独元殇</source>
-    </item>
-    <item>
-      <title>Markdown 特性测试</title>
-      <link>https://dsy4567.github.io/blog/markdown-test/</link>
-      <guid isPermaLink="true">https://dsy4567.github.io/blog/markdown-test/</guid>
-      <pubDate>Sun, 29 Nov 2026 15:38:13 GMT</pubDate>
-      <source url="https://dsy4567.github.io/rss.xml">dsy4567 的小站</source>
-    </item>
-    <item>
-      <title>太阳能能满足全球一半的新增用电吗？两年数据有了答案</title>
-      <link>https://yangxuan.ai/solar-share-of-global-electricity-demand-growth-2024-2025/</link>
-      <guid isPermaLink="true">https://yangxuan.ai/solar-share-of-global-electricity-demand-growth-2024-2025/</guid>
-      <pubDate>Sun, 29 Nov 2026 15:31:13 GMT</pubDate>
-      <source url="https://yangxuan.ai/feed/">杨轩的博客:AI×投资实盘记录</source>
-    </item>
-    <item>
-      <title>PageIndex、向量 RAG 和 BM25：三种文档检索思路有什么区别</title>
-      <link>https://nicksxs.me/2026/11/29/PageIndex-%E6%99%AE%E9%80%9A%E5%90%91%E9%87%8FRAG%E4%B8%8EBM25-%E4%B8%89%E7%A7%8D%E6%96%87%E6%A1%A3%E6%A3%80%E7%B4%A2%E6%80%9D%E8%B7%AF%E6%9C%89%E4%BB%80%E4%B9%88%E5%8C%BA%E5%88%AB/</link>
-      <guid isPermaLink="true">https://nicksxs.me/2026/11/29/PageIndex-%E6%99%AE%E9%80%9A%E5%90%91%E9%87%8FRAG%E4%B8%8EBM25-%E4%B8%89%E7%A7%8D%E6%96%87%E6%A1%A3%E6%A3%80%E7%B4%A2%E6%80%9D%E8%B7%AF%E6%9C%89%E4%BB%80%E4%B9%88%E5%8C%BA%E5%88%AB/</guid>
-      <pubDate>Sun, 29 Nov 2026 14:50:00 GMT</pubDate>
-      <source url="https://nicksxs.me/atom.xml">Nicksxs's Blog</source>
-    </item>
-    <item>
-      <title>Continuity Test</title>
-      <link>https://wiki-power.com/Continuity_Test/?utm_source=documentation&amp;utm_medium=RSS&amp;utm_campaign=feed-syndication</link>
-      <guid isPermaLink="true">https://wiki-power.com/Continuity_Test/?utm_source=documentation&amp;utm_medium=RSS&amp;utm_campaign=feed-syndication</guid>
-      <pubDate>Sun, 29 Nov 2026 14:15:22 GMT</pubDate>
-      <source url="https://wiki-power.com/feed_rss_updated.xml">Power's Wiki</source>
-    </item>
-    <item>
-      <title>GGUF 本地大模型不再天然安全：Hugging Face 5 个恶意模型下载超 2,400 次，用 gguf-radar 远程预检与无损清洗</title>
-      <link>https://warpnav.com/gguf-malware-gguf-radar</link>
-      <guid isPermaLink="true">https://warpnav.com/gguf-malware-gguf-radar</guid>
-      <pubDate>Sun, 29 Nov 2026 14:12:32 GMT</pubDate>
-      <source url="https://warpnav.com/feed">WarpBlog · WarpNav 曲速导航</source>
-    </item>
-    <item>
-      <title>X(推特/Twitter)注册使用教程（2026）：下载、邮箱注册流程与收不到验证码全解</title>
-      <link>https://tanqingbo.cn/x-register-guide/</link>
-      <guid isPermaLink="true">https://tanqingbo.cn/x-register-guide/</guid>
-      <pubDate>Sun, 29 Nov 2026 14:10:00 GMT</pubDate>
-      <source url="https://tanqingbo.cn/atom.xml">科学上网与AI工具指南</source>
+      <title>倍速看动画</title>
+      <link>https://xeonzilla.top/double-speed-watching-anime/</link>
+      <guid isPermaLink="true">https://xeonzilla.top/double-speed-watching-anime/</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+      <source url="https://xeonzilla.top/index.xml">Xeonzilla's Note</source>
     </item>
     <item>
       <title>iPhone 17 体验</title>
@@ -105,25 +1442,11 @@
       <source url="https://zelikk.blogspot.com/feeds/posts/default">ICDYCT我能你也行</source>
     </item>
     <item>
-      <title>[All In One] iKuai + Mihomo 透明网关慢网排查与 Real-IP 优化实战</title>
+      <title>[All In One] iKuai + Mihomo 透明网关慢网排查、架构梳理与 BBR 调优实战</title>
       <link>https://wayjam.me/posts/allinone-pve-ikuai-mihomo-network-optimization/</link>
       <guid isPermaLink="true">https://wayjam.me/posts/allinone-pve-ikuai-mihomo-network-optimization/</guid>
       <pubDate>Sun, 29 Nov 2026 13:05:00 GMT</pubDate>
       <source url="https://wayjam.me/index.xml">WAYJAM's Blog</source>
-    </item>
-    <item>
-      <title>关于PCLPoC</title>
-      <link>https://blog.watermelonabc.top/p/about-pclpoc/</link>
-      <guid isPermaLink="true">https://blog.watermelonabc.top/p/about-pclpoc/</guid>
-      <pubDate>Sun, 29 Nov 2026 12:51:31 GMT</pubDate>
-      <source url="https://blog.watermelonabc.top/atom.xml">Watermelonabc的Blog</source>
-    </item>
-    <item>
-      <title>DartNode 黑五奖励解锁：Ryzen VPS 年付 $12，续费同价，休斯顿预购 150 台</title>
-      <link>https://vpslu.com/yangmao/dartnode-ryzen1-12yr-mothership.html</link>
-      <guid isPermaLink="true">https://vpslu.com/yangmao/dartnode-ryzen1-12yr-mothership.html</guid>
-      <pubDate>Sun, 29 Nov 2026 12:32:00 GMT</pubDate>
-      <source url="https://vpslu.com/feed.xml">VPS录</source>
     </item>
     <item>
       <title>游舒帆 Gipi 是誰？從商業思維學院到方圓策略長，在組織裡成為超級個體</title>
@@ -133,25 +1456,11 @@
       <source url="https://raymondhouch.com/feed">雷蒙三十</source>
     </item>
     <item>
-      <title>Gemini 把 Next.js 日成本降了 55%，它改了什么？</title>
-      <link>https://anymesgs.com/article/gemini-neon-nextjs-optimization/</link>
-      <guid isPermaLink="true">https://anymesgs.com/article/gemini-neon-nextjs-optimization/</guid>
-      <pubDate>Sun, 29 Nov 2026 10:38:09 GMT</pubDate>
-      <source url="https://anymesgs.com/rss.xml">听说了吗？· AI 解读站</source>
-    </item>
-    <item>
       <title>AI Agent 开发学习记（二）：给模型装上手，从 Function Calling 到 MCP</title>
       <link>https://canyuda.top/posts/2026112944005/</link>
       <guid isPermaLink="true">https://canyuda.top/posts/2026112944005/</guid>
       <pubDate>Sun, 29 Nov 2026 10:34:43 GMT</pubDate>
       <source url="https://canyuda.top/atom.xml">灿若繁星</source>
-    </item>
-    <item>
-      <title>2026 AI 编程工具排行榜与实战选型：独立上线 40+ 个网站后的真实排位</title>
-      <link>https://benx.ai/blog/ai-coding-tools-ranking-2026/</link>
-      <guid isPermaLink="true">https://benx.ai/blog/ai-coding-tools-ranking-2026/</guid>
-      <pubDate>Sun, 29 Nov 2026 10:30:00 GMT</pubDate>
-      <source url="https://benx.ai/blog/rss.xml">Dots to Line</source>
     </item>
     <item>
       <title>Web3 项目分析计划</title>
@@ -161,32 +1470,11 @@
       <source url="https://smallyu.net/atom.xml">smallyu的博客</source>
     </item>
     <item>
-      <title>Gemini 4 三款模型怎么选？Hydrogen / Neon / Carbon 3 轮实测（附选型对照表）</title>
-      <link>https://mingnify.com/zh/blog/p/gemini-four-model-comparison/</link>
-      <guid isPermaLink="true">https://mingnify.com/zh/blog/p/gemini-four-model-comparison/</guid>
-      <pubDate>Sun, 29 Nov 2026 09:00:15 GMT</pubDate>
-      <source url="https://mingnify.com/zh/blog/atom.xml">明立非(Mingnify)的博客</source>
-    </item>
-    <item>
       <title>把一张高程图，变成可旋转查看=看的 3D 地形</title>
       <link>http://127.0.0.1:5201/post/把一张高程图变成可以转着看的-3d-地形</link>
       <guid isPermaLink="true">http://127.0.0.1:5201/post/把一张高程图变成可以转着看的-3d-地形</guid>
       <pubDate>Sun, 29 Nov 2026 08:45:15 GMT</pubDate>
       <source url="https://blog.giserlab.cn/rss.xml">GISerLab 地理空间</source>
-    </item>
-    <item>
-      <title>村居之「 N 日隐」计划</title>
-      <link>https://weiqiang.org/zh/2026/cunju-ndays-plan/</link>
-      <guid isPermaLink="true">https://weiqiang.org/zh/2026/cunju-ndays-plan/</guid>
-      <pubDate>Sun, 29 Nov 2026 08:33:13 GMT</pubDate>
-      <source url="https://weiqiang.org/index.xml">危墙</source>
-    </item>
-    <item>
-      <title>Motty：开源 SSH 神器，终端+SFTP+远程桌面一个窗口 (2,527 Star)</title>
-      <link>https://www.dot1q.cn/post/149</link>
-      <guid isPermaLink="true">https://www.dot1q.cn/post/149</guid>
-      <pubDate>Sun, 29 Nov 2026 08:15:01 GMT</pubDate>
-      <source url="https://www.dot1q.cn/feed.xml">坐看云起时 · GitHub 开源情报局</source>
     </item>
     <item>
       <title>Rust 会越来越重要的</title>
@@ -196,18 +1484,11 @@
       <source url="https://re.karlbaey.top/rss.xml">Haku</source>
     </item>
     <item>
-      <title>iCloud+ 合租怎么买便宜（2026）：2TB 一年 215 元安全吗</title>
-      <link>https://aikits.cc/icloud-guide/</link>
-      <guid isPermaLink="true">https://aikits.cc/icloud-guide/</guid>
+      <title>Vol.128 从黎曼猜想证明到智能体验收：AI 工程的验证、评测与迭代实践</title>
+      <link>https://liduos.com/weekly/the-weekly-gradient-128</link>
+      <guid isPermaLink="true">https://liduos.com/weekly/the-weekly-gradient-128</guid>
       <pubDate>Sun, 29 Nov 2026 08:00:00 GMT</pubDate>
-      <source url="https://aisurf.cc/rss.xml">AI 冲浪指南</source>
-    </item>
-    <item>
-      <title>Gemini 免费版能干什么：额度、模型与使用技巧</title>
-      <link>https://waynetalk.com/gemini-free-guide-2026/</link>
-      <guid isPermaLink="true">https://waynetalk.com/gemini-free-guide-2026/</guid>
-      <pubDate>Sun, 29 Nov 2026 08:00:00 GMT</pubDate>
-      <source url="https://waynetalk.com/feed/">江狐说 WayneTalk - 开源软件、AI 应用与实用工具教程</source>
+      <source url="https://liduos.com/atom.xml">莫尔索</source>
     </item>
     <item>
       <title>真正的沟通从「NO」开始</title>
@@ -217,13 +1498,6 @@
       <source url="https://happyxiao.com/feed">happy xiao 的博客</source>
     </item>
     <item>
-      <title>风骚律师s02e10</title>
-      <link>https://www.seis-jun.xyz/blog/2026-11-29-better-call-saul-s02e10.html</link>
-      <guid isPermaLink="true">https://www.seis-jun.xyz/blog/2026-11-29-better-call-saul-s02e10.html</guid>
-      <pubDate>Sun, 29 Nov 2026 07:02:07 GMT</pubDate>
-      <source url="https://www.seis-jun.xyz/atom.xml">seisamuse</source>
-    </item>
-    <item>
       <title>Memos: 再思「脱不下的长衫」</title>
       <link>https://blog.yasking.org/a/1795933523</link>
       <guid isPermaLink="true">https://blog.yasking.org/a/1795933523</guid>
@@ -231,53 +1505,11 @@
       <source url="https://blog.yasking.org/atom.xml">东东's Blog</source>
     </item>
     <item>
-      <title>Lineage OS 环境指南</title>
-      <link>https://localfreedom.pages.dev/p/lineage-os-%E7%8E%AF%E5%A2%83%E6%8C%87%E5%8D%97/</link>
-      <guid isPermaLink="true">https://localfreedom.pages.dev/p/lineage-os-%E7%8E%AF%E5%A2%83%E6%8C%87%E5%8D%97/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:11:24 GMT</pubDate>
-      <source url="https://localfreedom.pages.dev/index.xml">局域自由</source>
-    </item>
-    <item>
-      <title>顺时针、逆时针</title>
-      <link>https://kaix.in/2026/1129/</link>
-      <guid isPermaLink="true">https://kaix.in/2026/1129/</guid>
-      <pubDate>Sun, 29 Nov 2026 05:28:46 GMT</pubDate>
-      <source url="https://kaix.in/feed/">KAIX.IN</source>
-    </item>
-    <item>
-      <title>UI Atlas：给 AI 编程助手的一本「界面参考手册」</title>
-      <link>https://www.dqzboy.com/20470.html</link>
-      <guid isPermaLink="true">https://www.dqzboy.com/20470.html</guid>
-      <pubDate>Sun, 29 Nov 2026 05:13:14 GMT</pubDate>
-      <source url="https://www.dqzboy.com/feed">浅时光博客</source>
-    </item>
-    <item>
-      <title>午潮山上等日落</title>
-      <link>https://wsh233.cn/post/wu-chao-shan-shang-deng-ri-luo</link>
-      <guid isPermaLink="true">https://wsh233.cn/post/wu-chao-shan-shang-deng-ri-luo</guid>
-      <pubDate>Sun, 29 Nov 2026 05:09:01 GMT</pubDate>
-      <source url="https://wsh233.cn/rss.xml">WSH</source>
-    </item>
-    <item>
-      <title>走河西</title>
-      <link>https://kangaroogao.com/posts/c866/</link>
-      <guid isPermaLink="true">https://kangaroogao.com/posts/c866/</guid>
-      <pubDate>Sun, 29 Nov 2026 04:36:00 GMT</pubDate>
-      <source url="https://kangaroogao.com/atom.xml">Maohang Gao's Blog</source>
-    </item>
-    <item>
-      <title>如何找到收录自己博客的聚合</title>
-      <link>https://moyu.blog/2500.html</link>
-      <guid isPermaLink="true">https://moyu.blog/2500.html</guid>
-      <pubDate>Sun, 29 Nov 2026 04:11:00 GMT</pubDate>
-      <source url="https://moyu.blog/feed">摸鱼小窝</source>
-    </item>
-    <item>
-      <title>【MLIR】Transform Dialect【5】MLIR重建Halide调度</title>
-      <link>https://forcheetah.github.io/2026/11/29/mlir12/</link>
-      <guid isPermaLink="true">https://forcheetah.github.io/2026/11/29/mlir12/</guid>
-      <pubDate>Sun, 29 Nov 2026 04:01:34 GMT</pubDate>
-      <source url="https://forcheetah.github.io/atom.xml">暮冬Z羡慕的博客</source>
+      <title>我写油猴脚本上传 WebDAV，遇到了两次拦截</title>
+      <link>https://www.nnnnzs.cn/post/tampermonkey-webdav-cloudflare-1010-debug</link>
+      <guid isPermaLink="true">https://www.nnnnzs.cn/post/tampermonkey-webdav-cloudflare-1010-debug</guid>
+      <pubDate>Sun, 29 Nov 2026 03:05:32 GMT</pubDate>
+      <source url="https://www.nnnnzs.cn/rss.xml">NNNNzs</source>
     </item>
     <item>
       <title>AdGuard Home 装了四年，日志我一次没看过</title>
@@ -287,20 +1519,6 @@
       <source url="https://youerning.top/index.xml">又耳笔记</source>
     </item>
     <item>
-      <title>聊聊最近</title>
-      <link>https://202271.xyz/post/50555/</link>
-      <guid isPermaLink="true">https://202271.xyz/post/50555/</guid>
-      <pubDate>Sun, 29 Nov 2026 01:33:20 GMT</pubDate>
-      <source url="https://202271.xyz/atom.xml">醉里博客</source>
-    </item>
-    <item>
-      <title>Rex 实战：用 CLI 掌控终端，让开发工作流自动化</title>
-      <link>https://tonybai.com/2026/11/29/rex-cli-terminal-automation/</link>
-      <guid isPermaLink="true">https://tonybai.com/2026/11/29/rex-cli-terminal-automation/</guid>
-      <pubDate>Sun, 29 Nov 2026 01:00:00 GMT</pubDate>
-      <source url="https://tonybai.com/index.xml">Tony Bai</source>
-    </item>
-    <item>
       <title>写小工具App已经容易到不像话了</title>
       <link>https://xiaket.github.io/2026/mygo.html</link>
       <guid isPermaLink="true">https://xiaket.github.io/2026/mygo.html</guid>
@@ -308,18 +1526,18 @@
       <source url="https://blog.xiaket.org/feed.xml">年华转瞬</source>
     </item>
     <item>
-      <title>尊界V800照常卖，懂车帝为什么输了？</title>
-      <link>https://lukefan.com/2026/11/29/dongchedi-maextro-v800-brake-test/</link>
-      <guid isPermaLink="true">https://lukefan.com/2026/11/29/dongchedi-maextro-v800-brake-test/</guid>
-      <pubDate>Sun, 29 Nov 2026 00:30:00 GMT</pubDate>
-      <source url="http://lukefan.com/?feed=rss2">硕鼠的博客站</source>
+      <title>Six Math Essentials</title>
+      <link>http://wwj718.github.io/post/%E8%AF%BB%E4%B9%A6/six-math-essentials/</link>
+      <guid isPermaLink="true">http://wwj718.github.io/post/%E8%AF%BB%E4%B9%A6/six-math-essentials/</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://wwj718.github.io/index.xml">夜行人</source>
     </item>
     <item>
-      <title>【PrivateVPN怎么样】PrivateVPN中国详细使用测评</title>
-      <link>https://qiangwaikan.com/private-review/</link>
-      <guid isPermaLink="true">https://qiangwaikan.com/private-review/</guid>
-      <pubDate>Sun, 29 Nov 2026 00:01:34 GMT</pubDate>
-      <source url="https://qiangwaikan.com/feed/">墙外看的博客</source>
+      <title>Weekly Issue-《恋爱兄妹2》</title>
+      <link>https://zdyxry.github.io/2026/11/29/Weekly-Issue-My-Sibling-s-Romance-season2/</link>
+      <guid isPermaLink="true">https://zdyxry.github.io/2026/11/29/Weekly-Issue-My-Sibling-s-Romance-season2/</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="http://blog.zhouyiran.link/atom.xml">Yiran's Blog</source>
     </item>
     <item>
       <title>vibe coding就是崇祯模拟器</title>
@@ -336,32 +1554,11 @@
       <source url="https://szhshp.org/rss.xml">szhshp 的第三边境研究所</source>
     </item>
     <item>
-      <title>&amp;#x4ece; 0 &amp;#x5230; 1 &amp;#x642d;&amp;#x5efa;&amp;#x81ea;&amp;#x5df1;&amp;#x7684; Coding Agent&amp;#xff08;&amp;#x4e03;&amp;#xff09;&amp;#xff1a;Agentic Loop&amp;#xff1a;&amp;#x8ba9;&amp;#x6a21;&amp;#x578b;&amp;#x81ea;&amp;#x5df1;&amp;#x51b3;&amp;#x5b9a;&amp;#x3001;&amp;#x8bbe;&amp;</title>
-      <link>https://www.echovic.com/blog/ai/coding-agent-series-07-loop</link>
-      <guid isPermaLink="true">https://www.echovic.com/blog/ai/coding-agent-series-07-loop</guid>
+      <title>独立开发周记 198：古有孔明舌战群儒，今有在下 Vibe Coding</title>
+      <link>https://shudao.wang/blog/weekly/weekly-198</link>
+      <guid isPermaLink="true">https://shudao.wang/blog/weekly/weekly-198</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://www.echovic.com/rss.xml">青雲的博客</source>
-    </item>
-    <item>
-      <title>Papercraft：用铰链、纸片网格和固定时钟制作立体纸景</title>
-      <link>https://yindongliang.com/docs/AI/Skills/papercraft-agent-skill/</link>
-      <guid isPermaLink="true">https://yindongliang.com/docs/AI/Skills/papercraft-agent-skill/</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://yindongliang.com/index.xml">LYon's Blog</source>
-    </item>
-    <item>
-      <title>Heretic：把模型的拒答方向削掉</title>
-      <link>https://u1-lab.xiaoxia.io/heretic/</link>
-      <guid isPermaLink="true">https://u1-lab.xiaoxia.io/heretic/</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://u1-lab.xiaoxia.io/feed.xml">Tony's Lab</source>
-    </item>
-    <item>
-      <title>公司烂从抓考勤开始，商场凉从停扶梯开始</title>
-      <link>https://shilongzai.com/posts/p-1208579c7a003ac9/</link>
-      <guid isPermaLink="true">https://shilongzai.com/posts/p-1208579c7a003ac9/</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://shilongzai.com/feed.xml">石龙仔文库</source>
+      <source url="https://www.shudao.wang/feed.xml">Indie Dev Weekly</source>
     </item>
     <item>
       <title>用了一阵 WorkBuddy，说点实在的</title>
@@ -371,32 +1568,11 @@
       <source url="https://zyzhang.com/feed/">张智勇</source>
     </item>
     <item>
-      <title>域名解析到 VPS 怎么配：A 记录、AAAA、www 与解析生效验证</title>
-      <link>https://vpszhan.com/tutorials/vps-domain-dns-setup/</link>
-      <guid isPermaLink="true">https://vpszhan.com/tutorials/vps-domain-dns-setup/</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://vpszhan.com/rss.xml">vpszhan.com - 中文 VPS 选购指南（官网价逐条核对）</source>
-    </item>
-    <item>
-      <title>Daily AI Stew · 2026-11-28: Reuters, Emma</title>
-      <link>https://surfing.salty.vip/posts/20261128-261128</link>
-      <guid isPermaLink="true">https://surfing.salty.vip/posts/20261128-261128</guid>
-      <pubDate>Sat, 28 Nov 2026 19:55:14 GMT</pubDate>
-      <source url="https://surfing.salty.vip/rss.xml">Surfing（Robin Min）</source>
-    </item>
-    <item>
       <title>杂谈2：混乱的大模型圈子与腐朽的互联网世界</title>
       <link>https://ftz.is-a.dev/blog/posts/杂谈2/</link>
       <guid isPermaLink="true">https://ftz.is-a.dev/blog/posts/杂谈2/</guid>
       <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
       <source url="https://ftz.is-a.dev/rss.xml">for_the_zero的小站</source>
-    </item>
-    <item>
-      <title>卖治理的微软，自家没留一个开关</title>
-      <link>https://lu.wiki/blog/2026-11-29-copilot-write-access/</link>
-      <guid isPermaLink="true">https://lu.wiki/blog/2026-11-29-copilot-write-access/</guid>
-      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
-      <source url="https://lu.wiki/feed.xml">迷鹿 MiLu · Leo Lu</source>
     </item>
     <item>
       <title>嘿！你有WWW前缀吗？</title>
@@ -420,39 +1596,11 @@
       <source url="https://hin.cool/atom.xml">W4J1e's blog</source>
     </item>
     <item>
-      <title>古建无言，科第流芳 —— 走进东阳卢宅</title>
-      <link>https://jiangcl.com/5187</link>
-      <guid isPermaLink="true">https://jiangcl.com/5187</guid>
-      <pubDate>Sat, 28 Nov 2026 13:38:12 GMT</pubDate>
-      <source url="https://jiangcl.com/feed">蒙需</source>
-    </item>
-    <item>
       <title>普通人也能用透 Bitwarden：自动填充、密码共享与安全设置清单</title>
       <link>https://blog.diqigan.cn/posts/coding/maintenance/vaultwarden-bitwarden-usage.html</link>
       <guid isPermaLink="true">https://blog.diqigan.cn/posts/coding/maintenance/vaultwarden-bitwarden-usage.html</guid>
       <pubDate>Sat, 28 Nov 2026 13:16:00 GMT</pubDate>
       <source url="https://blog.diqigan.cn/atom.xml">Seven's blog</source>
-    </item>
-    <item>
-      <title>我的 AI 外包实战：用数字员工做项目的一人公司</title>
-      <link>https://ourai.ws/posts/summary-of-ai-native-software-outsourcing-project-experience/</link>
-      <guid isPermaLink="true">https://ourai.ws/posts/summary-of-ai-native-software-outsourcing-project-experience/</guid>
-      <pubDate>Sat, 28 Nov 2026 12:19:38 GMT</pubDate>
-      <source url="https://ourai.ws/atom.xml">欧雷流</source>
-    </item>
-    <item>
-      <title>2026 OSGJ 日志三：不用推进一局，也能直接查看游戏状态</title>
-      <link>https://xingwangzhe.fun/posts/osgj-devlog-3-direct-debug-scenes/</link>
-      <guid isPermaLink="true">https://xingwangzhe.fun/posts/osgj-devlog-3-direct-debug-scenes/</guid>
-      <pubDate>Sat, 28 Nov 2026 12:14:06 GMT</pubDate>
-      <source url="https://xingwangzhe.fun/rss.xml">姓王者的博客</source>
-    </item>
-    <item>
-      <title>Code is cheap, show me the talk.</title>
-      <link>https://yinwang.org/notes#m-2026-11-ee77</link>
-      <guid isPermaLink="true">https://yinwang.org/notes#m-2026-11-ee77</guid>
-      <pubDate>Sat, 28 Nov 2026 11:45:00 GMT</pubDate>
-      <source url="https://www.yinwang.org/notes/feed.xml">王垠的博客</source>
     </item>
     <item>
       <title>SSH 免密登录</title>
@@ -462,13 +1610,6 @@
       <source url="https://blog.zhilu.site/atom.xml">纸鹿摸鱼处</source>
     </item>
     <item>
-      <title>最近怎么样？</title>
-      <link>https://www.suiyan.cc/blog/20261128192626</link>
-      <guid isPermaLink="true">https://www.suiyan.cc/blog/20261128192626</guid>
-      <pubDate>Sat, 28 Nov 2026 11:26:26 GMT</pubDate>
-      <source url="https://suiyan.cc/rss.xml">碎言博客</source>
-    </item>
-    <item>
       <title>某 AI 生图网站无限薅羊毛 + 无水印生图</title>
       <link>https://www.liesauer.net/blog/post/1052.html</link>
       <guid isPermaLink="true">https://www.liesauer.net/blog/post/1052.html</guid>
@@ -476,123 +1617,11 @@
       <source url="https://www.liesauer.net/blog/feed/">LiesAuer's Blog</source>
     </item>
     <item>
-      <title>2026-11-28-学习问答</title>
-      <link>https://www.ranjl.cn/web/articles/2026-11-28-学习记录</link>
-      <guid isPermaLink="true">https://www.ranjl.cn/web/articles/2026-11-28-学习记录</guid>
-      <pubDate>Sat, 28 Nov 2026 09:00:07 GMT</pubDate>
-      <source url="https://www.ranjl.cn/api/feed.xml">冉江龙的个人空间</source>
-    </item>
-    <item>
-      <title>QQ群用户清理情况说明</title>
-      <link>https://zhongxiaojie.cn/post/2526/</link>
-      <guid isPermaLink="true">https://zhongxiaojie.cn/post/2526/</guid>
-      <pubDate>Sat, 28 Nov 2026 08:41:03 GMT</pubDate>
-      <source url="https://h4ck.org.cn/feed/">obaby@mars</source>
-    </item>
-    <item>
-      <title>2026 年 11 月新作盘点</title>
-      <link>https://markonreview.com/2026/11/28/2026-nov-upcoming-games/</link>
-      <guid isPermaLink="true">https://markonreview.com/2026/11/28/2026-nov-upcoming-games/</guid>
-      <pubDate>Sat, 28 Nov 2026 07:21:39 GMT</pubDate>
-      <source url="https://markonreview.com/rss/">Markon Review</source>
-    </item>
-    <item>
       <title>酥米的碎碎念（19），最近的一些事</title>
       <link>https://www.sumi233.top/posts/mouthtalk/sumi-thoughts-19/</link>
       <guid isPermaLink="true">https://www.sumi233.top/posts/mouthtalk/sumi-thoughts-19/</guid>
       <pubDate>Sat, 28 Nov 2026 07:01:55 GMT</pubDate>
       <source url="https://www.sumi233.top/rss.xml">酥米的小站</source>
-    </item>
-    <item>
-      <title>冰岛游记——说走就走一瀑再布的抹茶味冰与火之歌</title>
-      <link>https://blog.douchi.space/iceland/?utm_source=rss</link>
-      <guid isPermaLink="true">https://blog.douchi.space/iceland/?utm_source=rss</guid>
-      <pubDate>Sat, 28 Nov 2026 06:20:00 GMT</pubDate>
-      <source url="https://blog.douchi.space/index.xml">椒盐豆豉</source>
-    </item>
-    <item>
-      <title>策划下场亲自当教官，为了让硬核战术射击走向更多人</title>
-      <link>https://www.yystv.cn/p/14682</link>
-      <guid isPermaLink="true">https://www.yystv.cn/p/14682</guid>
-      <pubDate>Sat, 28 Nov 2026 05:00:00 GMT</pubDate>
-      <source url="https://www.yystv.cn/rss/feed">游戏研究社</source>
-    </item>
-    <item>
-      <title>英语口语不流利，我是怎么做 YouTube 英文视频的</title>
-      <link>https://codechina.org/2026/11/make-english-youtube-videos</link>
-      <guid isPermaLink="true">https://codechina.org/2026/11/make-english-youtube-videos</guid>
-      <pubDate>Sat, 28 Nov 2026 04:48:05 GMT</pubDate>
-      <source url="https://codechina.org/feed/">Tinyfool的中文Blog</source>
-    </item>
-    <item>
-      <title>把 Obsidian 变成熊掌记</title>
-      <link>https://pens.me/obsidian-bear/</link>
-      <guid isPermaLink="true">https://pens.me/obsidian-bear/</guid>
-      <pubDate>Sat, 28 Nov 2026 04:37:22 GMT</pubDate>
-      <source url="https://pens.me/feed/">Pens.me</source>
-    </item>
-    <item>
-      <title>Bytepiece 0.8.0：更高效的Unigram Tokenizer</title>
-      <link>https://kexue.fm/archives/12024</link>
-      <guid isPermaLink="true">https://kexue.fm/archives/12024</guid>
-      <pubDate>Sat, 28 Nov 2026 04:17:00 GMT</pubDate>
-      <source url="https://kexue.fm/feed">科学空间</source>
-    </item>
-    <item>
-      <title>你是在使用 AI，还是在向 AI 许愿？</title>
-      <link>https://www.tortorse.com/archives/using-ai-or-making-wishes/</link>
-      <guid isPermaLink="true">https://www.tortorse.com/archives/using-ai-or-making-wishes/</guid>
-      <pubDate>Sat, 28 Nov 2026 03:01:57 GMT</pubDate>
-      <source url="https://www.tortorse.com/atom.xml">愆伏</source>
-    </item>
-    <item>
-      <title>欧卡 2 1.62 模组发布 – 客运 DLC OMSI 乘客抱怨音效包</title>
-      <link>https://wuminboke.site/uncategorized/ets2-omsi-passenger-complaints-for-coaches-dlc-mod/</link>
-      <guid isPermaLink="true">https://wuminboke.site/uncategorized/ets2-omsi-passenger-complaints-for-coaches-dlc-mod/</guid>
-      <pubDate>Sat, 28 Nov 2026 02:43:13 GMT</pubDate>
-      <source url="https://wuminboke.site/feed/">无名博客</source>
-    </item>
-    <item>
-      <title>卡兹克的 /goal 提示词：给整个代码库做架构降熵</title>
-      <link>https://ursb.me/reading/r-bshzlbfutvj3molj/</link>
-      <guid isPermaLink="true">https://ursb.me/reading/r-bshzlbfutvj3molj/</guid>
-      <pubDate>Sat, 28 Nov 2026 02:20:00 GMT</pubDate>
-      <source url="https://ursb.me/reading/feed.xml">Airing's Blog</source>
-    </item>
-    <item>
-      <title>VPS Manager Pro (Web SSH Terminal)</title>
-      <link>https://ednovas.xyz/2025/12/31/vps-manager-pro/</link>
-      <guid isPermaLink="true">https://ednovas.xyz/2025/12/31/vps-manager-pro/</guid>
-      <pubDate>Sat, 28 Nov 2026 01:22:50 GMT</pubDate>
-      <source url="https://ednovas.xyz/atom.xml">EdNovas的小站</source>
-    </item>
-    <item>
-      <title>可能是身处924行情中的周末</title>
-      <link>https://jasonleehere.com/blog/2026-11-28-%E5%8F%AF%E8%83%BD%E6%98%AF%E8%BA%AB%E5%A4%84924%E8%A1%8C%E6%83%85%E4%B8%AD%E7%9A%84%E5%91%A8%E6%9C%AB/</link>
-      <guid isPermaLink="true">https://jasonleehere.com/blog/2026-11-28-%E5%8F%AF%E8%83%BD%E6%98%AF%E8%BA%AB%E5%A4%84924%E8%A1%8C%E6%83%85%E4%B8%AD%E7%9A%84%E5%91%A8%E6%9C%AB/</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://jasonleehere.com/feed.xml">Jason Lee的个人博客</source>
-    </item>
-    <item>
-      <title>开发日记 | APatch越狱模式的加载与模块功能的完善日记</title>
-      <link>https://blog.liao-ke.com/posts/apatch-jailbreak-mode-improvement/</link>
-      <guid isPermaLink="true">https://blog.liao-ke.com/posts/apatch-jailbreak-mode-improvement/</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://blog.liao-ke.com/rss.xml">LiaoKe的博客</source>
-    </item>
-    <item>
-      <title>ChatGPT 会话导出</title>
-      <link>https://anagnoraxis.com/builds/chatgpt-session-export/</link>
-      <guid isPermaLink="true">https://anagnoraxis.com/builds/chatgpt-session-export/</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://anagnoraxis.com/rss.xml">Anagnoraxis</source>
-    </item>
-    <item>
-      <title>我的英文版博客正式上线</title>
-      <link>https://evanwindproof.top/blog/english-blog/</link>
-      <guid isPermaLink="true">https://evanwindproof.top/blog/english-blog/</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://evanwindproof.top/rss.xml">Evan Windproof</source>
     </item>
     <item>
       <title>LTN-034 · AI 时代重读《软件设计哲学》</title>
@@ -609,11 +1638,11 @@
       <source url="https://yutengfei.com/zh/rss.xml">Andrew David W.Y. — 研究与实践</source>
     </item>
     <item>
-      <title>Chrome DevTools 奇技淫巧</title>
-      <link>https://www.ruanchaomin.com/blog/posts/244</link>
-      <guid isPermaLink="true">https://www.ruanchaomin.com/blog/posts/244</guid>
-      <pubDate>Fri, 27 Nov 2026 19:10:37 GMT</pubDate>
-      <source url="https://www.ruanchaomin.com/rss">阮超民的个人网站</source>
+      <title>最近切到 Gemini 4 和 Antigravity，记几个顺手的小技巧</title>
+      <link>https://halfair.top/posts/81940</link>
+      <guid isPermaLink="true">https://halfair.top/posts/81940</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://halfair.top/rss.xml">HalfAirの博客</source>
     </item>
     <item>
       <title>给金丝熊装修一个 73 cm 的家：清单、布局和 3D 模型</title>
@@ -621,20 +1650,6 @@
       <guid isPermaLink="true">https://zeqiang.fun/posts/personal/hamster-habitat/</guid>
       <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
       <source url="https://zeqiang.fun/rss.xml">方泽强</source>
-    </item>
-    <item>
-      <title>我把日程、订位和降价提醒，都交给了一颗豆子</title>
-      <link>https://dusays.com/posts/900/</link>
-      <guid isPermaLink="true">https://dusays.com/posts/900/</guid>
-      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
-      <source url="https://dusays.com/atom.xml">杜老师说</source>
-    </item>
-    <item>
-      <title>我理解的企业 AI Infra</title>
-      <link>https://wener.me/story/my-understanding-of-aiinfra</link>
-      <guid isPermaLink="true">https://wener.me/story/my-understanding-of-aiinfra</guid>
-      <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
-      <source url="https://wener.me/story/rss.xml">Wener's Live &amp; Life</source>
     </item>
     <item>
       <title>TIL: 在 Emacs 中用 dired 快速調整文件序號</title>
@@ -672,18 +1687,11 @@
       <source url="http://www.zhangxinxu.com/wordpress/?feed=rss2">张鑫旭-鑫空间-鑫生活</source>
     </item>
     <item>
-      <title>但願你會懂，該何去何從</title>
-      <link>http://wangyikai.com/?p=3806</link>
-      <guid isPermaLink="true">http://wangyikai.com/?p=3806</guid>
-      <pubDate>Fri, 27 Nov 2026 11:41:12 GMT</pubDate>
-      <source url="http://wangyikai.com/?feed=rss2">王宜楷工作室</source>
-    </item>
-    <item>
-      <title>HA接入大模型测试</title>
-      <link>https://wangjiezhe.com/posts/2026-11-27-HA-MCP-Test/</link>
-      <guid isPermaLink="true">https://wangjiezhe.com/posts/2026-11-27-HA-MCP-Test/</guid>
-      <pubDate>Fri, 27 Nov 2026 11:10:53 GMT</pubDate>
-      <source url="https://wangjiezhe.com/atom.xml">如鱼饮水</source>
+      <title>DeepSeek-R1 / Qwen2.5 7B/32B/70B 显存需求怎么算？量化、KV Cache 与 GPU 选型实战</title>
+      <link>https://blog.imuxuan.com/archives/132</link>
+      <guid isPermaLink="true">https://blog.imuxuan.com/archives/132</guid>
+      <pubDate>Fri, 27 Nov 2026 09:33:32 GMT</pubDate>
+      <source url="https://blog.imuxuan.com/feed">ForDeer博客</source>
     </item>
     <item>
       <title>说说：#2026-11-27 09:30</title>
@@ -693,32 +1701,11 @@
       <source url="https://www.mmbkz.cn/feed">火喵日记本</source>
     </item>
     <item>
-      <title>Ladybird Browser Launch Options</title>
-      <link>https://blog.est.im/2026/stdout-43</link>
-      <guid isPermaLink="true">https://blog.est.im/2026/stdout-43</guid>
-      <pubDate>Fri, 27 Nov 2026 09:00:00 GMT</pubDate>
-      <source url="http://feeds.feedburner.com/initiative">Est's Blog</source>
-    </item>
-    <item>
       <title>拥有且不自知。</title>
       <link>https://yezhaner.net/%e6%8b%a5%e6%9c%89%e4%b8%94%e4%b8%8d%e8%87%aa%e7%9f%a5%e3%80%82.htm</link>
       <guid isPermaLink="true">https://yezhaner.net/%e6%8b%a5%e6%9c%89%e4%b8%94%e4%b8%8d%e8%87%aa%e7%9f%a5%e3%80%82.htm</guid>
       <pubDate>Fri, 27 Nov 2026 08:07:57 GMT</pubDate>
       <source url="https://yezhaner.net/feed">夜旅者</source>
-    </item>
-    <item>
-      <title>Ulistac Natural Area</title>
-      <link>https://leimao.github.io/photography/Ulistac-Natural-Area-2026-11-27/</link>
-      <guid isPermaLink="true">https://leimao.github.io/photography/Ulistac-Natural-Area-2026-11-27/</guid>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 GMT</pubDate>
-      <source url="https://leimao.github.io/atom.xml">Lei Mao's Log Book</source>
-    </item>
-    <item>
-      <title>Fragments 0x0027</title>
-      <link>https://lenciel.com/2026/11/fragments-0x0027/</link>
-      <guid isPermaLink="true">https://lenciel.com/2026/11/fragments-0x0027/</guid>
-      <pubDate>Fri, 27 Nov 2026 07:52:27 GMT</pubDate>
-      <source url="https://lenciel.com/feed.xml">@Lenciel</source>
     </item>
     <item>
       <title>【C++/Agent开发】开发自己的Agent（一）：基础功能的实现</title>
@@ -728,55 +1715,6 @@
       <source url="https://www.coderlock.site/index.php/feed/">寒夜雨</source>
     </item>
     <item>
-      <title>Linux 版微信关掉窗口后点 Dock 图标没反应？摸清它的托盘激活逻辑，写个包装脚本彻底解决</title>
-      <link>https://www.imaegoo.com/2026/linux-wechat-dock-tray-restore/</link>
-      <guid isPermaLink="true">https://www.imaegoo.com/2026/linux-wechat-dock-tray-restore/</guid>
-      <pubDate>Fri, 27 Nov 2026 06:20:00 GMT</pubDate>
-      <source url="https://www.imaegoo.com/atom.xml">iMaeGoo's Blog</source>
-    </item>
-    <item>
-      <title>Pydantic Pax 是什么？与 Codex、Claude Code 的区别及 Agent Harness 的未来</title>
-      <link>https://www.xbstack.com/ai/tools-lab/pydantic-pax-coding-agent-harness/</link>
-      <guid isPermaLink="true">https://www.xbstack.com/ai/tools-lab/pydantic-pax-coding-agent-harness/</guid>
-      <pubDate>Fri, 27 Nov 2026 06:17:18 GMT</pubDate>
-      <source url="https://www.xbstack.com/rss.xml">XBSTACK</source>
-    </item>
-    <item>
-      <title>💯网线更换与DHCP租约分配机制</title>
-      <link>https://xn--9myv52d.xn--udsye.art/#/%E6%B5%B7%E5%BA%95%E5%AE%9D%E8%97%8F/%E7%BD%91%E7%BB%9C%E7%A9%BA%E9%97%B4/%F0%9F%92%AF%E7%BD%91%E7%BA%BF%E6%9B%B4%E6%8D%A2%E4%B8%8EDHCP%E7%A7%9F%E7%BA%A6%E5%88%86%E9%85%8D%E6%9C%BA%E5%88%B6.md</link>
-      <guid isPermaLink="true">https://xn--9myv52d.xn--udsye.art/#/%E6%B5%B7%E5%BA%95%E5%AE%9D%E8%97%8F/%E7%BD%91%E7%BB%9C%E7%A9%BA%E9%97%B4/%F0%9F%92%AF%E7%BD%91%E7%BA%BF%E6%9B%B4%E6%8D%A2%E4%B8%8EDHCP%E7%A7%9F%E7%BA%A6%E5%88%86%E9%85%8D%E6%9C%BA%E5%88%B6.md</guid>
-      <pubDate>Fri, 27 Nov 2026 06:04:32 GMT</pubDate>
-      <source url="https://xn--9myv52d.xn--udsye.art/feed.xml">GallantTarry</source>
-    </item>
-    <item>
-      <title>Reorganizing My iPhone Home Screen with an Agent and homescreen-mcp</title>
-      <link>https://jimmysong.io/blog/orca-homescreen-mcp-iphone-home-screen/</link>
-      <guid isPermaLink="true">https://jimmysong.io/blog/orca-homescreen-mcp-iphone-home-screen/</guid>
-      <pubDate>Fri, 27 Nov 2026 04:40:00 GMT</pubDate>
-      <source url="https://jimmysong.io/index.xml">云原生</source>
-    </item>
-    <item>
-      <title>题解 - [Luogu P7486] 「Stoi2031」彩虹</title>
-      <link>https://tifa-233.com/archives/luogu-p7486/</link>
-      <guid isPermaLink="true">https://tifa-233.com/archives/luogu-p7486/</guid>
-      <pubDate>Fri, 27 Nov 2026 04:05:39 GMT</pubDate>
-      <source url="https://blog.tifa-233.com/atom.xml">Tifa's Blog</source>
-    </item>
-    <item>
-      <title>如何做一个混蛋</title>
-      <link>https://mianao.info/diy-mix-egg/</link>
-      <guid isPermaLink="true">https://mianao.info/diy-mix-egg/</guid>
-      <pubDate>Fri, 27 Nov 2026 04:00:00 GMT</pubDate>
-      <source url="https://mianao.info/atom.xml">不吐不快</source>
-    </item>
-    <item>
-      <title>你忘了的话，别人还记着</title>
-      <link>https://blog.solazy.me/20261126/</link>
-      <guid isPermaLink="true">https://blog.solazy.me/20261126/</guid>
-      <pubDate>Fri, 27 Nov 2026 03:58:36 GMT</pubDate>
-      <source url="https://blog.solazy.me/feed/">solazy</source>
-    </item>
-    <item>
       <title>从零开发 Telegram Bot：创建机器人、调用接口与接收消息</title>
       <link>https://qq52o.me/2863.html</link>
       <guid isPermaLink="true">https://qq52o.me/2863.html</guid>
@@ -784,53 +1722,11 @@
       <source url="https://qq52o.me/feed">沈唁志</source>
     </item>
     <item>
-      <title>从比赛看人物</title>
-      <link>https://blog.mcenahle.page/2026/11/18/479/</link>
-      <guid isPermaLink="true">https://blog.mcenahle.page/2026/11/18/479/</guid>
-      <pubDate>Fri, 27 Nov 2026 02:03:51 GMT</pubDate>
-      <source url="https://blog.mcenahle.page/feed.xml">梅之夏</source>
-    </item>
-    <item>
       <title>2026年黑色星期五和网络星期一主机/域名/服务类活动收集</title>
       <link>https://51.ruyo.net/19783.html</link>
       <guid isPermaLink="true">https://51.ruyo.net/19783.html</guid>
       <pubDate>Fri, 27 Nov 2026 01:39:03 GMT</pubDate>
       <source url="https://51.ruyo.net/feed">如有乐享</source>
-    </item>
-    <item>
-      <title>45. 未来赚钱的网站长这样：AI 员工替我运营，一个人就能做的副业｜Atoms 实战</title>
-      <link>https://xiangyugongzuoliu.com/45-agent-native-website-atoms/</link>
-      <guid isPermaLink="true">https://xiangyugongzuoliu.com/45-agent-native-website-atoms/</guid>
-      <pubDate>Fri, 27 Nov 2026 01:36:24 GMT</pubDate>
-      <source url="https://xiangyugongzuoliu.com/latest/rss/">翔宇工作流</source>
-    </item>
-    <item>
-      <title>一条模型调用和一个 Agent 之间，差六块</title>
-      <link>https://ystyle.top/2026/11/27/cangjie-agent-ecosystem/</link>
-      <guid isPermaLink="true">https://ystyle.top/2026/11/27/cangjie-agent-ecosystem/</guid>
-      <pubDate>Fri, 27 Nov 2026 01:00:00 GMT</pubDate>
-      <source url="https://ystyle.top/atom.xml">东方星痕</source>
-    </item>
-    <item>
-      <title>普通的一天</title>
-      <link>https://hellokar.org/blog/2026-11-27-%E6%99%AE%E9%80%9A%E7%9A%84%E4%B8%80%E5%A4%A9/</link>
-      <guid isPermaLink="true">https://hellokar.org/blog/2026-11-27-%E6%99%AE%E9%80%9A%E7%9A%84%E4%B8%80%E5%A4%A9/</guid>
-      <pubDate>Fri, 27 Nov 2026 01:00:00 GMT</pubDate>
-      <source url="https://hellokar.org/rss.xml">Kar'Blog Kar Chan</source>
-    </item>
-    <item>
-      <title>开始、取消、停止撞在一起时：Gecko 的录制会话管理</title>
-      <link>https://liudon.com/posts/gecko-recording-session-management/</link>
-      <guid isPermaLink="true">https://liudon.com/posts/gecko-recording-session-management/</guid>
-      <pubDate>Fri, 27 Nov 2026 00:38:00 GMT</pubDate>
-      <source url="https://liudon.com/index.xml">流动</source>
-    </item>
-    <item>
-      <title>科技爱好者周刊（第 421 期）：AI 的疯狂造富</title>
-      <link>http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html</link>
-      <guid isPermaLink="true">http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html</guid>
-      <pubDate>Fri, 27 Nov 2026 00:10:30 GMT</pubDate>
-      <source url="http://feeds.feedburner.com/ruanyifeng">阮一峰的网络日志</source>
     </item>
     <item>
       <title>论文解读：LingBot-Map 2.0，让流式三维重建的几何上下文可以再巩固</title>
@@ -847,39 +1743,11 @@
       <source url="https://hutusi.com/feed.xml">胡涂说</source>
     </item>
     <item>
-      <title>Go Runtime 内核深度拆解：调度器、内存分配、Green Tea GC 与生产调优</title>
-      <link>https://quant67.com/post/go-runtime/index.html</link>
-      <guid isPermaLink="true">https://quant67.com/post/go-runtime/index.html</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://quant67.com/rss.xml">土法炼钢兴趣小组的博客</source>
-    </item>
-    <item>
-      <title>《守望》开发日志01：守住现在，望向未来</title>
-      <link>https://blog.sayori.org/posts/osgj-log-1/</link>
-      <guid isPermaLink="true">https://blog.sayori.org/posts/osgj-log-1/</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://blog.sayori.org/atom.xml">Amiya的书桌</source>
-    </item>
-    <item>
-      <title>「抽取成功率降了，战役还在」：OpenAI 把对抗蒸馏写成可测量的护栏栈</title>
-      <link>https://notes.yachiyo.im/posts/openai-combatting-adversarial-distillation/</link>
-      <guid isPermaLink="true">https://notes.yachiyo.im/posts/openai-combatting-adversarial-distillation/</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://notes.yachiyo.im/rss.xml">AI Notes</source>
-    </item>
-    <item>
       <title>原子化社会：主动是一种超能力（下）</title>
       <link>https://www.thefox.work//article/425dc4f4-1160-80f9-8dd8-d0d9c66ef3f0</link>
       <guid isPermaLink="true">https://www.thefox.work//article/425dc4f4-1160-80f9-8dd8-d0d9c66ef3f0</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
       <source url="https://www.thefox.work/rss/feed.xml">pious fox</source>
-    </item>
-    <item>
-      <title>タバコを吸うのはよくないですよ</title>
-      <link>https://blog.kawabatayasunari.com/posts/jpdiary/%E3%82%BF%E3%83%90%E3%82%B3%E3%82%92%E5%90%B8%E3%81%86%E3%81%AE%E3%81%AF%E3%82%88%E3%81%8F%E3%81%AA%E3%81%84%E3%81%A7%E3%81%99%E3%82%88/</link>
-      <guid isPermaLink="true">https://blog.kawabatayasunari.com/posts/jpdiary/%E3%82%BF%E3%83%90%E3%82%B3%E3%82%92%E5%90%B8%E3%81%86%E3%81%AE%E3%81%AF%E3%82%88%E3%81%8F%E3%81%AA%E3%81%84%E3%81%A7%E3%81%99%E3%82%88/</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://blog.kawabatayasunari.com/rss.xml">QingCCL</source>
     </item>
     <item>
       <title>写《白夜行》的东野圭吾，写了本最催泪的书</title>
@@ -889,39 +1757,11 @@
       <source url="https://103000.vip/feed.xml">绘念の窝</source>
     </item>
     <item>
-      <title>学习周刊-总第291期-2026年第48周</title>
-      <link>https://wiki.eryajf.net/pages/fe434c/</link>
-      <guid isPermaLink="true">https://wiki.eryajf.net/pages/fe434c/</guid>
-      <pubDate>Thu, 26 Nov 2026 23:37:01 GMT</pubDate>
-      <source url="https://wiki.eryajf.net/rss.xml">二丫讲梵</source>
-    </item>
-    <item>
       <title>摄影习作: 意境·叠锋</title>
       <link>https://fengcblog.880200.xyz/article/000363/.html</link>
       <guid isPermaLink="true">https://fengcblog.880200.xyz/article/000363/.html</guid>
       <pubDate>Thu, 26 Nov 2026 19:42:00 GMT</pubDate>
       <source url="https://fengcblog.880200.xyz/feed">fengc's Blog</source>
-    </item>
-    <item>
-      <title>我为什么添加了giscus评论功能</title>
-      <link>https://tumutanzi.com/archives/17661/</link>
-      <guid isPermaLink="true">https://tumutanzi.com/archives/17661/</guid>
-      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
-      <source url="https://tumutanzi.com/feed">土木坛子</source>
-    </item>
-    <item>
-      <title>关于傲慢的请罪书</title>
-      <link>https://xiaochopin.github.io/2026/11/27/Arrogant</link>
-      <guid isPermaLink="true">https://xiaochopin.github.io/2026/11/27/Arrogant</guid>
-      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
-      <source url="https://xiaochopin.github.io/feed.xml">重生云</source>
-    </item>
-    <item>
-      <title>一个总想把一切理顺的人</title>
-      <link>https://yuzhang.wang/169-need-for-order/</link>
-      <guid isPermaLink="true">https://yuzhang.wang/169-need-for-order/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:52:00 GMT</pubDate>
-      <source url="https://yuzhang.wang/rss2.xml">YuZhangWang的领域</source>
     </item>
     <item>
       <title>MediaWarp说明文档</title>
@@ -931,13 +1771,6 @@
       <source url="https://blog.akimio.top/atom.xml">秋澪Akimio</source>
     </item>
     <item>
-      <title>两万次「假外链」：一次菠菜流量注入的排查记录</title>
-      <link>https://bluehe.cn/archives/search-dangerous</link>
-      <guid isPermaLink="true">https://bluehe.cn/archives/search-dangerous</guid>
-      <pubDate>Thu, 26 Nov 2026 15:29:00 GMT</pubDate>
-      <source url="https://bluehe.cn/feed/">云心怀鹤</source>
-    </item>
-    <item>
       <title>马达</title>
       <link>https://numb.tech/2025/06/22/motor/</link>
       <guid isPermaLink="true">https://numb.tech/2025/06/22/motor/</guid>
@@ -945,53 +1778,11 @@
       <source url="https://numb.tech/atom.xml">双绞麻痹</source>
     </item>
     <item>
-      <title>中国大陆人员开通 Stripe 打通出海收款链路</title>
-      <link>https://tao.zz.ac/stripe-for-cn.html</link>
-      <guid isPermaLink="true">https://tao.zz.ac/stripe-for-cn.html</guid>
-      <pubDate>Thu, 26 Nov 2026 13:44:04 GMT</pubDate>
-      <source url="https://tao.zz.ac/feed.xml">涛叔</source>
-    </item>
-    <item>
-      <title>總是蘇軾</title>
-      <link>https://white-ceiling.bearblog.dev/8647-2/</link>
-      <guid isPermaLink="true">https://white-ceiling.bearblog.dev/8647-2/</guid>
-      <pubDate>Thu, 26 Nov 2026 13:42:25 GMT</pubDate>
-      <source url="https://white-ceiling.bearblog.dev/feed/">鵝庵筆記</source>
-    </item>
-    <item>
-      <title>Tracking Billable Hours From Claude Code, Codex, Cursor, and ChatGPT With Remote MCP</title>
+      <title>Tracking Billable Hours and Managing Billing Workflows From Claude Code, Codex, Cursor, and ChatGPT With Remote MCP</title>
       <link>https://persumi.com/c/product-builders/u/fredwu/p/tracking-billable-hours-from-claude-code-codex-cursor-and-chatgpt-with-remote-mcp</link>
       <guid isPermaLink="true">https://persumi.com/c/product-builders/u/fredwu/p/tracking-billable-hours-from-claude-code-codex-cursor-and-chatgpt-with-remote-mcp</guid>
       <pubDate>Thu, 26 Nov 2026 13:29:21 GMT</pubDate>
       <source url="https://persumi.com/u/fredwu/feed/atom">Fred Wu's Blog</source>
-    </item>
-    <item>
-      <title>Let your agent do the background check: how I designed PA Handshake</title>
-      <link>https://www.sagasu.art/posts/pa-handshake-agent-due-diligence</link>
-      <guid isPermaLink="true">https://www.sagasu.art/posts/pa-handshake-agent-due-diligence</guid>
-      <pubDate>Thu, 26 Nov 2026 12:19:33 GMT</pubDate>
-      <source url="https://www.sagasu.art/rss.xml">Sagasu</source>
-    </item>
-    <item>
-      <title>OpenBot 桌面版：把 Codex、Claude、Gemini 组成一支本地 AI 团队</title>
-      <link>https://www.wangdu.site/software/ai/2433.html</link>
-      <guid isPermaLink="true">https://www.wangdu.site/software/ai/2433.html</guid>
-      <pubDate>Thu, 26 Nov 2026 12:11:37 GMT</pubDate>
-      <source url="https://www.wangdu.site/feed">文武科技柜</source>
-    </item>
-    <item>
-      <title>多 Agents：分工不是目的，解决问题才是目的see</title>
-      <link>https://blog.lyric.im/p/division-is-not-the-purpose-solving-problems-is-the-purpose</link>
-      <guid isPermaLink="true">https://blog.lyric.im/p/division-is-not-the-purpose-solving-problems-is-the-purpose</guid>
-      <pubDate>Thu, 26 Nov 2026 11:10:32 GMT</pubDate>
-      <source url="https://quaily.com/lyric/feed/atom">Lyric</source>
-    </item>
-    <item>
-      <title>你知道的，雨风酒馆明天仍会开门</title>
-      <link>https://blog.mfwt.top/index.php/archives/1716/</link>
-      <guid isPermaLink="true">https://blog.mfwt.top/index.php/archives/1716/</guid>
-      <pubDate>Thu, 26 Nov 2026 10:59:00 GMT</pubDate>
-      <source url="https://blog.mfwt.top/index.php/feed/">枫林灯语</source>
     </item>
     <item>
       <title>memory model (HW + SW perspectives)</title>
@@ -1008,27 +1799,6 @@
       <source url="http://lichuanyang.top/atom.xml">Mobility</source>
     </item>
     <item>
-      <title>Homebrew切换为MacPorts</title>
-      <link>http://www.popsite.cn/2026/11/25/20261125-change-brew-to-macport/</link>
-      <guid isPermaLink="true">http://www.popsite.cn/2026/11/25/20261125-change-brew-to-macport/</guid>
-      <pubDate>Thu, 26 Nov 2026 10:11:18 GMT</pubDate>
-      <source url="https://popsite.cn/atom.xml">大江小浪</source>
-    </item>
-    <item>
-      <title>小工具调研</title>
-      <link>https://www.coderlog.net/post/questionnaire</link>
-      <guid isPermaLink="true">https://www.coderlog.net/post/questionnaire</guid>
-      <pubDate>Thu, 26 Nov 2026 09:49:50 GMT</pubDate>
-      <source url="https://coderlog.net/rss.xml">码录集（CoderLog）</source>
-    </item>
-    <item>
-      <title>Mobile Network Traffic Analysis Notes</title>
-      <link>https://iloli.moe/2026/11/26/mobile-network-traffic-analysis-notes/</link>
-      <guid isPermaLink="true">https://iloli.moe/2026/11/26/mobile-network-traffic-analysis-notes/</guid>
-      <pubDate>Thu, 26 Nov 2026 09:37:19 GMT</pubDate>
-      <source url="https://iloli.moe/atom.xml">IceCliffs</source>
-    </item>
-    <item>
       <title>大头贴</title>
       <link>https://shuiba.co/purikura</link>
       <guid isPermaLink="true">https://shuiba.co/purikura</guid>
@@ -1043,13 +1813,6 @@
       <source url="https://blog.xlab.app/atom.xml">Tmr Blog</source>
     </item>
     <item>
-      <title>回到QQ邮箱</title>
-      <link>https://www.imcry.vip/post/2026-11-26-1609/</link>
-      <guid isPermaLink="true">https://www.imcry.vip/post/2026-11-26-1609/</guid>
-      <pubDate>Thu, 26 Nov 2026 08:45:09 GMT</pubDate>
-      <source url="https://www.imcry.vip/index.xml">初然忆</source>
-    </item>
-    <item>
       <title>操心的“狗咪”</title>
       <link>https://xingbianren.cn/post/328.html</link>
       <guid isPermaLink="true">https://xingbianren.cn/post/328.html</guid>
@@ -1057,25 +1820,11 @@
       <source url="https://xingbianren.cn/feed.php">刑辩人在路上</source>
     </item>
     <item>
-      <title>隆昌深山这座破宅，牵出一位被遗忘的辛亥革命元老</title>
-      <link>https://macin.org/2026/08/25/long-chang-huang-jia-da-yuan/</link>
-      <guid isPermaLink="true">https://macin.org/2026/08/25/long-chang-huang-jia-da-yuan/</guid>
-      <pubDate>Thu, 26 Nov 2026 08:05:13 GMT</pubDate>
-      <source url="https://www.macin.org/atom.xml">Macin</source>
-    </item>
-    <item>
       <title>【译】默认熵增：你在乎的一切，都需要持续维护</title>
       <link>https://bubuzou.com/2026/11/26/assume-entropy/</link>
       <guid isPermaLink="true">https://bubuzou.com/2026/11/26/assume-entropy/</guid>
       <pubDate>Thu, 26 Nov 2026 07:00:00 GMT</pubDate>
       <source url="https://bubuzou.com/atom.xml">步步走前端</source>
-    </item>
-    <item>
-      <title>需求雷达做了 48 天，聊聊数据和我接下来想做的事</title>
-      <link>https://koukyo.site/posts/reddit-radar-48-days/</link>
-      <guid isPermaLink="true">https://koukyo.site/posts/reddit-radar-48-days/</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 GMT</pubDate>
-      <source url="https://koukyo.site/rss.xml">koukyo.</source>
     </item>
     <item>
       <title>365 开源计划：你提需求，我用 AI 做工具</title>
@@ -1092,32 +1841,11 @@
       <source url="https://www.cheshirex.com/feed">柴郡猫</source>
     </item>
     <item>
-      <title>2026 黑五 VPS 优惠汇总：年付 VPS 低至 $7</title>
-      <link>https://blog.naibabiji.com/vps-server/black-friday-vps-deals.html</link>
-      <guid isPermaLink="true">https://blog.naibabiji.com/vps-server/black-friday-vps-deals.html</guid>
-      <pubDate>Thu, 26 Nov 2026 01:55:43 GMT</pubDate>
-      <source url="https://blog.naibabiji.com/feed">奶爸建站笔记</source>
-    </item>
-    <item>
-      <title>最近用 AI 捣鼓出来的庄园生产管理放置游戏</title>
-      <link>https://www.wikimoe.com/post/t-tp29wwyb</link>
-      <guid isPermaLink="true">https://www.wikimoe.com/post/t-tp29wwyb</guid>
-      <pubDate>Thu, 26 Nov 2026 00:38:45 GMT</pubDate>
-      <source url="https://www.wikimoe.com/rss.php">维基萌</source>
-    </item>
-    <item>
       <title>二十七岁，一切都会过去，但我活在当下</title>
       <link>https://www.zackwu.com/posts/2026-11-26-this-too-shall-pass-live-in-the-moment/</link>
       <guid isPermaLink="true">https://www.zackwu.com/posts/2026-11-26-this-too-shall-pass-live-in-the-moment/</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
       <source url="https://www.zackwu.com/feed.xml">无辄的栈</source>
-    </item>
-    <item>
-      <title>独立开发变现周刊（第167期） : 世界排名第一的闹钟App，年入3400万美元</title>
-      <link>https://www.ezindie.com/weekly/issue-167</link>
-      <guid isPermaLink="true">https://www.ezindie.com/weekly/issue-167</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://www.ezindie.com/feed/rss.xml">独立开发变现周刊</source>
     </item>
     <item>
       <title>学会在焦虑中入睡</title>
@@ -1127,25 +1855,11 @@
       <source url="https://www.gaoyu.me/rss">Yu Gao's Blog</source>
     </item>
     <item>
-      <title>GEO 怎么优化：官网做证据仓，平台做引用入口，一手证据做弹药</title>
-      <link>https://luoruihuan.top/posts/2026-11-26-geo-optimization/</link>
-      <guid isPermaLink="true">https://luoruihuan.top/posts/2026-11-26-geo-optimization/</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://luoruihuan.top/rss.xml">技术派罗恩</source>
-    </item>
-    <item>
       <title>REA 逆向实战：让 AI Agent 反编译 APK 并追出关键逻辑</title>
       <link>https://20131030.xyz/blog/rea-apk-reverse-engineering/</link>
       <guid isPermaLink="true">https://20131030.xyz/blog/rea-apk-reverse-engineering/</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
       <source url="https://20131030.xyz/feed.xml">ShuaiQi 的技术博客</source>
-    </item>
-    <item>
-      <title>多轮对话的只追加上下文拼装：DeepSeek 96.2% KV Cache 命中与分层记忆设计</title>
-      <link>https://innei.in/posts/tech/append-only-context-kv-cache-memory-design</link>
-      <guid isPermaLink="true">https://innei.in/posts/tech/append-only-context-kv-cache-memory-design</guid>
-      <pubDate>Wed, 25 Nov 2026 20:33:38 GMT</pubDate>
-      <source url="https://innei.ren/feed">静かな森</source>
     </item>
     <item>
       <title>戰士之心</title>
@@ -1183,32 +1897,11 @@
       <source url="https://wushuo.me/index.xml">Shuo's Blog</source>
     </item>
     <item>
-      <title>借助 AI 研究链上套利：零本金的个人开发者还有赚钱机会吗？</title>
-      <link>https://www.shuijingwanwq.com/2026/11/25/28076/</link>
-      <guid isPermaLink="true">https://www.shuijingwanwq.com/2026/11/25/28076/</guid>
-      <pubDate>Wed, 25 Nov 2026 06:31:50 GMT</pubDate>
-      <source url="https://www.shuijingwanwq.com/feed/">永夜</source>
-    </item>
-    <item>
       <title>喜欢爬山路上的下坡路吗？轻松且快。</title>
       <link>https://i.lckiss.com/?p=10071</link>
       <guid isPermaLink="true">https://i.lckiss.com/?p=10071</guid>
       <pubDate>Wed, 25 Nov 2026 06:18:18 GMT</pubDate>
       <source url="http://i.lckiss.com/?feed=rss2">伪斜杠青年</source>
-    </item>
-    <item>
-      <title>黄仁勋下台用了五天，回来只用了十一天</title>
-      <link>http://wjd.name/huang-returns-nvidia/</link>
-      <guid isPermaLink="true">http://wjd.name/huang-returns-nvidia/</guid>
-      <pubDate>Wed, 25 Nov 2026 03:08:01 GMT</pubDate>
-      <source url="http://wjd.name/feed/">王佳冬中文博客</source>
-    </item>
-    <item>
-      <title>每次提交都可理解，系统整体仍可能变得无人理解。</title>
-      <link>https://zhurongshuo.com/posts/2026/11/2503/</link>
-      <guid isPermaLink="true">https://zhurongshuo.com/posts/2026/11/2503/</guid>
-      <pubDate>Wed, 25 Nov 2026 02:02:00 GMT</pubDate>
-      <source url="https://zhurongshuo.com/index.xml">祝融说</source>
     </item>
     <item>
       <title>Loongson LA664 微架构评测</title>
@@ -1239,20 +1932,6 @@
       <source url="https://mizore.blog/feed.xml">mizore / notes</source>
     </item>
     <item>
-      <title>烧不完的token，就让它随风去吧～</title>
-      <link>http://afoo.me/posts/2026-11-25-let-token-burn-out-or-let-it-be.html</link>
-      <guid isPermaLink="true">http://afoo.me/posts/2026-11-25-let-token-burn-out-or-let-it-be.html</guid>
-      <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
-      <source url="https://afoo.me/feeds.xml">福强说 一个架构士的思考与沉淀</source>
-    </item>
-    <item>
-      <title>ChatGPT Dot 日常使用记录</title>
-      <link>https://anotherdayu.com/how-i-use-dots/</link>
-      <guid isPermaLink="true">https://anotherdayu.com/how-i-use-dots/</guid>
-      <pubDate>Tue, 24 Nov 2026 15:29:48 GMT</pubDate>
-      <source url="https://anotherdayu.com/feed/">Another Dayu</source>
-    </item>
-    <item>
       <title>最新微博：2026 年 11 月 24 日</title>
       <link>https://www.changhai.org/articles/miscellaneous/blog/202611.php#latest</link>
       <guid isPermaLink="true">https://www.changhai.org/articles/miscellaneous/blog/202611.php#latest</guid>
@@ -1260,46 +1939,11 @@
       <source url="https://www.changhai.org/feed.xml">卢昌海的个人主页</source>
     </item>
     <item>
-      <title>通胀又回来了，现金放哪儿不吃亏？</title>
-      <link>https://chattymoney.com/where-to-keep-cash/</link>
-      <guid isPermaLink="true">https://chattymoney.com/where-to-keep-cash/</guid>
-      <pubDate>Tue, 24 Nov 2026 14:00:00 GMT</pubDate>
-      <source url="https://chattymoney.com/feed/">chattymoney(跟我一起来谈钱)</source>
-    </item>
-    <item>
       <title>秋假</title>
       <link>https://yipai.me/post/2559.html</link>
       <guid isPermaLink="true">https://yipai.me/post/2559.html</guid>
       <pubDate>Tue, 24 Nov 2026 13:22:55 GMT</pubDate>
       <source url="https://yipai.me/feed">一派胡言</source>
-    </item>
-    <item>
-      <title>离开了陪伴我11年的她</title>
-      <link>https://dmesg.app/wp-emdash.html</link>
-      <guid isPermaLink="true">https://dmesg.app/wp-emdash.html</guid>
-      <pubDate>Tue, 24 Nov 2026 11:20:00 GMT</pubDate>
-      <source url="https://dmesg.app/feed">土豆不好吃</source>
-    </item>
-    <item>
-      <title>九成死在大局已定之后——看《萤火虫之墓》</title>
-      <link>https://www.fengcan.net/fireflies-and-the-fleet/</link>
-      <guid isPermaLink="true">https://www.fengcan.net/fireflies-and-the-fleet/</guid>
-      <pubDate>Tue, 24 Nov 2026 11:14:34 GMT</pubDate>
-      <source url="https://www.fengcan.net/feed/">创见思考</source>
-    </item>
-    <item>
-      <title>视野修炼第138期 | 不要让 AI 代表你</title>
-      <link>https://sugarat.top/weekly/2026-11-12.html</link>
-      <guid isPermaLink="true">https://sugarat.top/weekly/2026-11-12.html</guid>
-      <pubDate>Tue, 24 Nov 2026 10:03:40 GMT</pubDate>
-      <source url="https://sugarat.top/feed.rss">粥里有勺糖</source>
-    </item>
-    <item>
-      <title>连赢 12 天后一把亏光：Al Brooks 交易室社区的一场真实复盘</title>
-      <link>https://blog.forecho.com/why-winning-streaks-lead-to-blowups.html</link>
-      <guid isPermaLink="true">https://blog.forecho.com/why-winning-streaks-lead-to-blowups.html</guid>
-      <pubDate>Tue, 24 Nov 2026 09:30:00 GMT</pubDate>
-      <source url="https://blog.forecho.com/atom.xml">forecho 的独立博客</source>
     </item>
     <item>
       <title>11月的 Pleasanton</title>
@@ -1314,13 +1958,6 @@
       <guid isPermaLink="true">https://physnya.top/astro-physics/lesson-9-compact-objects/</guid>
       <pubDate>Tue, 24 Nov 2026 05:31:57 GMT</pubDate>
       <source url="https://physnya.top/atom.xml">菲兹克斯喵</source>
-    </item>
-    <item>
-      <title>体验碎周报第298期(2026.11.23)</title>
-      <link>https://www.ftium4.com/ux-weekly-298.html</link>
-      <guid isPermaLink="true">https://www.ftium4.com/ux-weekly-298.html</guid>
-      <pubDate>Tue, 24 Nov 2026 01:59:06 GMT</pubDate>
-      <source url="https://www.ftium4.com/rss.xml">龙爪槐守望者</source>
     </item>
     <item>
       <title>PostgreSQL 为日期增加或减少年份</title>
@@ -1351,39 +1988,11 @@
       <source url="http://blog.codingnow.com/atom.xml">云风的 BLOG</source>
     </item>
     <item>
-      <title>为什么要学会“回头看” ? – AI 注意力机制的由来</title>
-      <link>https://jaketao.com/why-ai-look-back</link>
-      <guid isPermaLink="true">https://jaketao.com/why-ai-look-back</guid>
-      <pubDate>Mon, 23 Nov 2026 18:15:59 GMT</pubDate>
-      <source url="https://jaketao.com/feed">Jing Blog</source>
-    </item>
-    <item>
-      <title>两次售后，几番折腾</title>
-      <link>https://www.skyue.com/26112323.html</link>
-      <guid isPermaLink="true">https://www.skyue.com/26112323.html</guid>
-      <pubDate>Mon, 23 Nov 2026 15:41:00 GMT</pubDate>
-      <source url="https://www.skyue.com/feed/">SKYue's Home</source>
-    </item>
-    <item>
-      <title>AI 时代，中台软件的大败退</title>
-      <link>https://zxs.io/article/2239</link>
-      <guid isPermaLink="true">https://zxs.io/article/2239</guid>
-      <pubDate>Mon, 23 Nov 2026 15:31:54 GMT</pubDate>
-      <source url="https://zxs.io/feed">XINDOO的博客</source>
-    </item>
-    <item>
-      <title>大众的 macOS，还是开发者的 macOS？ - 肘子的 Swift 周报 #163</title>
-      <link>https://fatbobman.com/zh/weekly/issue-163/</link>
-      <guid isPermaLink="true">https://fatbobman.com/zh/weekly/issue-163/</guid>
-      <pubDate>Mon, 23 Nov 2026 14:00:00 GMT</pubDate>
-      <source url="https://fatbobman.com/zh/rss.xml">肘子的 Swift 记事本</source>
-    </item>
-    <item>
-      <title>How Lean decides a proof is correct / Lean 如何判断证明是对的 (1)</title>
-      <link>https://blog.lushuyu.site/632.html</link>
-      <guid isPermaLink="true">https://blog.lushuyu.site/632.html</guid>
-      <pubDate>Mon, 23 Nov 2026 13:51:52 GMT</pubDate>
-      <source url="https://blog.lushuyu.site/feed/">Lu Shuyu</source>
+      <title>Waitawa Regional Park</title>
+      <link>https://photoghenry.wordpress.com/2026/11/24/waitawa-regional-park-5/</link>
+      <guid isPermaLink="true">https://photoghenry.wordpress.com/2026/11/24/waitawa-regional-park-5/</guid>
+      <pubDate>Mon, 23 Nov 2026 20:03:12 GMT</pubDate>
+      <source url="https://photoghenry.wordpress.com/feed/">摄影流水账</source>
     </item>
     <item>
       <title>钱包开发（续）：助记词、HD 派生与地址的来龙去脉</title>
@@ -1421,14 +2030,7 @@
       <source url="https://blog.mk1.io/rss.xml">Ray's Blog</source>
     </item>
     <item>
-      <title>2026 年我的常用 Mac 软件</title>
-      <link>https://tw93.fun/2026-11-23/mac-apps.html</link>
-      <guid isPermaLink="true">https://tw93.fun/2026-11-23/mac-apps.html</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://tw93.fun/feed.xml">Tw93 的博客</source>
-    </item>
-    <item>
-      <title>From “Let’s Prove P = NP” to an Approved Pull Request</title>
+      <title>An Approved Lean Pull Request, and What an AI-Driven Attempt at P vs NP Taught Me</title>
       <link>https://ranchotao.com/posts/2026/11/from-p-vs-np-to-a-pull-request-en/</link>
       <guid isPermaLink="true">https://ranchotao.com/posts/2026/11/from-p-vs-np-to-a-pull-request-en/</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
@@ -1440,13 +2042,6 @@
       <guid isPermaLink="true">https://blog.gadore.top/archives/synosync-mac-native/</guid>
       <pubDate>Sun, 22 Nov 2026 20:25:00 GMT</pubDate>
       <source url="https://blog.gadore.top/feed.xml">千里之豪</source>
-    </item>
-    <item>
-      <title>心绪</title>
-      <link>https://tianheg.co/posts/a-mood/</link>
-      <guid isPermaLink="true">https://tianheg.co/posts/a-mood/</guid>
-      <pubDate>Sun, 22 Nov 2026 16:00:00 GMT</pubDate>
-      <source url="https://tianheg.co/index.xml">一大加贝</source>
     </item>
     <item>
       <title>2026年11月22日</title>
@@ -1477,13 +2072,6 @@
       <source url="https://blog.renfei.net/rss.xml">任霏博客</source>
     </item>
     <item>
-      <title>Vol.127 从模型分工到智能体工程化：把验证、成本与信任落到可复用流程中</title>
-      <link>https://liduos.com/weekly/the-weekly-gradient-127</link>
-      <guid isPermaLink="true">https://liduos.com/weekly/the-weekly-gradient-127</guid>
-      <pubDate>Sun, 22 Nov 2026 08:00:00 GMT</pubDate>
-      <source url="https://liduos.com/atom.xml">莫尔索</source>
-    </item>
-    <item>
       <title>What AI Is Bad at?</title>
       <link>https://laike9m.com/blog/what-ai-is-bad-at,174/</link>
       <guid isPermaLink="true">https://laike9m.com/blog/what-ai-is-bad-at,174/</guid>
@@ -1498,13 +2086,6 @@
       <source url="https://blog.ponder.work/atom.xml">逸思杂陈</source>
     </item>
     <item>
-      <title>入蜀记 day544 等迷路的人听、手动剃须刀、儿时记忆</title>
-      <link>https://z.arlmy.me/posts/BBBPandINSW/INSW-deep/INSW_544/</link>
-      <guid isPermaLink="true">https://z.arlmy.me/posts/BBBPandINSW/INSW-deep/INSW_544/</guid>
-      <pubDate>Sun, 22 Nov 2026 05:08:07 GMT</pubDate>
-      <source url="http://z.arlmy.me/atom.xml">素生</source>
-    </item>
-    <item>
       <title>PassWall进阶分流浅解：从 pw自带模式到精细分流，搞懂流量怎么走</title>
       <link>https://blog.zhecydn.asia/archives/2451</link>
       <guid isPermaLink="true">https://blog.zhecydn.asia/archives/2451</guid>
@@ -1512,39 +2093,11 @@
       <source url="https://blog.zhecydn.asia/feed/">zhecydn的博客站</source>
     </item>
     <item>
-      <title>向云端｜西南自驾15 - 盘县</title>
-      <link>https://blog.ops-coffee.com/r/2026-southwest-road-trip-15-panxian.html</link>
-      <guid isPermaLink="true">https://blog.ops-coffee.com/r/2026-southwest-road-trip-15-panxian.html</guid>
-      <pubDate>Sun, 22 Nov 2026 02:18:19 GMT</pubDate>
-      <source url="https://blog.ops-coffee.com/feed.xml">运维咖啡吧</source>
-    </item>
-    <item>
-      <title>AMD Ryzen AI Max+ 395 主机本地 AI 环境配置</title>
-      <link>https://leovan.me/cn/2026/11/amd-ryzen-ai-max-plus-local-ai-env/</link>
-      <guid isPermaLink="true">https://leovan.me/cn/2026/11/amd-ryzen-ai-max-plus-local-ai-env/</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://leovan.me/cn/index.xml">范叶亮的博客</source>
-    </item>
-    <item>
-      <title>Weekly Issue-《跑步救我千千万万遍》</title>
-      <link>https://zdyxry.github.io/2026/11/22/Weekly-Issue-Running-has-saved-me/</link>
-      <guid isPermaLink="true">https://zdyxry.github.io/2026/11/22/Weekly-Issue-Running-has-saved-me/</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="http://blog.zhouyiran.link/atom.xml">Yiran's Blog</source>
-    </item>
-    <item>
       <title>四年前的「隔离食用手册」，我把它做成了原生 iOS App｜云食册</title>
       <link>https://www.yunyoujun.cn/posts/cook-app</link>
       <guid isPermaLink="true">https://www.yunyoujun.cn/posts/cook-app</guid>
       <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
       <source url="https://www.yunyoujun.cn/atom.xml">云游君的小站</source>
-    </item>
-    <item>
-      <title>独立开发周记 197：利器在手，先把规矩立住</title>
-      <link>https://shudao.wang/blog/weekly/weekly-197</link>
-      <guid isPermaLink="true">https://shudao.wang/blog/weekly/weekly-197</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://www.shudao.wang/feed.xml">Indie Dev Weekly</source>
     </item>
     <item>
       <title>薅羊毛：边花钱边省钱</title>
@@ -1568,13 +2121,6 @@
       <source url="https://yilinhut.net/feed/">随轩</source>
     </item>
     <item>
-      <title>我办了一份周刊</title>
-      <link>https://cavill.site/articles/i-started-a-weekly/</link>
-      <guid isPermaLink="true">https://cavill.site/articles/i-started-a-weekly/</guid>
-      <pubDate>Sat, 21 Nov 2026 06:52:33 GMT</pubDate>
-      <source url="https://cavill.site/rss.xml">栖迟处</source>
-    </item>
-    <item>
       <title>密码保护：呪いの王と、血に飢えた医療隊長</title>
       <link>https://shinekid.com/2026/11/unohana-retsu-in-jujutsu-kaisen/</link>
       <guid isPermaLink="true">https://shinekid.com/2026/11/unohana-retsu-in-jujutsu-kaisen/</guid>
@@ -1589,27 +2135,6 @@
       <source url="https://uwillno.com/rss.xml">UWillno's Blog</source>
     </item>
     <item>
-      <title>The Machinery of Life</title>
-      <link>http://wwj718.github.io/post/%E8%AF%BB%E4%B9%A6/the-machinery-of-life/</link>
-      <guid isPermaLink="true">http://wwj718.github.io/post/%E8%AF%BB%E4%B9%A6/the-machinery-of-life/</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://wwj718.github.io/index.xml">夜行人</source>
-    </item>
-    <item>
-      <title>数学该何去何从</title>
-      <link>https://ioerr.github.io/posts/shuxue-gai-hequhecong/</link>
-      <guid isPermaLink="true">https://ioerr.github.io/posts/shuxue-gai-hequhecong/</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://ioerr.github.io/index.xml">读写错误</source>
-    </item>
-    <item>
-      <title>排查与解决NRadio-C8-600 CPE + 鲲鹏神卡IPv6有公网但是无法入站的问题</title>
-      <link>https://blog.goodboyboy.top/posts/2441014783.html</link>
-      <guid isPermaLink="true">https://blog.goodboyboy.top/posts/2441014783.html</guid>
-      <pubDate>Fri, 20 Nov 2026 15:50:13 GMT</pubDate>
-      <source url="https://blog.goodboyboy.top/atom.xml">GoodBoyboy 's Blog</source>
-    </item>
-    <item>
       <title>UnifyTerm: 跨平台统一终端</title>
       <link>https://dfine.tech/posts/8a12e862/</link>
       <guid isPermaLink="true">https://dfine.tech/posts/8a12e862/</guid>
@@ -1618,17 +2143,10 @@
     </item>
     <item>
       <title>NAS Docker 升级 Ghost 6：MariaDB 迁移到 MySQL 的排错实录</title>
-      <link>https://www.iconpik.com/ghost-6-upgrade-mariadb-to-mysql-blog/</link>
-      <guid isPermaLink="true">https://www.iconpik.com/ghost-6-upgrade-mariadb-to-mysql-blog/</guid>
+      <link>https://blog.iconpik.com/ghost-6-upgrade-mariadb-to-mysql-blog/</link>
+      <guid isPermaLink="true">https://blog.iconpik.com/ghost-6-upgrade-mariadb-to-mysql-blog/</guid>
       <pubDate>Fri, 20 Nov 2026 09:55:57 GMT</pubDate>
       <source url="https://www.iconpik.com/rss/">王圆圆</source>
-    </item>
-    <item>
-      <title>說走就走的汕尾一日游</title>
-      <link>https://impatrick.blog/%e8%aa%aa%e8%b5%b0%e5%b0%b1%e8%b5%b0%e7%9a%84%e6%b1%95%e5%b0%be%e4%b8%80%e6%97%a5%e6%b8%b8/</link>
-      <guid isPermaLink="true">https://impatrick.blog/%e8%aa%aa%e8%b5%b0%e5%b0%b1%e8%b5%b0%e7%9a%84%e6%b1%95%e5%b0%be%e4%b8%80%e6%97%a5%e6%b8%b8/</guid>
-      <pubDate>Fri, 20 Nov 2026 08:21:16 GMT</pubDate>
-      <source url="https://impatrick.blog/feed/">Im Patrick</source>
     </item>
     <item>
       <title>我的2026年AI Skill 实战指南</title>
@@ -1666,32 +2184,11 @@
       <source url="https://pinlyu.com/feed/">频率 - 风卷过的起点</source>
     </item>
     <item>
-      <title>2026 黑五 RackNerd VPS 活动又来了</title>
-      <link>https://razeen.me/posts/racknerd-black-friday-2026-vps-deals/</link>
-      <guid isPermaLink="true">https://razeen.me/posts/racknerd-black-friday-2026-vps-deals/</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://razeen.me/index.xml">Razeen's Blog</source>
-    </item>
-    <item>
       <title>无题</title>
       <link>https://blog.henix.info/blog/untitled/</link>
       <guid isPermaLink="true">https://blog.henix.info/blog/untitled/</guid>
       <pubDate>Thu, 19 Nov 2026 16:00:00 GMT</pubDate>
       <source url="https://blog.henix.info/rss2.0.xml">遥远的街市</source>
-    </item>
-    <item>
-      <title>Hack AC以后，AI终于跑赢了真人记录</title>
-      <link>https://elmagnifico.tech/2026/11/20/AC-AI-Drive-Hack/</link>
-      <guid isPermaLink="true">https://elmagnifico.tech/2026/11/20/AC-AI-Drive-Hack/</guid>
-      <pubDate>Thu, 19 Nov 2026 16:00:00 GMT</pubDate>
-      <source url="http://elmagnifico.tech/feed.xml">elmagnifico</source>
-    </item>
-    <item>
-      <title>WorkBuddy入门体验</title>
-      <link>https://xeonzilla.top/exploring-workbuddy/</link>
-      <guid isPermaLink="true">https://xeonzilla.top/exploring-workbuddy/</guid>
-      <pubDate>Thu, 19 Nov 2026 16:00:00 GMT</pubDate>
-      <source url="https://xeonzilla.top/index.xml">Xeonzilla's Note</source>
     </item>
     <item>
       <title>精神屏障与认知漏斗：一次关于心理机制的深度对话</title>
@@ -1715,6 +2212,13 @@
       <source url="https://chriszheng.science/atom.xml">M-x Chris-An-Emacser</source>
     </item>
     <item>
+      <title>验证blackbox的问题</title>
+      <link>https://zahui.fan/posts/toqbft/</link>
+      <guid isPermaLink="true">https://zahui.fan/posts/toqbft/</guid>
+      <pubDate>Thu, 19 Nov 2026 03:12:49 GMT</pubDate>
+      <source url="https://zahui.fan/atom.xml">杂烩饭</source>
+    </item>
+    <item>
       <title>索尼 FE 24-70mm F2.8 GM II 开箱与扫街体验</title>
       <link>https://pinaland.cn/archives/sony-fe-24-70mm-f28-gm2-review.html</link>
       <guid isPermaLink="true">https://pinaland.cn/archives/sony-fe-24-70mm-f28-gm2-review.html</guid>
@@ -1727,34 +2231,6 @@
       <guid isPermaLink="true">https://619.pp.ua/article/zzuctf-2026-official-writeup</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
       <source url="https://66619.eu.org/feed/">619's blog</source>
-    </item>
-    <item>
-      <title>openclaw 折腾记</title>
-      <link>https://tinkerlog.dpdns.org/p/openclaw-%E6%8A%98%E8%85%BE%E8%AE%B0/</link>
-      <guid isPermaLink="true">https://tinkerlog.dpdns.org/p/openclaw-%E6%8A%98%E8%85%BE%E8%AE%B0/</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://tinkerlog.dpdns.org/index.xml">Tinker Log</source>
-    </item>
-    <item>
-      <title>008为啥一定要跨跃阶层？</title>
-      <link>https://www.jack-liu.com/post-678.html</link>
-      <guid isPermaLink="true">https://www.jack-liu.com/post-678.html</guid>
-      <pubDate>Wed, 18 Nov 2026 23:31:34 GMT</pubDate>
-      <source url="https://www.jack-liu.com/rss.php">Jack Liu博客</source>
-    </item>
-    <item>
-      <title>最让我觉得「应该发生在上海」的偶遇</title>
-      <link>https://www.owenyoung.com/chance-encounter</link>
-      <guid isPermaLink="true">https://www.owenyoung.com/chance-encounter</guid>
-      <pubDate>Wed, 18 Nov 2026 20:23:32 GMT</pubDate>
-      <source url="https://www.owenyoung.com/latest/feed">Owen的博客</source>
-    </item>
-    <item>
-      <title>图上的 Ricci 曲率：Ollivier 与 Forman</title>
-      <link>https://dreams.plus/blog/2026/0017-the-ricci-curvature</link>
-      <guid isPermaLink="true">https://dreams.plus/blog/2026/0017-the-ricci-curvature</guid>
-      <pubDate>Wed, 18 Nov 2026 10:07:07 GMT</pubDate>
-      <source url="https://dreams.plus/rss.xml">但为君故</source>
     </item>
     <item>
       <title>《深夜来电》复盘：同一剧本两次运行，质量分为何差 18 倍</title>
@@ -1792,39 +2268,11 @@
       <source url="https://lipeng.ac/feed">TonyHe 的博客</source>
     </item>
     <item>
-      <title>游客们观测到了小球飞鱼在水面上游玩的讯息。</title>
-      <link>https://mantyke.icu/weekly/2026/start-of-winter2/</link>
-      <guid isPermaLink="true">https://mantyke.icu/weekly/2026/start-of-winter2/</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://mantyke.icu/index.xml">小球飞鱼</source>
-    </item>
-    <item>
-      <title>用 Python 挖掘道路结构区域：桥树分解与种子子图提取</title>
-      <link>https://datashare-duo.github.io/datashare-blog/posts/%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E6%8C%96%E6%8E%98/20261118-%E7%94%A8Python%E6%8C%96%E6%8E%98%E9%81%93%E8%B7%AF%E7%BB%93%E6%9E%84%E5%8C%BA%E5%9F%9F%EF%BC%9A%E6%A1%A5%E6%A0%91%E5%88%86%E8%A7%A3%E4%B8%8E%E7%A7%8D%E5%AD%90%E5%AD%90%E5%9B%BE%E6%8F%90%E5%8F%96/</link>
-      <guid isPermaLink="true">https://datashare-duo.github.io/datashare-blog/posts/%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E6%8C%96%E6%8E%98/20261118-%E7%94%A8Python%E6%8C%96%E6%8E%98%E9%81%93%E8%B7%AF%E7%BB%93%E6%9E%84%E5%8C%BA%E5%9F%9F%EF%BC%9A%E6%A1%A5%E6%A0%91%E5%88%86%E8%A7%A3%E4%B8%8E%E7%A7%8D%E5%AD%90%E5%AD%90%E5%9B%BE%E6%8F%90%E5%8F%96/</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://datashare-duo.github.io/datashare-blog/rss.xml">DataShare 数据人阿多</source>
-    </item>
-    <item>
-      <title>装了一年 SKILLS，我用 SkillDeck 做了次体检</title>
-      <link>http://crossoverjie.top/2026/11/17/AI/skilldeck-upgrade01/</link>
-      <guid isPermaLink="true">http://crossoverjie.top/2026/11/17/AI/skilldeck-upgrade01/</guid>
-      <pubDate>Tue, 17 Nov 2026 23:00:00 GMT</pubDate>
-      <source url="https://crossoverjie.top/atom.xml">crossoverJie's Blog</source>
-    </item>
-    <item>
       <title>为什么H1B和EB签证不会被改正</title>
       <link>https://sinyalee.com/blog/?p=1383</link>
       <guid isPermaLink="true">https://sinyalee.com/blog/?p=1383</guid>
       <pubDate>Tue, 17 Nov 2026 16:30:08 GMT</pubDate>
       <source url="https://sinyalee.com/blog/?feed=rss2">新的原野</source>
-    </item>
-    <item>
-      <title>LEAP-012最终OS公布，再谈中期肝癌的局部联合系统治疗 #ESMO26</title>
-      <link>http://whyes.org/2026/leap-012-hcc-tace-lenvatinib-pembrolizumab-final-os</link>
-      <guid isPermaLink="true">http://whyes.org/2026/leap-012-hcc-tace-lenvatinib-pembrolizumab-final-os</guid>
-      <pubDate>Tue, 17 Nov 2026 15:43:37 GMT</pubDate>
-      <source url="https://whyes.org/feed/post.xml">whyes的博客</source>
     </item>
     <item>
       <title>【调研】LoopForge 综合研究报告</title>
@@ -1839,13 +2287,6 @@
       <guid isPermaLink="true">https://blog.mutoo.im/2026/11/canva-layoff/</guid>
       <pubDate>Tue, 17 Nov 2026 13:00:00 GMT</pubDate>
       <source url="https://blog.mutoo.im/atom.xml">木匣子</source>
-    </item>
-    <item>
-      <title>Mac登录密码输入无反应</title>
-      <link>https://chegva.com/6832.html</link>
-      <guid isPermaLink="true">https://chegva.com/6832.html</guid>
-      <pubDate>Tue, 17 Nov 2026 11:38:09 GMT</pubDate>
-      <source url="https://chegva.com/feed/">安志合的学习博客</source>
     </item>
     <item>
       <title>我开发了一个基于DeepSeek的代码自动补全插件</title>
@@ -1876,20 +2317,6 @@
       <source url="https://victor42.eth.limo/index.xml">Victor42</source>
     </item>
     <item>
-      <title>AI 黑客已经开始自己动手了：代理化攻击正式落地</title>
-      <link>https://madneal.com/post/agentic-threat-activity-crosses-threshold/</link>
-      <guid isPermaLink="true">https://madneal.com/post/agentic-threat-activity-crosses-threshold/</guid>
-      <pubDate>Mon, 16 Nov 2026 16:00:00 GMT</pubDate>
-      <source url="https://madneal.com/index.xml">Neal 的博客</source>
-    </item>
-    <item>
-      <title>清理磁盘已满的mysql</title>
-      <link>https://www.bboy.app/2026/11/16/%E6%B8%85%E7%90%86%E7%A3%81%E7%9B%98%E5%B7%B2%E6%BB%A1%E7%9A%84mysql/</link>
-      <guid isPermaLink="true">https://www.bboy.app/2026/11/16/%E6%B8%85%E7%90%86%E7%A3%81%E7%9B%98%E5%B7%B2%E6%BB%A1%E7%9A%84mysql/</guid>
-      <pubDate>Mon, 16 Nov 2026 14:45:00 GMT</pubDate>
-      <source url="https://www.bboy.app/atom.xml">bboysoul的博客</source>
-    </item>
-    <item>
       <title>习得性无助：为什么控制权回来了，人还是不再尝试？</title>
       <link>https://www.jeffjade.com/2026/11/16/262-learned-helplessness/</link>
       <guid isPermaLink="true">https://www.jeffjade.com/2026/11/16/262-learned-helplessness/</guid>
@@ -1909,13 +2336,6 @@
       <guid isPermaLink="true">https://www.evan.xin/5143/</guid>
       <pubDate>Mon, 16 Nov 2026 11:01:22 GMT</pubDate>
       <source url="https://evan.xin/feed">Evan</source>
-    </item>
-    <item>
-      <title>有请重量级嘉宾：司辰</title>
-      <link>https://www.naive514.top/posts/8f0c0dc4a53d/</link>
-      <guid isPermaLink="true">https://www.naive514.top/posts/8f0c0dc4a53d/</guid>
-      <pubDate>Mon, 16 Nov 2026 08:14:02 GMT</pubDate>
-      <source url="https://naive514.top/atom.xml">俟河清</source>
     </item>
     <item>
       <title>HeoPWA发布：安卓手机的网页转应用小工具</title>
@@ -2009,27 +2429,6 @@
       <source url="https://www.cssforest.org/feed/">CSS森林</source>
     </item>
     <item>
-      <title>审判你的只有你自己</title>
-      <link>https://wangyurui.com/posts/shen-pan-ni-de-zhi-you-ni-zi-ji-9a3b066a</link>
-      <guid isPermaLink="true">https://wangyurui.com/posts/shen-pan-ni-de-zhi-you-ni-zi-ji-9a3b066a</guid>
-      <pubDate>Sat, 14 Nov 2026 14:01:00 GMT</pubDate>
-      <source url="https://wangyurui.com/feed.xml">太隐</source>
-    </item>
-    <item>
-      <title>慢跑减肥记</title>
-      <link>https://www.jfsay.com/archives/6265.html</link>
-      <guid isPermaLink="true">https://www.jfsay.com/archives/6265.html</guid>
-      <pubDate>Sat, 14 Nov 2026 12:46:57 GMT</pubDate>
-      <source url="http://www.jfsay.com/feed">静风说</source>
-    </item>
-    <item>
-      <title>斑马玩教具荣获 4 大顶级设计大奖</title>
-      <link>https://blog.devtang.com/2026/11/14/get-4-top-design-reward-through-6-years-efforts/</link>
-      <guid isPermaLink="true">https://blog.devtang.com/2026/11/14/get-4-top-design-reward-through-6-years-efforts/</guid>
-      <pubDate>Sat, 14 Nov 2026 11:59:21 GMT</pubDate>
-      <source url="https://blog.devtang.com/atom.xml">唐巧的博客</source>
-    </item>
-    <item>
       <title>Grok Bot 头像动画解析：让机器人极具感染力的魔法</title>
       <link>https://skywt.cn/blog/grok-bot-avatar-animation-analysis</link>
       <guid isPermaLink="true">https://skywt.cn/blog/grok-bot-avatar-animation-analysis</guid>
@@ -2072,25 +2471,11 @@
       <source url="https://koimsurai.com/rss">宙と木 - 一個寫代碼的人，偶爾造點東西</source>
     </item>
     <item>
-      <title>AI 搜索每次往模型里塞多少字？抓包实测上下文拼接与搜索注入</title>
-      <link>https://opengeo.page/observations/002-context-token-probe/</link>
-      <guid isPermaLink="true">https://opengeo.page/observations/002-context-token-probe/</guid>
-      <pubDate>Fri, 13 Nov 2026 13:00:00 GMT</pubDate>
-      <source url="https://opengeo.page/observations/index.xml">OpenGEO · 虚实</source>
-    </item>
-    <item>
       <title>多模态学习(MultiModal Learning)</title>
       <link>https://v2grad.com/2022/10/27/multimodal-learning/</link>
       <guid isPermaLink="true">https://v2grad.com/2022/10/27/multimodal-learning/</guid>
       <pubDate>Fri, 13 Nov 2026 09:01:05 GMT</pubDate>
       <source url="https://imzhanghao.com/atom.xml">张浩在路上</source>
-    </item>
-    <item>
-      <title>2026.11.12</title>
-      <link>https://www.justzht.com/2026-11-12/</link>
-      <guid isPermaLink="true">https://www.justzht.com/2026-11-12/</guid>
-      <pubDate>Fri, 13 Nov 2026 05:42:29 GMT</pubDate>
-      <source url="https://www.justzht.com/rss/">JustZht</source>
     </item>
     <item>
       <title>微说 | 你以为使用AI，工作变轻松了吗？</title>
@@ -2198,13 +2583,6 @@
       <source url="https://blog.debuginn.com/index.xml">Debug客栈</source>
     </item>
     <item>
-      <title>17</title>
-      <link>https://jame.work/html/post/60</link>
-      <guid isPermaLink="true">https://jame.work/html/post/60</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://jame.work/feed.xml">Jame</source>
-    </item>
-    <item>
       <title>大语言模型与数学</title>
       <link>https://blog.qizhen.xyz/2026/11/11/大语言模型与数学/</link>
       <guid isPermaLink="true">https://blog.qizhen.xyz/2026/11/11/大语言模型与数学/</guid>
@@ -2224,27 +2602,6 @@
       <guid isPermaLink="true">https://getgiffgaff.com/blog/giffgaff-change-number/</guid>
       <pubDate>Tue, 10 Nov 2026 16:00:00 GMT</pubDate>
       <source url="https://getgiffgaff.com/blog/feed.xml">getgiffgaff 中文教程 · giffgaff 与海外手机卡使用、保号、写卡教程</source>
-    </item>
-    <item>
-      <title>阿里ESA为什么值得国内玩家一用</title>
-      <link>https://zhuzihan.com/sop/ads/esa.html</link>
-      <guid isPermaLink="true">https://zhuzihan.com/sop/ads/esa.html</guid>
-      <pubDate>Tue, 10 Nov 2026 15:10:00 GMT</pubDate>
-      <source url="https://zhuzihan.com/feed.rss">SIMON BLOG</source>
-    </item>
-    <item>
-      <title>我 Vibe Coding 了一个校园网登录程序（工程版解析）</title>
-      <link>https://www.miaoer.net/posts/blog/dgcu-net-portal-engineering-analysis</link>
-      <guid isPermaLink="true">https://www.miaoer.net/posts/blog/dgcu-net-portal-engineering-analysis</guid>
-      <pubDate>Tue, 10 Nov 2026 09:05:34 GMT</pubDate>
-      <source url="https://www.miaoer.net/feed">喵二の小博客</source>
-    </item>
-    <item>
-      <title>当 DSH 适配了 Quirekit md-editor: 你的笔记软件为何不能是 DSH（MIT开源）</title>
-      <link>https://yishuai.wang/articles/3e7d9243-24bc-4ed0-bd6f-0c20ee8f0e80</link>
-      <guid isPermaLink="true">https://yishuai.wang/articles/3e7d9243-24bc-4ed0-bd6f-0c20ee8f0e80</guid>
-      <pubDate>Tue, 10 Nov 2026 08:05:00 GMT</pubDate>
-      <source url="https://yishuai.wang/feed.xml">Yishuai · 作品、文字与日常</source>
     </item>
     <item>
       <title>记一次Alt-Tab导致资源管理器崩溃（0xc0000005）原因排查</title>
@@ -2282,13 +2639,6 @@
       <source url="https://www.yt-blog.top/atom.xml">Fgaoxing的博客</source>
     </item>
     <item>
-      <title>自我的終點由誰決定？</title>
-      <link>https://blog.verdant.ee/posts/who-decides-the-end/</link>
-      <guid isPermaLink="true">https://blog.verdant.ee/posts/who-decides-the-end/</guid>
-      <pubDate>Mon, 09 Nov 2026 16:00:00 GMT</pubDate>
-      <source url="https://www.glowisle.me/atom.xml">映屿</source>
-    </item>
-    <item>
       <title>MacOS配置《明日方舟：终末地》</title>
       <link>https://mocusez.site/zh-CN/posts/fa89</link>
       <guid isPermaLink="true">https://mocusez.site/zh-CN/posts/fa89</guid>
@@ -2318,8 +2668,8 @@
     </item>
     <item>
       <title>关于远程桌面下使用PhotoShop的小技巧——解决GPU调度问题</title>
-      <link>https://blog.moeworld.tech/2026/11/09/%e5%85%b3%e4%ba%8e%e8%bf%9c%e7%a8%8b%e6%a1%8c%e9%9d%a2%e4%b8%8b%e4%bd%bf%e7%94%a8photoshop%e7%9a%84%e5%b0%8f%e6%8a%80%e5%b7%a7-%e8%a7%a3%e5%86%b3gpu%e8%b0%83%e5%ba%a6%e9%97%ae/</link>
-      <guid isPermaLink="true">https://blog.moeworld.tech/2026/11/09/%e5%85%b3%e4%ba%8e%e8%bf%9c%e7%a8%8b%e6%a1%8c%e9%9d%a2%e4%b8%8b%e4%bd%bf%e7%94%a8photoshop%e7%9a%84%e5%b0%8f%e6%8a%80%e5%b7%a7-%e8%a7%a3%e5%86%b3gpu%e8%b0%83%e5%ba%a6%e9%97%ae/</guid>
+      <link>https://www.moeworld.top/2026/11/09/%e5%85%b3%e4%ba%8e%e8%bf%9c%e7%a8%8b%e6%a1%8c%e9%9d%a2%e4%b8%8b%e4%bd%bf%e7%94%a8photoshop%e7%9a%84%e5%b0%8f%e6%8a%80%e5%b7%a7-%e8%a7%a3%e5%86%b3gpu%e8%b0%83%e5%ba%a6%e9%97%ae/</link>
+      <guid isPermaLink="true">https://www.moeworld.top/2026/11/09/%e5%85%b3%e4%ba%8e%e8%bf%9c%e7%a8%8b%e6%a1%8c%e9%9d%a2%e4%b8%8b%e4%bd%bf%e7%94%a8photoshop%e7%9a%84%e5%b0%8f%e6%8a%80%e5%b7%a7-%e8%a7%a3%e5%86%b3gpu%e8%b0%83%e5%ba%a6%e9%97%ae/</guid>
       <pubDate>Mon, 09 Nov 2026 04:00:00 GMT</pubDate>
       <source url="https://blog.moeworld.tech/atom/">晓空blog</source>
     </item>
@@ -2336,6 +2686,13 @@
       <guid isPermaLink="true">https://www.xiaozonglin.cn/blog/how-ctf-ban-ai-auto-hack/</guid>
       <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
       <source url="https://www.xiaozonglin.cn/blog/rss.xml">林林杂语</source>
+    </item>
+    <item>
+      <title>技术之外，谁在推动科技浪潮？</title>
+      <link>https://blog.dimtide.com/writing/-7</link>
+      <guid isPermaLink="true">https://blog.dimtide.com/writing/-7</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://blog.dimtide.com/rss.xml">Latent Grove · 潜野</source>
     </item>
     <item>
       <title>共享上下文之后，AI 会怎样改变软件架构？</title>
@@ -2415,13 +2772,6 @@
       <source url="https://blog.bluemangoo.net/rss.xml">Bluemangoo;s Blog</source>
     </item>
     <item>
-      <title>折腾一台车上用的 APRS 网关</title>
-      <link>https://blog.fyun.org/aprs.html</link>
-      <guid isPermaLink="true">https://blog.fyun.org/aprs.html</guid>
-      <pubDate>Fri, 06 Nov 2026 12:45:02 GMT</pubDate>
-      <source url="https://blog.fyun.org/feed">ZhensJoke 飞云算</source>
-    </item>
-    <item>
       <title>这两个星期，我用AI重构了一下前端</title>
       <link>https://www.kxit.net/blog/760.html</link>
       <guid isPermaLink="true">https://www.kxit.net/blog/760.html</guid>
@@ -2443,13 +2793,6 @@
       <source url="https://www.linchangyu.com/feed.xml">风雨雷电堂</source>
     </item>
     <item>
-      <title>周记：开学第六、七、八、九、十周</title>
-      <link>https://iluc.cn/posts/2026-11-06-00/</link>
-      <guid isPermaLink="true">https://iluc.cn/posts/2026-11-06-00/</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://iluc.cn/rss.xml">涵哲子居</source>
-    </item>
-    <item>
       <title>10 天，每天不到 10 克脂肪：Action FCS 低脂食谱中文版发布了</title>
       <link>https://conge.livingwithfcs.org/2026/11/05/action-fcs-low-fat-recipes/</link>
       <guid isPermaLink="true">https://conge.livingwithfcs.org/2026/11/05/action-fcs-low-fat-recipes/</guid>
@@ -2462,13 +2805,6 @@
       <guid isPermaLink="true">https://zhang.ge/pohw-tv-quiz-gate.html</guid>
       <pubDate>Thu, 05 Nov 2026 13:05:43 GMT</pubDate>
       <source url="https://zhang.ge/feed">张戈博客</source>
-    </item>
-    <item>
-      <title>《给召唤界来点数值震撼》读后感</title>
-      <link>https://wenix.dev/post/2026-11-05-20-15-08/</link>
-      <guid isPermaLink="true">https://wenix.dev/post/2026-11-05-20-15-08/</guid>
-      <pubDate>Thu, 05 Nov 2026 12:15:08 GMT</pubDate>
-      <source url="https://wenix.dev/index.xml">Wenix's Blog</source>
     </item>
     <item>
       <title>PayPal 绑定工行卡，境外付款失败记录</title>
@@ -2485,13 +2821,6 @@
       <source url="https://thiscute.world/index.xml">This cute world</source>
     </item>
     <item>
-      <title>第二十届软创大赛题目解析</title>
-      <link>https://tianxingleo.top/posts/b357f6be4096/</link>
-      <guid isPermaLink="true">https://tianxingleo.top/posts/b357f6be4096/</guid>
-      <pubDate>Wed, 04 Nov 2026 07:00:00 GMT</pubDate>
-      <source url="https://tianxingleo.top/atom.xml">tianxingleo的blog</source>
-    </item>
-    <item>
       <title>DeepSeek Super-agent 的架构设计与运行机制</title>
       <link>https://www.mengke.me/blog/202611/DeepSeek_Super-agent</link>
       <guid isPermaLink="true">https://www.mengke.me/blog/202611/DeepSeek_Super-agent</guid>
@@ -2504,6 +2833,13 @@
       <guid isPermaLink="true">https://hencte.top/xingzhi/when-ai-enters-reality/</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
       <source url="https://hencte.top/rss.xml">亦幸小阁</source>
+    </item>
+    <item>
+      <title>我做了一年副业，一分钱没赚到</title>
+      <link>https://zoe.im/blog/我做了一年副业-一分钱没赚到</link>
+      <guid isPermaLink="true">https://zoe.im/blog/我做了一年副业-一分钱没赚到</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <source url="https://zoe.im/rss.xml">Zoe's Blog · AI Infra 与独立开发</source>
     </item>
     <item>
       <title>影像手记</title>
@@ -2555,32 +2891,11 @@
       <source url="https://www.hats-land.com/atom.xml">帽之岛 - Hat's Land</source>
     </item>
     <item>
-      <title>Here</title>
-      <link>https://hyoban.cc/here</link>
-      <guid isPermaLink="true">https://hyoban.cc/here</guid>
-      <pubDate>Sun, 01 Nov 2026 17:35:20 GMT</pubDate>
-      <source url="https://hyoban.cc/rss.xml">Hyoban</source>
-    </item>
-    <item>
       <title>今天去把我的牙装上了</title>
       <link>https://macshuo.com/?p=2087</link>
       <guid isPermaLink="true">https://macshuo.com/?p=2087</guid>
       <pubDate>Sun, 01 Nov 2026 08:47:24 GMT</pubDate>
       <source url="http://macshuo.com/?feed=rss2">MacTalk-池建强的随想录</source>
-    </item>
-    <item>
-      <title>8月练习小结</title>
-      <link>https://mag267.github.io/2026/08/31/summary-aug26/</link>
-      <guid isPermaLink="true">https://mag267.github.io/2026/08/31/summary-aug26/</guid>
-      <pubDate>Sun, 01 Nov 2026 05:46:36 GMT</pubDate>
-      <source url="https://mag267.github.io/atom.xml">Mag‘s Blog</source>
-    </item>
-    <item>
-      <title>#23 丹桂飘香的十月月报</title>
-      <link>https://isming.me/2026-10-october-summary/?utm_source=rss</link>
-      <guid isPermaLink="true">https://isming.me/2026-10-october-summary/?utm_source=rss</guid>
-      <pubDate>Sun, 01 Nov 2026 03:22:24 GMT</pubDate>
-      <source url="https://isming.me/index.xml">码农明明桑</source>
     </item>
     <item>
       <title>2026年10月阅读书摘</title>
@@ -2597,27 +2912,6 @@
       <source url="https://lookpx.com/feed">影集·定格万物</source>
     </item>
     <item>
-      <title>避免qemu-guest-agent的exec在商家被黑时让你的VPS“飞起来”</title>
-      <link>https://wusiyu.me/prevent-vps-intrusion-from-compromised-host-via-qemu-guest-agent/</link>
-      <guid isPermaLink="true">https://wusiyu.me/prevent-vps-intrusion-from-compromised-host-via-qemu-guest-agent/</guid>
-      <pubDate>Sat, 31 Oct 2026 19:44:57 GMT</pubDate>
-      <source url="https://wusiyu.me/feed/">WuSiYu Blog</source>
-    </item>
-    <item>
-      <title>关于压缩的各种探索</title>
-      <link>https://mabbs.github.io/2026/11/01/compress.html</link>
-      <guid isPermaLink="true">https://mabbs.github.io/2026/11/01/compress.html</guid>
-      <pubDate>Sat, 31 Oct 2026 16:00:00 GMT</pubDate>
-      <source url="https://mabbs.github.io/atom.xml">Mayx的博客</source>
-    </item>
-    <item>
-      <title>20261030</title>
-      <link>https://61.life/2026/1030</link>
-      <guid isPermaLink="true">https://61.life/2026/1030</guid>
-      <pubDate>Sat, 31 Oct 2026 15:46:10 GMT</pubDate>
-      <source url="https://61.life/feed/post.xml">61's life</source>
-    </item>
-    <item>
       <title>派派成长日记 #17 - NoNoNo（1y5m）</title>
       <link>https://changchen.me/blog/20261031/paipai-1year5month/</link>
       <guid isPermaLink="true">https://changchen.me/blog/20261031/paipai-1year5month/</guid>
@@ -2632,13 +2926,6 @@
       <source url="https://wznmickey.com/rss2.xml">静静的小窝</source>
     </item>
     <item>
-      <title>开坑！从 AI Coding 到 AI4S：新开源项目 Pero 的一次探索</title>
-      <link>http://www.phodal.com/blog/pero-ai4s/</link>
-      <guid isPermaLink="true">http://www.phodal.com/blog/pero-ai4s/</guid>
-      <pubDate>Fri, 30 Oct 2026 07:26:48 GMT</pubDate>
-      <source url="https://www.phodal.com/blog/feeds/rss/">全栈应用开发:精益实践</source>
-    </item>
-    <item>
       <title>Reasoning-Intensive Retrieval：从表示学习到迭代搜索</title>
       <link>https://finisky.github.io/reasoning-intensive-retrieval-summary/</link>
       <guid isPermaLink="true">https://finisky.github.io/reasoning-intensive-retrieval-summary/</guid>
@@ -2647,8 +2934,8 @@
     </item>
     <item>
       <title>排序算法</title>
-      <link>https://www.xchere.xyz/p/ef35.html</link>
-      <guid isPermaLink="true">https://www.xchere.xyz/p/ef35.html</guid>
+      <link>https://www.xchere.fun/p/ef35.html</link>
+      <guid isPermaLink="true">https://www.xchere.fun/p/ef35.html</guid>
       <pubDate>Fri, 30 Oct 2026 00:56:23 GMT</pubDate>
       <source url="https://www.xchere.xyz/atom.xml">叉息的空中咖啡馆</source>
     </item>
@@ -2658,13 +2945,6 @@
       <guid isPermaLink="true">https://blog.orange.tw/posts/2026-10-the-last-proof-of-human-craft-browser-full-chain/</guid>
       <pubDate>Thu, 29 Oct 2026 16:21:48 GMT</pubDate>
       <source url="https://blog.orange.tw/atom.xml">Orange</source>
-    </item>
-    <item>
-      <title>重修中文？</title>
-      <link>https://blog.supergrey.uk/relearn-chinese/</link>
-      <guid isPermaLink="true">https://blog.supergrey.uk/relearn-chinese/</guid>
-      <pubDate>Thu, 29 Oct 2026 13:34:34 GMT</pubDate>
-      <source url="https://supergrey.bearblog.dev/feed/">SuperGrey的笔记本</source>
     </item>
     <item>
       <title>《桂州秋日寄北》——李不言 AI 制作</title>
@@ -2716,13 +2996,6 @@
       <source url="https://blog.wordtk.com/feed.xml">猫窝博客 · Java / MySQL / Linux ops notes</source>
     </item>
     <item>
-      <title>systemd timer 配置与使用</title>
-      <link>https://zahui.fan/posts/tnlsl3/</link>
-      <guid isPermaLink="true">https://zahui.fan/posts/tnlsl3/</guid>
-      <pubDate>Wed, 28 Oct 2026 06:00:21 GMT</pubDate>
-      <source url="https://zahui.fan/atom.xml">杂烩饭</source>
-    </item>
-    <item>
       <title>使用Trapfall收集个人项目错误</title>
       <link>https://mephisto.cc/tech/trapfall/</link>
       <guid isPermaLink="true">https://mephisto.cc/tech/trapfall/</guid>
@@ -2737,11 +3010,11 @@
       <source url="https://blog.186526.xyz/atom.xml">186526's Blog</source>
     </item>
     <item>
-      <title>Wish-Driven Development: Excitement Over Anxiety</title>
-      <link>https://geekplux.com/posts/wish-driven-development/</link>
-      <guid isPermaLink="true">https://geekplux.com/posts/wish-driven-development/</guid>
-      <pubDate>Tue, 27 Oct 2026 13:30:00 GMT</pubDate>
-      <source url="https://geekplux.com/atom.xml">GeekPlux</source>
+      <title>放弃客户端控制权：从不可信客户端到服务端重构</title>
+      <link>https://corvo.myseu.cn/2026/10/25/2026-10-25-%E6%94%BE%E5%BC%83%E5%AE%A2%E6%88%B7%E7%AB%AF%E6%8E%A7%E5%88%B6%E6%9D%83/</link>
+      <guid isPermaLink="true">https://corvo.myseu.cn/2026/10/25/2026-10-25-%E6%94%BE%E5%BC%83%E5%AE%A2%E6%88%B7%E7%AB%AF%E6%8E%A7%E5%88%B6%E6%9D%83/</guid>
+      <pubDate>Tue, 27 Oct 2026 11:53:58 GMT</pubDate>
+      <source url="https://corvo.myseu.cn/atom.xml">我的小米粥分你一半</source>
     </item>
     <item>
       <title>DJI Assistant 2 在新版 macOS 上一直轉圈：兩個睡了好幾年的 bug</title>
@@ -2772,13 +3045,6 @@
       <source url="https://www.jdjwzx233.cn/atom.xml">jdjwzx233-Blog</source>
     </item>
     <item>
-      <title>SFC 游戏：洛克人七代（Rockman 7）</title>
-      <link>https://springwood.me/sfc-rockman-7/</link>
-      <guid isPermaLink="true">https://springwood.me/sfc-rockman-7/</guid>
-      <pubDate>Mon, 26 Oct 2026 15:00:00 GMT</pubDate>
-      <source url="https://springwood.me/feed/">沉舟侧畔 Blog</source>
-    </item>
-    <item>
       <title>巨人的荷塘·其二</title>
       <link>https://blog.si-on.top/2026/LotusPond@Giant_ii/</link>
       <guid isPermaLink="true">https://blog.si-on.top/2026/LotusPond@Giant_ii/</guid>
@@ -2793,20 +3059,6 @@
       <source url="https://kenvix.com/rss.xml">Kenvix's Blog</source>
     </item>
     <item>
-      <title>soc运营入职后的见与解</title>
-      <link>http://www.maonie.top/2026/09/12/%E6%9C%89%E5%85%B3%E5%AE%89%E5%85%A8%E8%BF%90%E8%90%A5%E7%9A%84%E8%A7%81%E4%B8%8E%E8%A7%A3/</link>
-      <guid isPermaLink="true">http://www.maonie.top/2026/09/12/%E6%9C%89%E5%85%B3%E5%AE%89%E5%85%A8%E8%BF%90%E8%90%A5%E7%9A%84%E8%A7%81%E4%B8%8E%E8%A7%A3/</guid>
-      <pubDate>Mon, 26 Oct 2026 02:58:12 GMT</pubDate>
-      <source url="https://www.maonie.top/atom.xml">猫涅的技术博客</source>
-    </item>
-    <item>
-      <title>从历史课本里的插图，到 GitHub 1k star：「江山时序」背后的故事</title>
-      <link>https://deanchen.me/history/atlas/2026/10/25/jiangshan-map-story.html</link>
-      <guid isPermaLink="true">https://deanchen.me/history/atlas/2026/10/25/jiangshan-map-story.html</guid>
-      <pubDate>Sun, 25 Oct 2026 22:30:00 GMT</pubDate>
-      <source url="https://deanchen.me/feed.xml">Dean Chen</source>
-    </item>
-    <item>
       <title>Security | PHP2Shell：内存耗尽之后，服务器怎么就被拿下了？</title>
       <link>https://miaotony.xyz/2026/10/22/Vuln_PHP2Shell/</link>
       <guid isPermaLink="true">https://miaotony.xyz/2026/10/22/Vuln_PHP2Shell/</guid>
@@ -2814,7 +3066,7 @@
       <source url="https://miaotony.xyz/atom.xml">MiaoTony's Blog</source>
     </item>
     <item>
-      <title>OpenCloudOS Server 9 安装 Nginx 1.31、PHP 8.5、MariaDB 13.02</title>
+      <title>OpenCloudOS Server 9 安装 Nginx 1.31、PHP 8.6、MariaDB 13.02</title>
       <link>https://zodream.cn/blog/id/271.html</link>
       <guid isPermaLink="true">https://zodream.cn/blog/id/271.html</guid>
       <pubDate>Sun, 25 Oct 2026 09:41:52 GMT</pubDate>
@@ -2847,13 +3099,6 @@
       <guid isPermaLink="true">https://zhangluyao.com/blog/figs/</guid>
       <pubDate>Sat, 24 Oct 2026 07:42:44 GMT</pubDate>
       <source url="https://zhangluyao.com/index.xml">Luyao Zhang</source>
-    </item>
-    <item>
-      <title>被拆掉的 NSHostingView 还会再建一次 View</title>
-      <link>https://onevcat.com/2026/10/nested-hosting-view/</link>
-      <guid isPermaLink="true">https://onevcat.com/2026/10/nested-hosting-view/</guid>
-      <pubDate>Sat, 24 Oct 2026 07:01:35 GMT</pubDate>
-      <source url="https://onevcat.com/feed.xml">OneV's Den</source>
     </item>
     <item>
       <title>杂谈：关于 AI、写作和迷茫</title>
@@ -2903,13 +3148,6 @@
       <guid isPermaLink="true">https://blog.star7th.com/2026/10/2643.html</guid>
       <pubDate>Thu, 22 Oct 2026 11:51:20 GMT</pubDate>
       <source url="https://blog.star7th.com/feed">第七星尘的独立博客</source>
-    </item>
-    <item>
-      <title>PHP 与 Node.js 漏洞修复记录</title>
-      <link>https://paugram.com/tech/php2shell-and-nodejs-security-update-on-ubuntu.html</link>
-      <guid isPermaLink="true">https://paugram.com/tech/php2shell-and-nodejs-security-update-on-ubuntu.html</guid>
-      <pubDate>Thu, 22 Oct 2026 04:45:00 GMT</pubDate>
-      <source url="https://paugram.com/feed">保罗的小宇宙</source>
     </item>
     <item>
       <title>我把用了很久的终端配置整理成了 Dotgraft</title>
@@ -2989,13 +3227,6 @@
       <source url="https://neilmin.com/zh/posts/index.xml">Neil的自留地</source>
     </item>
     <item>
-      <title>U-Boot 入门</title>
-      <link>https://www.kzzxisgod.top/index.php/2026/10/18/u-boot-rumen/</link>
-      <guid isPermaLink="true">https://www.kzzxisgod.top/index.php/2026/10/18/u-boot-rumen/</guid>
-      <pubDate>Sun, 18 Oct 2026 14:04:03 GMT</pubDate>
-      <source url="https://www.kzzxisgod.top/?feed=rss2">空舟自许</source>
-    </item>
-    <item>
       <title>关于Ulzix的使用体验</title>
       <link>https://www.io.hk.cn/post/try-ulzix</link>
       <guid isPermaLink="true">https://www.io.hk.cn/post/try-ulzix</guid>
@@ -3008,20 +3239,6 @@
       <guid isPermaLink="true">https://gorpeln.top/article/17923219777</guid>
       <pubDate>Sun, 18 Oct 2026 11:12:57 GMT</pubDate>
       <source url="https://gorpeln.top/feed.xml">gorpeln的个人博客</source>
-    </item>
-    <item>
-      <title>日常生活中遇到的虫子</title>
-      <link>https://blog.xulihang.me/bugs-you-may-meet-in-daily-life/</link>
-      <guid isPermaLink="true">https://blog.xulihang.me/bugs-you-may-meet-in-daily-life/</guid>
-      <pubDate>Sun, 18 Oct 2026 10:29:50 GMT</pubDate>
-      <source url="https://blog.xulihang.me/feed/">xulihang's blog</source>
-    </item>
-    <item>
-      <title>抑郁了</title>
-      <link>https://daimajia.com/2026/10/18/depression/</link>
-      <guid isPermaLink="true">https://daimajia.com/2026/10/18/depression/</guid>
-      <pubDate>Sun, 18 Oct 2026 06:26:17 GMT</pubDate>
-      <source url="https://daimajia.com/feed">代码家</source>
     </item>
     <item>
       <title>让你的Spotify大变样——Spicetify简易指南</title>
@@ -3087,13 +3304,6 @@
       <source url="https://www.qs5.org/feed/">青石坞</source>
     </item>
     <item>
-      <title>共享记忆，最后还是落回了文档</title>
-      <link>https://scottyeung.top/2026/doc-based-ai-memory/</link>
-      <guid isPermaLink="true">https://scottyeung.top/2026/doc-based-ai-memory/</guid>
-      <pubDate>Wed, 14 Oct 2026 11:00:00 GMT</pubDate>
-      <source url="http://scottyeung.top/atom.xml">YeungYeah 的乱写地</source>
-    </item>
-    <item>
       <title>青年因盘点劳动事件被刑拘，多地城管暴力驱逐摊贩｜工劳小报 #92 新闻刊</title>
       <link>https://feed.laborinfocn7.com/issue92-news/</link>
       <guid isPermaLink="true">https://feed.laborinfocn7.com/issue92-news/</guid>
@@ -3141,13 +3351,6 @@
       <guid isPermaLink="true">https://baiyun.me/zhejiang-hangzhou-telecom-iptv</guid>
       <pubDate>Mon, 12 Oct 2026 03:17:35 GMT</pubDate>
       <source url="https://baiyun.me/feed">BAI YUN</source>
-    </item>
-    <item>
-      <title>品味、毅力、专注——AI时代的稀缺能力</title>
-      <link>https://www.superdaniel.cn/blog/2026-10-12-taste-perseverance-and-focus</link>
-      <guid isPermaLink="true">https://www.superdaniel.cn/blog/2026-10-12-taste-perseverance-and-focus</guid>
-      <pubDate>Mon, 12 Oct 2026 02:00:00 GMT</pubDate>
-      <source url="https://www.superdaniel.cn/rss.xml">Daniel的博客</source>
     </item>
     <item>
       <title>国庆开电车回老家：路过徐州和临沂</title>
@@ -3262,13 +3465,6 @@
       <source url="https://www.chaoniulian.com/rss/">骑行超过牛</source>
     </item>
     <item>
-      <title>Complete Debian 13 Development Environment Setup</title>
-      <link>https://liuqi.cc/Technology Sharing/ecs-linux-setup</link>
-      <guid isPermaLink="true">https://liuqi.cc/Technology Sharing/ecs-linux-setup</guid>
-      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-      <source url="https://www.liuqi.cc/rss/feed.xml">67的博客</source>
-    </item>
-    <item>
       <title>环石岩湖骑行</title>
       <link>https://cyhone.com/posts/shiyan-lake-ride/</link>
       <guid isPermaLink="true">https://cyhone.com/posts/shiyan-lake-ride/</guid>
@@ -3290,13 +3486,6 @@
       <source url="https://blog.cugxuan.cn/atom.xml">泫言</source>
     </item>
     <item>
-      <title>十年之约, 一年之后, 谢谢你还在写</title>
-      <link>https://fuwari.oh1.top/posts/essay/foreverblog/</link>
-      <guid isPermaLink="true">https://fuwari.oh1.top/posts/essay/foreverblog/</guid>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
-      <source url="https://fuwari.oh1.top/rss.xml">yCENzh's Blog</source>
-    </item>
-    <item>
       <title>Linux 之旅</title>
       <link>https://www.oxue.de/posts/stop-to-linux/</link>
       <guid isPermaLink="true">https://www.oxue.de/posts/stop-to-linux/</guid>
@@ -3316,195 +3505,6 @@
       <guid isPermaLink="true">https://blog.krysztal.dev/posts/内存中的微型表格</guid>
       <pubDate>Sun, 04 Oct 2026 20:43:15 GMT</pubDate>
       <source url="https://blog.krysztal.dev/rss">Krysztal的书桌</source>
-    </item>
-    <item>
-      <title>甲骨文免费套春川网络落地其他区域 多区域组网 降低延迟 增强稳定性</title>
-      <link>https://imsuk.cn/archives/443/</link>
-      <guid isPermaLink="true">https://imsuk.cn/archives/443/</guid>
-      <pubDate>Sun, 04 Oct 2026 12:09:00 GMT</pubDate>
-      <source url="https://imsuk.cn/feed/">SukのBlog</source>
-    </item>
-    <item>
-      <title>也许遗憾是人间常态</title>
-      <link>https://blog.418121.xyz/posts/dafa3fd6.html</link>
-      <guid isPermaLink="true">https://blog.418121.xyz/posts/dafa3fd6.html</guid>
-      <pubDate>Sun, 04 Oct 2026 08:54:12 GMT</pubDate>
-      <source url="https://blog.418121.xyz/rss2.xml">叶泯希</source>
-    </item>
-    <item>
-      <title>从 DataDome 逆向开始，学会分析一段看不懂的 JavaScript</title>
-      <link>https://xingpingcn.top/reverse-engineering-for-beginners/</link>
-      <guid isPermaLink="true">https://xingpingcn.top/reverse-engineering-for-beginners/</guid>
-      <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
-      <source url="https://xingpingcn.top/atom.xml">邢平cn-xingpingcn</source>
-    </item>
-    <item>
-      <title>本站内容样式展示</title>
-      <link>https://xiaoa.name/posts/content-style-showcase/</link>
-      <guid isPermaLink="true">https://xiaoa.name/posts/content-style-showcase/</guid>
-      <pubDate>Sat, 03 Oct 2026 04:00:00 GMT</pubDate>
-      <source url="https://xiaoa.name/feed.xml">Colorful - 一枚数字艺术家的自留地</source>
-    </item>
-    <item>
-      <title>LeftBlank: a macOS Typst writing app inspired by Emacs</title>
-      <link>https://www.wangfenjin.com/posts/leftblank-en/</link>
-      <guid isPermaLink="true">https://www.wangfenjin.com/posts/leftblank-en/</guid>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
-      <source url="https://www.wangfenjin.com/index.xml">Wang Fenjin's Blog</source>
-    </item>
-    <item>
-      <title>我好像陷入了no webview的原教旨主义</title>
-      <link>https://yuhang.ch/posts/thoughts/no-webview-originalism/</link>
-      <guid isPermaLink="true">https://yuhang.ch/posts/thoughts/no-webview-originalism/</guid>
-      <pubDate>Thu, 01 Oct 2026 06:19:54 GMT</pubDate>
-      <source url="https://yuhang.ch/rss.xml">陈昱行博客</source>
-    </item>
-    <item>
-      <title>国庆快乐：抽奖、优惠、调价，关于周刊的三件事</title>
-      <link>https://pythoncat.top/posts/2026-10-01-national-day/</link>
-      <guid isPermaLink="true">https://pythoncat.top/posts/2026-10-01-national-day/</guid>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
-      <source url="https://pythoncat.top/rss.xml">豌豆花下猫 - Python猫</source>
-    </item>
-    <item>
-      <title>AI Agent 小蓝书读书笔记（施工中）</title>
-      <link>http://www.z16388.top/ai/agent-bluenote/</link>
-      <guid isPermaLink="true">http://www.z16388.top/ai/agent-bluenote/</guid>
-      <pubDate>Wed, 30 Sep 2026 15:44:36 GMT</pubDate>
-      <source url="http://www.z16388.top/atom.xml">崎径 其镜赵安琪的博客</source>
-    </item>
-    <item>
-      <title>免费音乐的破解之道</title>
-      <link>https://jubeny.com/2026/09/unlock-free-music/</link>
-      <guid isPermaLink="true">https://jubeny.com/2026/09/unlock-free-music/</guid>
-      <pubDate>Wed, 30 Sep 2026 00:34:20 GMT</pubDate>
-      <source url="https://jubeny.com/feed.xml">渚碧</source>
-    </item>
-    <item>
-      <title>关于意识 - 假如 AI 觉醒了</title>
-      <link>https://i.hsfzxjy.site/on-consciousness-with-chatgpt-1/</link>
-      <guid isPermaLink="true">https://i.hsfzxjy.site/on-consciousness-with-chatgpt-1/</guid>
-      <pubDate>Tue, 29 Sep 2026 17:20:00 GMT</pubDate>
-      <source url="https://i.hsfzxjy.site/rss.xml">hsfzxjy 的博客</source>
-    </item>
-    <item>
-      <title>英国 15 天自驾路线：牛津、曼彻斯特、湖区、苏格兰高地、NC500 与伦敦</title>
-      <link>https://kneep.top/posts/uk-2026/summary/</link>
-      <guid isPermaLink="true">https://kneep.top/posts/uk-2026/summary/</guid>
-      <pubDate>Tue, 29 Sep 2026 16:00:00 GMT</pubDate>
-      <source url="https://kneep.top/index.xml">尼普学种花</source>
-    </item>
-    <item>
-      <title>我的网络方案：2026 年的折腾记录</title>
-      <link>https://luolei.org/my-network-2026</link>
-      <guid isPermaLink="true">https://luolei.org/my-network-2026</guid>
-      <pubDate>Tue, 29 Sep 2026 00:00:00 GMT</pubDate>
-      <source url="http://luolei.org/feed/">罗磊的独立博客</source>
-    </item>
-    <item>
-      <title>Winlane：我的 Mac 工具箱</title>
-      <link>http://catcoding.me/p/winlane/</link>
-      <guid isPermaLink="true">http://catcoding.me/p/winlane/</guid>
-      <pubDate>Mon, 28 Sep 2026 12:40:00 GMT</pubDate>
-      <source url="https://catcoding.me/atom.xml">程序员的喵</source>
-    </item>
-    <item>
-      <title>AI 时代的焦虑程序员</title>
-      <link>https://mkblog.cn/2601/</link>
-      <guid isPermaLink="true">https://mkblog.cn/2601/</guid>
-      <pubDate>Mon, 28 Sep 2026 04:02:04 GMT</pubDate>
-      <source url="https://mkblog.cn/feed/">孟坤博客</source>
-    </item>
-    <item>
-      <title>AI 時代的限制理論 (三) – YouTube 影片觀看成長 10 倍的經驗分享</title>
-      <link>https://mrpm.cc/1871/</link>
-      <guid isPermaLink="true">https://mrpm.cc/1871/</guid>
-      <pubDate>Sun, 27 Sep 2026 08:57:47 GMT</pubDate>
-      <source url="http://feeds.feedburner.com/pmmustknow">Mr. PM 下午先生</source>
-    </item>
-    <item>
-      <title>给Action 5 Pro做了一个管理后台</title>
-      <link>https://blog.alliot.tech/post/action5pro-action-control</link>
-      <guid isPermaLink="true">https://blog.alliot.tech/post/action5pro-action-control</guid>
-      <pubDate>Sun, 27 Sep 2026 08:44:38 GMT</pubDate>
-      <source url="https://blog.alliot.tech/atom.xml">Alliot's blog</source>
-    </item>
-    <item>
-      <title>2026-09-27-前端与AI技术周报</title>
-      <link>https://icodex.me/fe-ai-tech-weekly-2026-09-27</link>
-      <guid isPermaLink="true">https://icodex.me/fe-ai-tech-weekly-2026-09-27</guid>
-      <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
-      <source url="https://icodex.me/rss">icodex</source>
-    </item>
-    <item>
-      <title>开发了一个云剪贴板服务 Cloud Clipboard</title>
-      <link>https://hellodk.cn/post/1231</link>
-      <guid isPermaLink="true">https://hellodk.cn/post/1231</guid>
-      <pubDate>Sat, 26 Sep 2026 05:14:00 GMT</pubDate>
-      <source url="https://hellodk.cn/feed/">Allen Hua 的网络博客</source>
-    </item>
-    <item>
-      <title>go time.After 优化</title>
-      <link>https://colobu.com/2026/09/11/go-time-after-optimization/</link>
-      <guid isPermaLink="true">https://colobu.com/2026/09/11/go-time-after-optimization/</guid>
-      <pubDate>Sat, 26 Sep 2026 04:45:17 GMT</pubDate>
-      <source url="https://colobu.com/atom.xml">鸟窝</source>
-    </item>
-    <item>
-      <title>【译文】当 AI 什么都能生成，如何建立品味</title>
-      <link>https://sund.site/posts/2026/how-to-build-taste/</link>
-      <guid isPermaLink="true">https://sund.site/posts/2026/how-to-build-taste/</guid>
-      <pubDate>Fri, 25 Sep 2026 17:20:00 GMT</pubDate>
-      <source url="https://www.sund.site/index.xml">电波障害</source>
-    </item>
-    <item>
-      <title>幻梦、荒诞与电波</title>
-      <link>https://blog.l3zc.com/2026/09/wandering-between-delusion-and-absurdness/</link>
-      <guid isPermaLink="true">https://blog.l3zc.com/2026/09/wandering-between-delusion-and-absurdness/</guid>
-      <pubDate>Fri, 25 Sep 2026 09:33:49 GMT</pubDate>
-      <source url="https://blog.l3zc.com/index.xml">亂筆</source>
-    </item>
-    <item>
-      <title>骁龙 8 Gen 2 掌机跑 Switch 模拟器: 内存布局越大越不稳, 以及显存优化实测</title>
-      <link>https://time-friend.com/zh/archive/switch-emulation-snapdragon-tuning/</link>
-      <guid isPermaLink="true">https://time-friend.com/zh/archive/switch-emulation-snapdragon-tuning/</guid>
-      <pubDate>Thu, 24 Sep 2026 14:00:00 GMT</pubDate>
-      <source url="https://time-friend.com/zh/index.xml">Time Friend</source>
-    </item>
-    <item>
-      <title>笨傻蠢痴呆愚</title>
-      <link>https://www.geekery.cn/note-book/%E7%94%9F%E6%B4%BB/%E7%AC%A8%E5%82%BB%E8%A0%A2%E7%97%B4%E5%91%86%E6%84%9A.html</link>
-      <guid isPermaLink="true">https://www.geekery.cn/note-book/%E7%94%9F%E6%B4%BB/%E7%AC%A8%E5%82%BB%E8%A0%A2%E7%97%B4%E5%91%86%E6%84%9A.html</guid>
-      <pubDate>Thu, 24 Sep 2026 02:20:03 GMT</pubDate>
-      <source url="https://www.geekery.cn/rss.xml">运维开发绿皮书</source>
-    </item>
-    <item>
-      <title>聊天或许并不是个人 Agent 的正确打开方式</title>
-      <link>https://blog.joway.io/posts/ai-personal-agent/</link>
-      <guid isPermaLink="true">https://blog.joway.io/posts/ai-personal-agent/</guid>
-      <pubDate>Thu, 24 Sep 2026 00:00:00 GMT</pubDate>
-      <source url="https://blog.joway.io/index.xml">Joway's Blog</source>
-    </item>
-    <item>
-      <title>我把视频字幕工具做进了浏览器里</title>
-      <link>https://zishu.me/blog/video-transcript/</link>
-      <guid isPermaLink="true">https://zishu.me/blog/video-transcript/</guid>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
-      <source url="https://zishu.me/index.xml">子舒的博客</source>
-    </item>
-    <item>
-      <title>第 9 篇｜KubeRay 与 Volcano：接入与生命周期协作</title>
-      <link>https://tanxinyu.work/kuberay-volcano-09-kuberay-volcano/</link>
-      <guid isPermaLink="true">https://tanxinyu.work/kuberay-volcano-09-kuberay-volcano/</guid>
-      <pubDate>Mon, 21 Sep 2026 12:19:00 GMT</pubDate>
-      <source url="https://tanxinyu.work/atom.xml">谭新宇的博客</source>
-    </item>
-    <item>
-      <title>从网文看独立开发</title>
-      <link>https://oldj.net/posts/what-web-fiction-can-teach-us-about-indie-development</link>
-      <guid isPermaLink="true">https://oldj.net/posts/what-web-fiction-can-teach-us-about-indie-development</guid>
-      <pubDate>Mon, 21 Sep 2026 07:25:44 GMT</pubDate>
-      <source url="https://oldj.net/feed">oldj's blog</source>
     </item>
   </channel>
 </rss>
