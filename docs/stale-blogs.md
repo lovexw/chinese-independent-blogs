@@ -1,7 +1,7 @@
 # 沉睡博客清单（确认 2 年以上未更新）
 
-> 由 `scripts/stale-report.mjs` 于 2026-12-06 生成，每周自动更新。
-> 判定标准：该博客 RSS 中最新一篇文章的时间早于 2024-12-06（距今 2 年前）。
+> 由 `scripts/stale-report.mjs` 于 2026-12-13 生成，每周自动更新。
+> 判定标准：该博客 RSS 中最新一篇文章的时间早于 2024-12-13（距今 2 年前）。
 > 这份清单**不会自动删除**，是否剔除由维护者酌情决定；确认要删的，直接删除 `blogs-original.csv` 对应行即可。
 > 另有 150 个博客没有 RSS 或 feed 中无时间，无法判定更新时间（未列入本清单，站点中显示“更新时间未知”并排在沉睡博客之后）。
 
@@ -70,7 +70,6 @@
 - [ ] [Saul's Space](https://saulnoble.github.io/) — 最后更新 2021-12-30 ｜ RSS: https://saulnoble.github.io/atom.xml
 ## 2022 年
 
-- [ ] [牛津的博客](https://blog.jinreal.com) — 最后更新 2022-01-01 ｜ RSS: https://blog.jinreal.com/index.xml
 - [ ] [Lucifr](https://lucifr.com/) — 最后更新 2022-02-01 ｜ RSS: https://lucifr.com/rss/
 - [ ] [An's Blog](https://zincnode.com) — 最后更新 2022-02-05 ｜ RSS: https://zincnode.com/index.xml
 - [ ] [HansChen 的博客](https://blog.hanschen.site/) — 最后更新 2022-03-04 ｜ RSS: http://blog.hanschen.site/atom.xml
@@ -102,7 +101,6 @@
 - [ ] [橘子味的心](https://www.52xml.cn/) — 最后更新 2023-01-04 ｜ RSS: https://www.52xml.cn/atom.xml
 - [ ] [TimeMachine Notes](https://timemachine.icu/) — 最后更新 2023-01-10 ｜ RSS: https://timemachine.icu/atom.xml
 - [ ] [diss带码](https://dumplingbao.github.io) — 最后更新 2023-01-11 ｜ RSS: https://dumplingbao.github.io/atom.xml
-- [ ] [Wang's Blog](https://vlight.me/) — 最后更新 2023-01-12 ｜ RSS: https://vlight.me/rss2.xml
 - [ ] [瘦人志](http://www.wuqiwen.cn/) — 最后更新 2023-01-15 ｜ RSS: http://www.wuqiwen.cn/feed/
 - [ ] [Ťhinking Null](https://awsl.blog/) — 最后更新 2023-01-22 ｜ RSS: https://awsl.blog/feed
 - [ ] [Eason Yang's Blog](https://easonyang.com/) — 最后更新 2023-02-19 ｜ RSS: https://easonyang.com/atom.xml
@@ -116,6 +114,7 @@
 - [ ] [WUTONK的小站](https://wutonk.xyz) — 最后更新 2023-04-12 ｜ RSS: https://wutonk.xyz/atom.xml
 - [ ] [Honesty](https://blog.hehouhui.cn) — 最后更新 2023-04-12 ｜ RSS: https://blog.hehouhui.cn/rss/feed.xml
 - [ ] [东泽煮粥](https://eurychen.me/) — 最后更新 2023-04-17 ｜ RSS: https://eurychen.me/index.xml
+- [ ] [ITBOB'S BLOG](https://www.itbob.cn/) — 最后更新 2023-05-04 ｜ RSS: https://www.itbob.cn/atom.xml
 - [ ] [chai2010 的博客](https://chai2010.cn) — 最后更新 2023-05-05 ｜ RSS: https://chai2010.cn/index.xml
 - [ ] [若绾](https://royc30ne.com) — 最后更新 2023-05-13 ｜ RSS: https://www.royc30ne.com/feed
 - [ ] [小明明s à domicile](https://www.dongwm.com/) — 最后更新 2023-05-16 ｜ RSS: https://www.dongwm.com/atom.xml
@@ -174,7 +173,6 @@
 - [ ] [lazy_forever's Blog](https://blog.lazyforever.top/) — 最后更新 2024-04-24 ｜ RSS: https://blog.lazyforever.top/atom.xml
 - [ ] [遥远的街市](https://blog.henix.info/) — 最后更新 2024-04-28 ｜ RSS: https://blog.henix.info/rss2.0.xml
 - [ ] [铁匠's blog](http://blog.fengjx.com/) — 最后更新 2024-05-12
-- [ ] [低调小熊猫](https://ilovey.live/) — 最后更新 2024-05-19 ｜ RSS: https://ilovey.live/atom.xml
 - [ ] [Ryan' Lab](https://gaoran.cc/) — 最后更新 2024-05-20 ｜ RSS: https://gaoran.cc/feed
 - [ ] [Ryan' Lab](https://blog.gaoran.xyz/) — 最后更新 2024-05-20 ｜ RSS: https://blog.gaoran.xyz/rss/feed.xml
 - [ ] [Fred Wu's Blog](https://persumi.com/u/fredwu) — 最后更新 2024-06-09 ｜ RSS: https://persumi.com/u/fredwu/feed/atom
@@ -217,3 +215,5 @@
 - [ ] [wuxinhua's Blog](https://wuxinhua.com/) — 最后更新 2024-11-22 ｜ RSS: https://wuxinhua.com/atom.xml
 - [ ] [ZDDHUB 的博客](https://zddhub.com/) — 最后更新 2024-11-26 ｜ RSS: https://zddhub.com/feed
 - [ ] [Leo's blog](https://leonis.cc) — 最后更新 2024-12-01 ｜ RSS: https://leonis.cc/feed.xml
+- [ ] [刘悦的技术博客](https://v3u.cn) — 最后更新 2024-12-09
+- [ ] [ikeno blog](https://blog.ikeno.top/) — 最后更新 2024-12-13 ｜ RSS: https://blog.ikeno.top/rss.xml

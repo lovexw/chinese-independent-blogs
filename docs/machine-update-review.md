@@ -1,137 +1,170 @@
-# 机器更新扫描报告（2026-12-06，范围：最近 7 天有更新的 207 个博客）
+# 机器更新扫描报告（2026-12-13，范围：最近 7 天有更新的 228 个博客）
 
 > 判定标准（双重指纹，缺一不杀）：A=cron 秒级指纹（≥3 篇发布时间精确到同一秒且跨 ≥2 天）+ B=标题模板化（≥3 篇）。
 > 单一指纹进待复核名单。维护者确认后移除并写入 offline.json 永久拉黑。
 
-## 实锤（11）
+## 实锤（15）
+
+### https://leovan.me/
+- cron 指纹：00:00:00 x13天（共 13 条）
+- 标题模板："指标异动归因分析" x3
+- 样例标题："指标异动归因分析"、"指标异动归因分析"、"指标异动归因分析"、"AMD Ryzen AI Max&#43; 395 主机本地 AI 环境配置"
 
 ### https://z.arlmy.me/
-- cron 指纹：04:48:27 x40天（共 56 条）
-- 标题模板："TootsNovNov" x3
-- 样例标题："Toots 446 2026 Nov.15 - Nov.21"、"Toots 445 2026 Nov.8 - Nov.14"、"入蜀记 day555 心脏突突、雾霾、交响诗、可以试着说"、"入蜀记 day554 韩妹vlog、支矶石、兰姐、snow blue、烟道"
+- cron 指纹：04:48:27 x34天（共 48 条）
+- 标题模板："TootsNovNov" x4
+- 样例标题："Toots 447 2026 Nov.22 - Nov.28"、"问AI的问题备份 20261207"、"入蜀记 day561 北富森、潮汕肠粉、阿嬤、从前慢"、"入蜀记 day560 肌肉贴、道外、二十年前的信、老朋友和搭档、床垫垫层"
+
+### https://seis-jun.xyz
+- cron 指纹：23:40:43 x4天，23:40:03 x3天（共 50 条）
+- 标题模板："风骚律师se" x11
+- 样例标题："风骚律师s03e06"、"Niatruc"、"我的大学回忆-河东篇：最后的聚餐"、"我的大学回忆-河东篇：四季衣饰"
+
+### https://www.bmpi.dev
+- cron 指纹：00:00:00 x124天（共 147 条）
+- 标题模板："策引全球投资组合：美股号" x4
+- 样例标题："用 AI Agent 造一台 4 位红石计算机"、"策引 2026 年度盘点：当市场冲高回落，规则守住了什么？"、"AI Agent 走进三维世界之后"、"一个抖音遥控器的开发小记"
+
+### https://miaotony.xyz/
+- cron 指纹：19:30:00 x2天，13:30:00 x2天，12:30:00 x2天，14:30:00 x2天（共 40 条）
+- 标题模板："CTFUSTCHackergameWriteUpx" x3
+- 样例标题："瞎折腾 | 上海地铁怎么坐更划算？MetroChan 帮你算"、"Security | PHP2Shell：内存耗尽之后，服务器怎么就被拿下了？"、"Tech | Jev：不写一句话的 AI，怎么替程序做决定？"、"Security | CVE-2026-85706 GitLab 未授权任意文件读取漏洞分析"
+
+### https://mathpretty.com/
+- cron 指纹：14:07:10 x6天（共 10 条）
+- 标题模板："北邮人论坛十大" x6
+- 样例标题："Pytorch实现一个简单图网络(Graph Net)"、"Python测试工具-Pytest使用介绍"、"Pytorch 项目结构介绍"、"Claude Code 快速使用指南"
 
 ### https://ursb.me/
-- cron 指纹：06:07:00 x2天，06:14:00 x2天，00:00:00 x5天（共 50 条）
+- cron 指纹：06:07:00 x2天，06:14:00 x2天，00:00:00 x4天（共 50 条）
 - 标题模板："AIGCWeekly" x3
-- 样例标题："@JaceSpidoodle · 被 Lauren 启发的 UI/UX 专业词汇，放到提示词里试试"、"@meow2149 · 面向 Always-on Agent 的开源控制层 LoopX"、"@Jose_ub_ · Obsidian CEO 在 GitHub 公开笔记组织与 AI Skills"、"pstack skill 使用教程"
+- 样例标题："Anthropic的FDE实战手册"、"刚刚，Anthropic内部模型Model 7曝光！28年AI或干完人类10万年任务"、"Our PRs doubled every 45 days. Here&apos;s how code review kept up. / claude.dev Blog"、"Chris Pan"
 
-### https://kaffa.im/
-- cron 指纹：04:00:00 x6天，02:00:00 x2天，17:00:00 x5天，00:00:00 x8天（共 100 条）
-- 标题模板："年第周周报" x17
-- 样例标题："《KaffaWeb.八柱》规划"、"寻找数据源头"、"玩魔方"、"AI 在常见病上取代医生"
+### https://youerning.top
+- cron 指纹：02:00:00 x2天，13:30:00 x2天，16:00:00 x31天，02:47:13 x7天（共 171 条）
+- 标题模板："rust网络框架Pingora源码阅读" x3
+- 样例标题："创业日记:可持续性创业"、"tmux 快速入门不完全指南"、"ssh协议不只是连接协议"、"AdGuard Home 装了四年，日志我一次没看过"
 
 ### https://wsh233.cn
-- cron 指纹：16:00:00 x37天（共 179 条）
+- cron 指纹：16:00:00 x37天（共 180 条）
 - 标题模板："无题" x5
-- 样例标题："还没到站吗"、"今天是十二月三日，周四"、"随想录V"、"午潮山上等日落"
+- 样例标题："随想录VI"、"还没到站吗"、"今天是十二月三日，周四"、"随想录V"
 
 ### https://changyo.me/
-- cron 指纹：00:00:00 x16天，04:00:00 x2天，06:54:39 x2天，06:46:01 x2天（共 47 条）
+- cron 指纹：00:00:00 x16天，04:00:00 x2天，06:54:39 x2天，06:46:01 x2天（共 48 条）
 - 标题模板："简易设计入门给大众的设计学通识课" x4
-- 样例标题："中文 AI 社区圈之迷思──记杭州 Grok Bot 线下活动"、"“抄”，前端界面 Vibe Coding 最重要的技巧"、"为什么有了AI，我们依然很难打磨出“完美”"、"内卷，FOMO和学习异化"
-
-### https://blog.solazy.me/
-- cron 指纹：15:30:00 x3天，15:00:00 x4天（共 10 条）
-- 标题模板："周末流水账" x3
-- 样例标题："周末流水账 1205"、"别为倒霉付两次账"、"没有洗手间的饭店"、"如何克服拖延症"
+- 样例标题："从许愿式编程到工程化实践"、"中文 AI 社区圈之迷思──记杭州 Grok Bot 线下活动"、"“抄”，前端界面 Vibe Coding 最重要的技巧"、"为什么有了AI，我们依然很难打磨出“完美”"
 
 ### https://yindongliang.com/
-- cron 指纹：00:00:00 x227天，16:00:00 x2天（共 562 条）
+- cron 指纹：00:00:00 x230天，16:00:00 x2天（共 563 条）
 - 标题模板："基础概念" x4
-- 样例标题："Cloudflare 后量子加密：已部署能力、2027 时间表与剩余问题"、"OpenDesign、OpenMotion 与 OpenGame 本地搭建指南"、"Overview：模型、Agent 与 Skills"、"网站分析如何自托管：从埋点脚本到转化归因"
+- 样例标题："用 Clerk 保护远程 MCP Server：从 Codex 登录到 Blog 文章检索"、"2026 年 12 月安全事件汇总"、"孤岛上的现代人"、"三张周刊封面练习：选图、生成与发布 Skill"
+
+### https://varzy.me
+- cron 指纹：00:00:00 x125天（共 160 条）
+- 标题模板："小结" x3
+- 样例标题："天空之镜"、"主页 3.3：Swiss Style"、"“开门后先下后上”"、"我的迪拜极简行李（复盘篇）"
 
 ### https://www.ftium4.com/
-- cron 指纹：16:41:45 x11天，08:41:45 x2天，21:41:45 x2天（共 40 条）
+- cron 指纹：16:41:45 x10天，08:41:45 x2天，21:41:45 x2天（共 40 条）
 - 标题模板："体验碎周报第期" x31
-- 样例标题："体验碎周报第299期(2026.11.30)"、"体验碎周报第298期(2026.11.23)"、"体验碎周报第297期(2026.11.9)"、"体验碎周报第296期(2026.10.26)"
+- 样例标题："体验碎周报第300期(2026.12.7)"、"体验碎周报第299期(2026.11.30)"、"体验碎周报第298期(2026.11.23)"、"体验碎周报第297期(2026.11.9)"
 
 ### https://www.ranjl.cn/
-- cron 指纹：09:00:08 x2天，09:00:07 x2天，09:00:03 x22天，09:00:01 x7天（共 50 条）
-- 标题模板："学习问答" x44
-- 样例标题："2026-12-03-学习问答"、"AI 写代码一周就能交差，为什么上线还是花了好几个月？"、"2026-12-02-学习问答"、"2026-12-01-学习问答"
+- cron 指纹：09:00:08 x2天，09:00:07 x2天，09:00:03 x20天，09:00:01 x7天（共 50 条）
+- 标题模板："学习问答" x43
+- 样例标题："GPT-6.3 Astra 发布了：比起跑分，更值得看的四个变化"、"22.14 亿与普通人的一辈子：看完杨有林案的一点感想"、"2026-12-07-学习问答"、"2026-12-03-学习问答"
 
 ### https://blog.kawabatayasunari.com/
-- cron 指纹：00:00:00 x14天（共 14 条）
+- cron 指纹：00:00:00 x15天（共 15 条）
 - 标题模板："日语学习" x4
-- 样例标题："日语变形"、"日语です、ます、だ关系"、"タバコを吸うのはよくないですよ"、"杂记#2"
+- 样例标题："日语变形"、"杂记#3"、"日语です、ます、だ关系"、"タバコを吸うのはよくないですよ"
 
-### https://wiki.eryajf.net/
-- cron 指纹：21:48:38 x2天，09:28:26 x2天，08:27:15 x2天，10:56:00 x2天（共 475 条）
-- 标题模板："学习周刊总第期年第周" x257
-- 样例标题："学习周刊-总第292期-2026年第49周"、"学习周刊-总第291期-2026年第48周"、"学习周刊-总第290期-2026年第47周"、"学习周刊-总第289期-2026年第46周"
+## 待人工复核（86）
 
-## 待人工复核（73）
-
-- https://nicksxs.me — cron:16:00:00 x2天,12:00:00 x4天 / 靠近抓取时间的条目:0 / 样例:RTX 3060 6GB 笔记本实测 Qwen4-35B-A3B：两轮显存调优、真实小坑与 64K 估算
-- https://blog.forecho.com — cron:05:00:00 x2天,02:00:00 x3天,08:00:00 x2天 / 靠近抓取时间的条目:0 / 样例:为什么看对了方向还是亏钱：从 MAE 止损数据、两次出局原则到挂单即忘
-- https://geekplux.com — cron:09:00:00 x2天,22:00:00 x2天,00:10:00 x2天,20:00:00 x13天 / 靠近抓取时间的条目:0 / 样例:Not Today, So Today
-- https://leovan.me/ — cron:00:00:00 x14天 / 靠近抓取时间的条目:0 / 样例:指标异动归因分析
+- https://blog.forecho.com — cron:05:00:00 x2天,02:00:00 x2天 / 靠近抓取时间的条目:0 / 样例:价格行为学 - Rose 的 Buy Zone 与 Sell Zone：精确画法与实盘交易规则
+- https://nicksxs.me — cron:16:00:00 x2天,12:00:00 x4天 / 靠近抓取时间的条目:0 / 样例:Multi Agent 怎么取舍：从单 Agent 的瓶颈讲到拆分后的工程问题
+- https://www.jeffjade.com — cron:12:20:00 x10天 / 靠近抓取时间的条目:0 / 样例:结构化拖延：把拖延变成产出的清单策略
+- https://lucifer.ren/blog — cron:16:00:00 x16天 / 靠近抓取时间的条目:0 / 样例:blob：你的 L2 转账为什么只要几分钱
+- https://102no.com/ — cron:00:00:00 x20天 / 靠近抓取时间的条目:0 / 样例:在城市里拉练🏃
+- https://www.vincentqin.tech/ — cron:00:00:00 x85天 / 靠近抓取时间的条目:0 / 样例:Think Different
 - https://www.xlbd.me/ — cron:10:24:00 x11天 / 靠近抓取时间的条目:1 / 样例:小蘿蔔丁迁移到LiNode，开博一年纪念。
-- http://lukefan.com/ — cron:00:30:00 x9天 / 靠近抓取时间的条目:0 / 样例:哈利波特女版马尔福爆火后，讲故事才是本事
-- https://www.yinwang.org/ — cron:06:24:00 x2天,14:05:00 x2天,07:04:00 x2天,06:22:00 x2天 / 靠近抓取时间的条目:0 / 样例:AI与中层管理
-- https://huhuhang.com/ — cron:00:00:00 x3天,10:00:00 x99天,22:00:00 x3天,11:00:00 x5天 / 靠近抓取时间的条目:0 / 样例:32 开的小书才是最适合阅读的书
-- https://tumutanzi.com/ — cron:16:00:00 x10天 / 靠近抓取时间的条目:0 / 样例:相信人类的智慧和韧性
-- https://tianheg.co/ — cron:16:00:00 x4天,15:30:00 x2天 / 靠近抓取时间的条目:0 / 样例:可能不可能
-- https://chattymoney.com/ — cron:14:00:00 x8天 / 靠近抓取时间的条目:0 / 样例:再见了，巴菲特老爷爷
-- https://zhurongshuo.com/ — cron:16:00:00 x3天 / 靠近抓取时间的条目:0 / 样例:无既成确定性的过程实在论：观察收敛与可能性基底
-- https://ioerr.github.io/ — cron:00:00:00 x11天 / 靠近抓取时间的条目:0 / 样例:长期主义
-- https://www.imaegoo.com — cron:10:00:00 x2天,00:30:00 x2天,04:00:00 x2天 / 靠近抓取时间的条目:0 / 样例:把已安装的 Ubuntu 迁移到 Btrfs 子卷布局
-- https://springwood.me — cron:15:00:00 x22天 / 靠近抓取时间的条目:0 / 样例:2026年12月JR站台推人事件
-- https://ednovas.xyz — cron:20:00:00 x3天,22:28:00 x3天 / 靠近抓取时间的条目:0 / 样例:2026 黑色星期五 VPS 与独立服务器促销汇总（持续更新）
+- https://www.yinwang.org/ — cron:06:24:00 x2天,14:05:00 x2天,07:04:00 x2天,06:22:00 x2天 / 靠近抓取时间的条目:0 / 样例:AI编程的局限性
+- https://tumutanzi.com/ — cron:16:00:00 x10天 / 靠近抓取时间的条目:0 / 样例:《超越百岁-长寿的科学与艺术》阅读笔记
+- http://lukefan.com/ — cron:00:30:00 x9天 / 靠近抓取时间的条目:0 / 样例:花100美金买AI付费账号，就能跨过AI焦虑吗？
+- https://1byte.io/ — cron:16:00:00 x26天 / 靠近抓取时间的条目:0 / 样例:如何学油画
+- https://blog.joway.io/ — cron:00:00:00 x21天 / 靠近抓取时间的条目:0 / 样例:新加坡是怎么运转的 | 公积金制度
+- https://chattymoney.com/ — cron:14:00:00 x10天 / 靠近抓取时间的条目:0 / 样例:一件皮衣，扛不住一场听证会：黄仁勋上国会，英伟达股价打了个五五折
+- https://blog.mk1.io — cron:00:00:00 x8天 / 靠近抓取时间的条目:0 / 样例:用增量 SSDT 替代 RyzenAdj 解锁 ThinkPad AMD 功耗墙
+- https://wsdjeg.net/ — cron:00:00:00 x34天 / 靠近抓取时间的条目:0 / 样例:job.nvim 1.6.1：两个截断 bug 和它的来路
+- https://blog.diqigan.cn/ — cron:16:00:00 x5天 / 靠近抓取时间的条目:0 / 样例:Matt Pocock 的 Agent Skills 源码通读：40 个 skill 各自解决什么问题
+- https://zhurongshuo.com/ — cron:16:00:00 x7天 / 靠近抓取时间的条目:0 / 样例:无既成确定性的过程实在论：观察收敛与可能性基底
+- https://owent.net/ — cron:14:29:45 x2天,16:45:45 x2天,20:45:45 x2天,17:15:45 x3天 / 靠近抓取时间的条目:0 / 样例:跨平台服务端通信库（libatbus-go）(golang)的性能测试
+- https://ioerr.github.io/ — cron:00:00:00 x10天 / 靠近抓取时间的条目:0 / 样例:AI戒指ideaRing
+- https://springwood.me — cron:15:00:00 x23天 / 靠近抓取时间的条目:0 / 样例:Sega Saturn 游戏：仙剑奇侠传
+- https://hin.cool — cron:14:30:00 x2天,14:00:00 x3天,15:00:00 x2天 / 靠近抓取时间的条目:0 / 样例:授 剑
 - https://leimao.github.io/ — cron:08:00:00 x13天,07:00:00 x20天 / 靠近抓取时间的条目:0 / 样例:生化危机
-- https://roy.wang/ — cron:00:00:00 x32天 / 靠近抓取时间的条目:0 / 样例:给 Claude 中转站验明正身：签名里的模型身份
-- https://www.ezindie.com — cron:00:00:00 x13天 / 靠近抓取时间的条目:0 / 样例:独立开发变现周刊（第168期） : 预算管理，月入2万美元
-- https://tw93.fun/ — cron:00:00:00 x10天 / 靠近抓取时间的条目:0 / 样例:2026 年我买到的 36 件好东西
-- https://www.wangfenjin.com/ — cron:00:00:00 x14天 / 靠近抓取时间的条目:0 / 样例:智能体之年：从 Anthropic 一手资料看 AI agent 的演进与未来
-- https://tonybai.com/ — cron:23:00:00 x2天,22:00:00 x5天 / 靠近抓取时间的条目:0 / 样例:Rex 定制指南：用 Lua 打造自己的终端工作流
-- http://elmagnifico.tech — cron:16:00:00 x10天 / 靠近抓取时间的条目:0 / 样例:HyperOS 自定义主题-纯黑
+- https://www.ezindie.com — cron:00:00:00 x13天 / 靠近抓取时间的条目:0 / 样例:独立开发变现周刊（第169期） : 付费插队做到3万美元每月
+- https://www.xiaozonglin.cn/ — cron:00:00:00 x14天 / 靠近抓取时间的条目:0 / 样例:XDSEC赛题归档管理方案
+- https://tonybai.com/ — cron:22:00:00 x4天,07:00:00 x2天 / 靠近抓取时间的条目:0 / 样例:AI 软件工厂长什么样？拆解 Open Factory Spec 和一座 Go 工厂
+- https://leonhe.cn — cron:00:00:00 x69天,06:30:00 x2天,17:52:44 x2天,16:00:00 x2天 / 靠近抓取时间的条目:0 / 样例:一个人 + 一个 agent，把游戏送上了微信审核：7 个版本，3 次驳回
 - https://blog.tifa-233.com/ — cron:20:43:13 x2天,12:46:33 x2天,19:07:55 x4天,20:11:31 x2天 / 靠近抓取时间的条目:0 / 样例:随笔 - 关于 C++ 模板的部分特化
-- https://xiaochopin.github.io/ — cron:16:00:00 x19天 / 靠近抓取时间的条目:0 / 样例:省流：去万达吃烤肉
-- https://ystyle.top — cron:04:00:00 x2天,02:00:00 x8天,03:00:00 x2天,01:00:00 x2天 / 靠近抓取时间的条目:0 / 样例:类名后面那串数字：把 CSS Modules 搬进仓颉宏
-- https://afoo.me/ — cron:16:00:00 x11天 / 靠近抓取时间的条目:0 / 样例:FooCloud 不是 NFS
-- https://blog.jasonleehere.com/ — cron:00:00:00 x74天 / 靠近抓取时间的条目:0 / 样例:从买方转卖方
-- https://quant67.com/ — cron:00:00:00 x4天 / 靠近抓取时间的条目:0 / 样例:【Git 内部】Git Inside：内部数据、结构、文件格式与设计哲学
-- https://fatbobman.com/ — cron:14:00:00 x13天,14:20:00 x2天,14:21:01 x2天 / 靠近抓取时间的条目:0 / 样例:我的代码我做主 - 肘子的 Swift 周报 #164
-- https://wener.me/ — cron:16:00:00 x18天 / 靠近抓取时间的条目:0 / 样例:如何管理一个 Agent 舰队
-- https://jame.work/ — cron:00:00:00 x26天 / 靠近抓取时间的条目:0 / 样例:当博客沦为AI生成文字的流水线
-- https://razeen.me — cron:00:00:00 x4天,03:43:48 x2天,11:30:10 x2天,01:04:50 x2天 / 靠近抓取时间的条目:0 / 样例:100天生死线：Chrome 紧急封杀 P-256 CA，密码学进入战时状态？
+- https://weaxsey.org — cron:00:00:00 x38天 / 靠近抓取时间的条目:0 / 样例:浅析 Agent Harness 中的 Codemode
+- https://pythoncat.top — cron:00:00:00 x29天 / 靠近抓取时间的条目:0 / 样例:我分享过 2,034 个开源项目，这 10 个涨星最猛，值得收藏！
+- https://www.dreamlyn.cn/ — cron:12:08:09 x2天,03:02:22 x3天,02:05:59 x2天 / 靠近抓取时间的条目:0 / 样例:大模型到底在干嘛
+- https://blog.jasonleehere.com/ — cron:00:00:00 x77天 / 靠近抓取时间的条目:0 / 样例:20261213
+- https://tevinzhang.com/zh/ — cron:16:00:00 x10天 / 靠近抓取时间的条目:0 / 样例:机箱吐舌头的那天
+- https://fatbobman.com/ — cron:14:00:00 x13天,14:20:00 x2天,14:21:01 x2天 / 靠近抓取时间的条目:0 / 样例:过去几个月，我在学习与开发中使用 AI Agent 的一点体会
+- https://blog.yasking.org/ — cron:02:35:00 x2天,09:21:00 x2天,11:20:00 x2天 / 靠近抓取时间的条目:0 / 样例:Memos: 给 OMP 提交了一个小 PR
+- https://lhasa.icu/ — cron:16:05:00 x2天,06:38:00 x2天,10:57:00 x2天,16:01:00 x3天 / 靠近抓取时间的条目:0 / 样例:Miniflux Debug Notes
+- https://sugarat.top/ — cron:00:00:00 x3天 / 靠近抓取时间的条目:0 / 样例:视野修炼第140期 | 给你的窗口堆满雪
+- https://blog.sehnsucht.top/ — cron:00:00:00 x107天 / 靠近抓取时间的条目:0 / 样例:写日记随笔
+- https://xeonzilla.top — cron:16:00:00 x19天 / 靠近抓取时间的条目:0 / 样例:再见，麻枝准
+- https://www.vvhan.com/ — cron:15:30:00 x2天,16:16:16 x3天,14:07:00 x3天,14:17:00 x2天 / 靠近抓取时间的条目:0 / 样例:开源一个由 AI 整理的资源导航站
 - https://blog.watermelonabc.top — cron:00:00:00 x4天 / 靠近抓取时间的条目:0 / 样例:关于PCLPoC
-- https://sugarat.top/ — cron:00:00:00 x3天 / 靠近抓取时间的条目:0 / 样例:视野修炼第139期 | AI 不会让时间变多
-- https://iluc.cn/ — cron:00:00:00 x25天 / 靠近抓取时间的条目:0 / 样例:戒严声明
-- https://mingnify.com/zh/blog/ — cron:08:00:00 x5天,07:00:00 x14天 / 靠近抓取时间的条目:0 / 样例:谷歌 Antigravity 桌面端从 0 到 1：2 个实战跑通 Agent，权限、额度、插件一次讲清
-- https://fuwari.oh1.top/ — cron:00:00:00 x18天 / 靠近抓取时间的条目:0 / 样例:星星落下的地方
-- https://blog.sayori.org/ — cron:00:00:00 x26天 / 靠近抓取时间的条目:0 / 样例:又来做一次自我介绍了（2026 年 11 月）
-- https://kangaroogao.com/ — cron:16:00:00 x12天 / 靠近抓取时间的条目:0 / 样例:小城小记6：菏泽
-- https://datashare-duo.github.io/datashare-blog/ — cron:00:00:00 x34天 / 靠近抓取时间的条目:0 / 样例:ty 1.0 正式发布，极速的 Python 类型检查器和语言服务器
-- https://www.liuqi.cc/ — cron:00:00:00 x6天 / 靠近抓取时间的条目:0 / 样例:解决铠侠 EXCERIA G2 频繁掉 E 盘问题
-- https://blog.liao-ke.com — cron:00:00:00 x25天 / 靠近抓取时间的条目:0 / 样例:方案分析 |最简单的单域名cloudflare站点自动国内外分流+优选ip/域名的方法
-- https://www.xbstack.com/ — cron:00:00:00 x48天 / 靠近抓取时间的条目:0 / 样例:VisionPsy2 490M 与 850M 深度研究：端侧 AI 私人助理、中文 OCR 与数据隐私
-- https://makerjackie.com/ — cron:00:00:00 x6天,00:30:00 x3天,14:00:00 x3天,13:00:00 x6天 / 靠近抓取时间的条目:0 / 样例:用好 AI，我的目标是上2休5
-- https://www.glowisle.me — cron:00:00:00 x5天,16:00:00 x5天 / 靠近抓取时间的条目:0 / 样例:柳林大道东#1
-- https://www.sagasu.art — cron:02:01:00 x8天,02:00:00 x8天,00:30:15 x2天,00:30:16 x4天 / 靠近抓取时间的条目:0 / 样例:#07 个人 Agent 的身份证问题：协议、身份和授权
-- https://notes.yachiyo.im/ — cron:00:00:00 x66天 / 靠近抓取时间的条目:0 / 样例:「快并不等于看不见」：微软把一起 ISP 入侵关联到 CyberStrikeAI，但证据撑不住完全自主
-- https://madneal.com — cron:16:00:00 x16天,04:00:00 x3天 / 靠近抓取时间的条目:0 / 样例:给 AI Agent 装一道本地隐私防火墙：privacyctl
-- https://time-friend.com — cron:20:00:00 x13天,10:00:00 x16天,09:30:00 x2天,16:30:00 x2天 / 靠近抓取时间的条目:0 / 样例:团队推进衰减，交接链先变慢
-- https://www.echovic.com — cron:00:00:00 x162天 / 靠近抓取时间的条目:0 / 样例:&#x642d;&#x5efa; Personal Agent&#xff08;&#x4e8c;&#xff09;&#xff1a;&#x95f9;&#x949f;&#x54cd;&#x4e86;&#x4ee5;&#x540e;
-- https://cavill.site/ — cron:00:00:00 x8天 / 靠近抓取时间的条目:0 / 样例:为什么我总是想要去做些什么？
-- https://crossoverjie.top/ — cron:00:00:00 x9天,16:20:05 x2天 / 靠近抓取时间的条目:0 / 样例:高强度用它半年后，我彻底离不开这个自己手搓的 Agent 了
-- https://u1-lab.xiaoxia.io/ — cron:00:00:00 x95天 / 靠近抓取时间的条目:0 / 样例:比特币的抗量子升级路线图
-- https://surfing.salty.vip/zh — cron:00:00:00 x10天 / 靠近抓取时间的条目:0 / 样例:Daily AI Stew · 2026-12-06: OpenAI, Google
-- https://shilongzai.com — cron:00:00:00 x40天 / 靠近抓取时间的条目:0 / 样例:《回到原点》--2011年广东0分高考作文
-- https://lu.wiki/ — cron:16:00:00 x17天 / 靠近抓取时间的条目:0 / 样例:它能替你花钱，账单上却没有它的名字
-- https://blog.peter267.com — cron:14:30:00 x2天,01:00:00 x5天 / 靠近抓取时间的条目:0 / 样例:近况与思考
-- https://waynetalk.com — cron:08:00:00 x5天,02:00:00 x5天 / 靠近抓取时间的条目:0 / 样例:OpenWrt 软路由科学上网配置：旁路由实战
-- https://aisurf.cc — cron:02:30:00 x3天,10:30:00 x2天 / 靠近抓取时间的条目:0 / 样例:科学上网入门（2026）：VPN、机场、VPS 三大方案怎么选、从原理到上手
-- https://anagnoraxis.com/ — cron:00:00:00 x7天 / 靠近抓取时间的条目:0 / 样例:微信聊天整理与业务分析
-- https://evanwindproof.top/ — cron:00:00:00 x8天 / 靠近抓取时间的条目:0 / 样例:x86_64汇编学习网站
-- https://blog.gogei.top/ — cron:00:00:00 x3天 / 靠近抓取时间的条目:0 / 样例:让标题从卡片飞进文章页
-- https://aikits.cc — cron:02:30:00 x3天,10:30:00 x2天 / 靠近抓取时间的条目:0 / 样例:科学上网入门（2026）：VPN、机场、VPS 三大方案怎么选、从原理到上手
-- https://benx.ai/blog/ — cron:04:30:00 x2天,10:00:00 x2天 / 靠近抓取时间的条目:0 / 样例:你的野心，才是 Agent 的瓶颈（译）
-- https://hellokar.org/ — cron:01:00:00 x78天,02:00:00 x7天,00:00:00 x5天 / 靠近抓取时间的条目:0 / 样例:与自己和解
-- https://vpszhan.com/ — cron:00:00:00 x38天 / 靠近抓取时间的条目:0 / 样例:1GB 内存 VPS 五家官网价核对：$2.33 到 $14 的月成本差在哪
+- https://mingnify.com/zh/blog/ — cron:08:00:00 x6天,07:00:00 x13天 / 靠近抓取时间的条目:0 / 样例:Antigravity（反重力）多 Agent 怎么选？6 种协作模式详解、耗时成本实测｜Orchestrator 编排器、Run Workflow 动态工作流、Swarm 蜂群
+- https://www.naiwenel.com/ — cron:00:00:00 x3天 / 靠近抓取时间的条目:0 / 样例:《逆性莫比乌斯》参加RPG Maker Festival 2027啦~
+- https://ventuss.xyz — cron:00:00:00 x19天 / 靠近抓取时间的条目:0 / 样例:小语种的宗门败类，造了一个 app
+- https://kangaroogao.com/ — cron:16:00:00 x12天 / 靠近抓取时间的条目:0 / 样例:东营观鸟行
+- https://uwillno.com — cron:11:40:44 x2天,00:00:44 x10天,09:44:44 x2天,13:02:44 x2天 / 靠近抓取时间的条目:0 / 样例:背景增强：交互视差、手势性能优化……
+- https://www.futseyi.com/ — cron:00:00:00 x21天 / 靠近抓取时间的条目:0 / 样例:Orca 接入 DeepSeek Harness：通过 ACP 复用账号认证
+- https://blog.liao-ke.com — cron:00:00:00 x9天 / 靠近抓取时间的条目:0 / 样例:开发日记 | AntiGravity-Unlocked：从 hakimi 提取并重构全平台 Antigravity 地区限制解锁工具
+- https://www.liuqi.cc/ — cron:00:00:00 x6天 / 靠近抓取时间的条目:0 / 样例:Eightfold 8-Puzzle Search
+- https://datashare-duo.github.io/datashare-blog/ — cron:00:00:00 x30天 / 靠近抓取时间的条目:0 / 样例:基于 Codex 的 AI 数据分析工作台：规则、知识、执行与交付
+- https://www.xbstack.com/ — cron:00:00:00 x39天 / 靠近抓取时间的条目:0 / 样例:从江站下车，去肇兴过侗年：鼓楼、岜沙苗寨与稻田鱼
+- https://www.sagasu.art — cron:02:01:00 x8天,02:00:00 x8天,00:30:15 x2天,00:30:16 x4天 / 靠近抓取时间的条目:0 / 样例:听完齐俊元四个半小时的播客，我对个人 Agent 的几点感受
+- https://pengline.cn/ — cron:16:00:00 x8天,12:00:00 x2天 / 靠近抓取时间的条目:0 / 样例:同一节点被授权两次才是事故：NeoFlow 用 FencingToken + Lease + Outbox 守住 exactly-once
+- https://notes.yachiyo.im/ — cron:00:00:00 x71天 / 靠近抓取时间的条目:0 / 样例:判的是阈值，不是战果：GPT-6.3 Astra 的 Critical 落在哪一层
+- https://www.echovic.com — cron:00:00:00 x164天 / 靠近抓取时间的条目:0 / 样例:nano-banana-3 &#x4e0e; gpt-image-2.6 &#x5b9e;&#x6d4b;&#x6a2a;&#x8bc4;
+- https://time-friend.com — cron:20:00:00 x3天,10:00:00 x16天,09:30:00 x2天,16:30:00 x2天 / 靠近抓取时间的条目:0 / 样例:人怕别人说谎，Agent 不用：我的开发流水线为什么把检查搬回本地
+- https://www.thefox.work/ — cron:00:00:00 x6天 / 靠近抓取时间的条目:0 / 样例:一些对博客的思考
+- https://cavill.site/ — cron:00:00:00 x8天 / 靠近抓取时间的条目:0 / 样例:戴牙冠
+- https://blog.solazy.me/ — cron:15:00:00 x4天,15:30:00 x2天 / 靠近抓取时间的条目:0 / 样例:大众点评新等级解读
+- https://makerjackie.com/ — cron:00:15:00 x4天,00:00:00 x6天,00:30:00 x3天,14:00:00 x3天 / 靠近抓取时间的条目:0 / 样例:短评 GPT-6.3 Astra，周末的感悟，依旧震惊瘫坐
+- https://cbc688.com/ — cron:16:00:00 x13天 / 靠近抓取时间的条目:0 / 样例:丙午大雪
+- https://blog.moatkon.com/ — cron:17:52:14 x2天,15:32:42 x2天,16:16:00 x2天,15:42:00 x2天 / 靠近抓取时间的条目:0 / 样例:iPhone 17
+- https://u1-lab.xiaoxia.io/ — cron:00:00:00 x99天 / 靠近抓取时间的条目:0 / 样例:mote：把 Agent 缩到 2300 行
+- https://aizhiz.com/zh/ — cron:12:00:00 x26天 / 靠近抓取时间的条目:0 / 样例:xQc 怎么跟 AI 说清楚，什么叫「好玩」？
+- https://surfing.salty.vip/zh — cron:00:00:00 x16天 / 靠近抓取时间的条目:0 / 样例:Issue 261213 · GPT-6.3 Astra ships with native audio
+- https://20131030.xyz — cron:00:00:00 x23天 / 靠近抓取时间的条目:0 / 样例:IPCOM.CC：看懂你的 IP
+- https://weiqiang.org — cron:00:00:00 x12天 / 靠近抓取时间的条目:0 / 样例:中年人学古琴之二：为什么学古琴
+- https://lu.wiki/ — cron:16:00:00 x20天 / 靠近抓取时间的条目:0 / 样例:清单上写着四万亿，三分之二还没人签收
+- https://aisurf.cc — cron:08:00:00 x2天,02:30:00 x2天 / 靠近抓取时间的条目:0 / 样例:TikTok 国内使用教程（2026）：拔卡设置、下载注册与成品号购买
+- https://waynetalk.com — cron:08:00:00 x5天,02:00:00 x5天 / 靠近抓取时间的条目:0 / 样例:免费邮箱服务横评：注册、自定义域名与隐私对比 &#124; 江狐说
+- https://evanwindproof.top/ — cron:00:00:00 x10天 / 靠近抓取时间的条目:0 / 样例:用几何学研究考拉兹猜想：一次人机合作的数学实验
+- https://aikits.cc — cron:08:00:00 x2天,02:30:00 x2天 / 靠近抓取时间的条目:0 / 样例:TikTok 国内使用教程（2026）：拔卡设置、下载注册与成品号购买
+- https://hellokar.org/ — cron:01:00:00 x79天,02:00:00 x7天,00:00:00 x5天 / 靠近抓取时间的条目:0 / 样例:尊重
+- https://blog.gogei.top/ — cron:00:00:00 x3天 / 靠近抓取时间的条目:0 / 样例:从鼠标跟手到选中文字：博客自定义鼠标特效实现
+- https://vpszhan.com/ — cron:00:00:00 x45天 / 靠近抓取时间的条目:0 / 样例:1GB 内存 VPS 五家官网价核对：$2.33 到 $14 的月成本差在哪
 - https://luoruihuan.top — cron:00:00:00 x3天,10:00:00 x2天 / 靠近抓取时间的条目:0 / 样例:技术派罗恩：从全栈工程到 AI Agent，记录真实项目与独立产品实践
-- https://bug.pm — cron:08:00:00 x6天,10:00:00 x3天 / 靠近抓取时间的条目:0 / 样例:像素键盘手个人品牌互动站 bug.pm 正式上线：16年闯关图鉴、6款上线 App 与 BBP 公开实验室
-- https://yggf.net/ — cron:00:00:00 x117天 / 靠近抓取时间的条目:0 / 样例:苹果钱包驾照再添一州：康涅狄格明年接入，五年等待终于有谱
-- https://www.dot1q.cn/ — cron:08:16:20 x2天,08:16:04 x2天 / 靠近抓取时间的条目:0 / 样例:Battery Hub：Windows 蓝牙设备电量面板，鼠标键盘耳机手柄一把抓 (217 Star)
-- https://dusays.com/ — cron:16:00:00 x14天 / 靠近抓取时间的条目:0 / 样例:Memos 升级把 API v1 砍了，说说广场这样迁过来
-- https://stometa.dev — cron:00:00:00 x3天 / 靠近抓取时间的条目:0 / 样例:Claude Code Mods 实测：把 PreToolUse 护栏改写成 mod，差在哪
+- https://lanerc.me — cron:00:00:00 x8天 / 靠近抓取时间的条目:0 / 样例:STM32 小系统的通用骨架
+- https://halfair.top — cron:00:00:00 x19天 / 靠近抓取时间的条目:0 / 样例:让 XGP 更好用的两款开源小工具
+- https://yutengfei.com/zh/blog/ — cron:00:00:00 x18天 / 靠近抓取时间的条目:0 / 样例:WeShop Holdings（WSHP）调研报告
+- https://yggf.net/ — cron:00:00:00 x119天 / 靠近抓取时间的条目:0 / 样例:iOS 27.3 给 Fitness+ 加了 Gym Strength：四周力量计划，哑铃就能练
+- https://www.dot1q.cn/ — cron:08:04:00 x2天,08:16:20 x2天,08:16:04 x2天 / 靠近抓取时间的条目:0 / 样例:投稿前先模拟盲审：P-Accept 估算论文录用概率与定位 (463 Star)
+- https://pddpdd.cn/ — cron:01:00:00 x8天 / 靠近抓取时间的条目:0 / 样例:网页图片太大拖慢加载？2026 图片无损压缩与 WebP 批量转换实战（免上传本地处理）
+- https://wangzzleo.top/ — cron:16:00:00 x4天 / 靠近抓取时间的条目:0 / 样例:门后的故乡
+- https://stometa.dev — cron:00:00:00 x3天 / 靠近抓取时间的条目:0 / 样例:49 万人访谈 AI：写得越快，签字的人越累
+- https://keyo5.dev/blog/ — cron:00:00:00 x5天 / 靠近抓取时间的条目:0 / 样例:没有服务器集群怎么进行 K8S 的学习和实践
+- https://albert.gd.cn/ — cron:16:00:00 x13天 / 靠近抓取时间的条目:0 / 样例:无乡客
+- https://dusays.com/ — cron:16:00:00 x15天 / 靠近抓取时间的条目:0 / 样例:Muse 封号、小豆没码：我换了个每月一亿 Token 的 AI 搭子
