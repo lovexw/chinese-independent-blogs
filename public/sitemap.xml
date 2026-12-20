@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://list.bloghao.com/</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://list.bloghao.com/submit.html</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://list.bloghao.com/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://list.bloghao.com/submit.html</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://blog.xiaowuleyi.com/</loc><lastmod>2026-10-10</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://blog.t9t.io</loc><lastmod>2025-11-21</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.ruanyifeng.com/blog/</loc><lastmod>2026-10-08</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -183,7 +183,6 @@
   <url><loc>https://oldj.net</loc><lastmod>2026-09-21</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.hwdef.org/</loc><lastmod>2025-05-02</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>http://blog.zhouyiran.link/</loc><lastmod>2026-09-17</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://shen.bioitee.com</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://blog.guowenfh.com/</loc><lastmod>2021-03-06</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://huiweishijie.com</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.itbob.cn/</loc><lastmod>2023-05-04</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -469,7 +468,6 @@
   <url><loc>https://www.eluyee.com/</loc><lastmod>2026-07-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://vim0.com/</loc><lastmod>2026-08-29</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://sanzo.top/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://hellodk.cn</loc><lastmod>2026-10-08</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.7gugu.com</loc><lastmod>2026-10-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://xiaotaoguo.com</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.bodunhu.com/blog/</loc><lastmod>2026-01-19</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -498,7 +496,7 @@
   <url><loc>https://dianjiaogit.github.io/</loc><lastmod>2023-05-26</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://imzhanghao.com/</loc><lastmod>2026-08-03</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.zhukang.tech/</loc><lastmod>2022-04-05</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://lowin.li/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://lowin.li/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://hocassian.cn/</loc><lastmod>2026-10-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://woodloch.blog/</loc><lastmod>2026-10-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://imzl.com/</loc><lastmod>2026-09-17</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -575,7 +573,7 @@
   <url><loc>https://xieguanglei.github.io</loc><lastmod>2025-08-21</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://w.toomore.us</loc><lastmod>2025-08-07</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.whexy.com</loc><lastmod>2026-08-07</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>http://iccat.cn/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>http://iccat.cn/</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://shinekid.com/</loc><lastmod>2026-10-06</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zincnode.com</loc><lastmod>2022-02-05</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://noicdi.com/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -875,13 +873,13 @@
   <url><loc>https://www.lipijin.com/</loc><lastmod>2024-08-26</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://1q43.blog</loc><lastmod>2026-08-31</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.helloseraphine.top/</loc><lastmod>2025-11-24</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://dongjunke.cn</loc><lastmod>2026-08-06</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://dongjunke.cn/</loc><lastmod>2026-08-06</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://mengke.me</loc><lastmod>2026-09-24</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://dbwu.tech</loc><lastmod>2024-04-01</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.wangdu.site</loc><lastmod>2026-10-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.demochen.com/</loc><lastmod>2026-08-27</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://ivanli.cc/</loc><lastmod>2026-10-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://nemo.cool/</loc><lastmod>2026-08-23</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://blog.nemo.cool/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.fallrain.cn/</loc><lastmod>2026-06-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://smj.im</loc><lastmod>2023-08-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://liduos.com/</loc><lastmod>2026-10-04</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -959,7 +957,6 @@
   <url><loc>https://www.xlabs.club</loc><lastmod>2025-11-25</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://howiehz.top/</loc><lastmod>2026-10-07</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zodream.cn/</loc><lastmod>2026-01-16</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.dao.js.cn/</loc><lastmod>2026-09-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://bestcoder.cn</loc><lastmod>2026-10-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://tcmiku.github.io/</loc><lastmod>2025-04-28</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>http://www.lter.space/</loc><lastmod>2026-08-15</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -986,7 +983,7 @@
   <url><loc>https://blog.reincarnatey.net/</loc><lastmod>2026-04-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://kerrynotes.com/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://blog.yasking.org/</loc><lastmod>2026-10-08</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.ruanchaomin.com/</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.ruanchaomin.com/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.zair.top/</loc><lastmod>2025-11-28</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://razeen.me</loc><lastmod>2026-10-08</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.qs5.org/</loc><lastmod>2026-10-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -1039,7 +1036,7 @@
   <url><loc>https://forcheetah.github.io/</loc><lastmod>2026-09-25</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://kangaroogao.com/</loc><lastmod>2026-10-09</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://blog.mountaye.com</loc><lastmod>2026-09-18</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://blog.waistu.com</loc><lastmod>2026-04-07</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://waistu.com/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://cxy0714.github.io/</loc><lastmod>2026-09-23</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://blog.liushen.fun</loc><lastmod>2026-09-09</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://peter267.github.io</loc><lastmod>2026-08-17</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -1066,7 +1063,7 @@
   <url><loc>https://blog.verdant.ee/</loc><lastmod>2026-10-06</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://dailyminz.org</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://blog.watermelonabc.top</loc><lastmod>2026-10-07</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://unixetc.com/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://unixetc.com/</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://blog.0xd00.com/</loc><lastmod>2026-04-16</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://brimflow.xyz</loc><lastmod>2026-10-10</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.changsun.work/</loc><lastmod>2025-08-22</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -1151,8 +1148,6 @@
   <url><loc>https://keggin.tech/</loc><lastmod>2026-06-08</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://blog.sxizhuo.cn/</loc><lastmod>2026-01-15</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://blog.liua.us.ci/</loc><lastmod>2026-06-01</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://coderlog.net/</loc><lastmod>2026-10-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.rsnocsi.cn/</loc><lastmod>2026-10-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://wmhwiki.cn/</loc><lastmod>2026-09-28</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://victor42.eth.limo</loc><lastmod>2026-10-09</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://ryanuo.cc</loc><lastmod>2026-10-02</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -1273,13 +1268,13 @@
   <url><loc>https://www.voidking.com/</loc><lastmod>2026-11-02</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>http://www.ccgxk.com/</loc><lastmod>2026-11-01</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://ftz.is-a.dev/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://blog.leesaitool.com</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://blog.leesaitool.com</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.ranjl.cn/</loc><lastmod>2026-10-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://blog.mws.rocks/</loc><lastmod>2026-04-01</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.5al.top/</loc><lastmod>2026-10-09</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://moyu.blog/</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://popsite.cn/</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.shuijingwanwq.com/</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://moyu.blog/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://popsite.cn/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.shuijingwanwq.com/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://varzy.me</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://gaoyu.me</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://blog.august.hk</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -1289,30 +1284,29 @@
   <url><loc>https://hencte.top</loc><lastmod>2026-11-04</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://elliothu.me/blog/zh</loc><lastmod>2026-10-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://kokorotsuki.com</loc><lastmod>2026-10-21</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://anymesgs.com/</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://canyuda.top/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://u1-lab.xiaoxia.io/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://anymesgs.com/</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://canyuda.top/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://u1-lab.xiaoxia.io/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://2019527.xyz/</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://blog.xiaohanys.top/</loc><lastmod>2026-11-17</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://blog.qizhen.xyz</loc><lastmod>2026-11-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://gim.ink/</loc><lastmod>2026-06-02</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://yujianrx.top/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://yujianrx.top/</loc><lastmod>2026-11-19</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.zmrenwu.com</loc><lastmod>2026-09-09</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://greatdk.com</loc><lastmod>2026-07-02</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.congcong.us</loc><lastmod>2026-03-05</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.chancel.me/</loc><lastmod>2026-10-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://atin.asia</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://controlnet.space/</loc><lastmod>2026-10-03</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://sjdhome.com/blog/</loc><lastmod>2026-08-08</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://blog.twomelon.com</loc><lastmod>2026-09-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zzhx.cc/</loc><lastmod>2026-04-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://warpnav.com/newsblog</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://warpnav.com/newsblog</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://aizhiz.com/zh/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.kzzxisgod.top</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://shilongzai.com</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://shilongzai.com</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://mukunjin.com</loc><lastmod>2026-11-14</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://kkuk.dev</loc><lastmod>2026-10-18</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://blog.wordtk.com/</loc><lastmod>2026-10-28</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://blog.wordtk.com/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.techug.com</loc><lastmod>2026-05-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.liesauer.net/</loc><lastmod>2026-09-30</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.bbbbchan.com/</loc><lastmod>2022-09-21</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -1329,9 +1323,9 @@
   <url><loc>https://acmic.top/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://naive514.top</loc><lastmod>2026-04-10</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.fengcan.net</loc><lastmod>2026-10-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://surfing.salty.vip/zh</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://surfing.salty.vip/zh</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://justgoidea.com/</loc><lastmod>2026-09-19</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://koukyo.site/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://koukyo.site/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://wusanle.fun</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.fufu520.cn/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://mizore.blog/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -1342,23 +1336,23 @@
   <url><loc>https://surmon.me</loc><lastmod>2026-10-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://yongchin.xyz</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.ikxin.com/</loc><lastmod>2026-09-16</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://202271.xyz/</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://202271.xyz/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://imzh.me/</loc><lastmod>2025-03-07</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://farer.org</loc><lastmod>2026-09-22</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>http://bolaxious.fun/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.boris1993.com/</loc><lastmod>2026-10-22</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://deanchen.me/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://vioulo.com/</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://vioulo.com/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://opengeo.page/</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://getgiffgaff.com/blog/</loc><lastmod>2026-11-10</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://vpslu.com/</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://vpslu.com/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://jiye.funcun.top/</loc><lastmod>2026-11-09</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://pens.me</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://weiqiang.org</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://pens.me</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://weiqiang.org</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://antonailog.com</loc><lastmod>2026-11-02</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://luoruihuan.top</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://luoruihuan.top</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://20131030.xyz</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://lu.wiki/</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://lu.wiki/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>http://www.shuizilong.com/house</loc><lastmod>2026-06-05</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://ourai.ws/</loc><lastmod>2026-10-10</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://imhan.cn/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -1369,16 +1363,15 @@
   <url><loc>https://blog.kawabatayasunari.com/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://blog.acesheep.com/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://blog.l3zc.com/</loc><lastmod>2026-09-25</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://aisurf.cc</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://aisurf.cc</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://off-beat.cn</loc><lastmod>2026-11-12</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://103000.vip</loc><lastmod>2026-11-27</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://wznmickey.com</loc><lastmod>2026-10-30</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://blog.zjackie.ink</loc><lastmod>2026-11-12</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.io.hk.cn/</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://waynetalk.com</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://waynetalk.com</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://wxhboy.cn</loc><lastmod>2026-11-12</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://catsmind.cn</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://xn--9myv52d.xn--udsye.art/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://xn--9myv52d.xn--udsye.art/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://blook.lovestoblog.com/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://ikangjia.cn</loc><lastmod>2026-10-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://wuwei.fun</loc><lastmod>2026-10-28</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -1390,17 +1383,17 @@
   <url><loc>https://garymeng.com/</loc><lastmod>2026-06-26</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zyzhang.com</loc><lastmod>2026-01-12</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://writings.sh/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://aikits.cc</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://evanwindproof.top/</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://blog.srprolin.com/</loc><lastmod>2026-11-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://blog.gogei.top/</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://aikits.cc</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://evanwindproof.top/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://blog.srprolin.com/</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://blog.gogei.top/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://benx.ai/blog/</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://blog.muyuzhong.xyz/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://hellokar.org/</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.dot1q.cn/</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.apple-lab.cn/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://vpszhan.com/</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://yutengfei.com/zh/blog/</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://hellokar.org/</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.dot1q.cn/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.apple-lab.cn/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://vpszhan.com/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://yutengfei.com/zh/blog/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://lanerc.me</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://jansora.com/home/introduction</loc><lastmod>2026-09-29</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.emperinter.info</loc><lastmod>2026-05-25</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -1412,26 +1405,26 @@
   <url><loc>https://www.nuan1145.eu.cc/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://halfair.top</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.honglonglong.com/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.nnnnzs.cn/</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>http://www.jikegang.com/</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.nnnnzs.cn/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>http://www.jikegang.com/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://note.noxussj.top</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://blog.imuxuan.com</loc><lastmod>2026-11-27</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://blog.neoluminos.net/</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://essay.ink/ironben</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://corvo.myseu.cn/</loc><lastmod>2026-10-27</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://zoe.im</loc><lastmod>2026-11-04</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://stometa.dev</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://bug.pm</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://yggf.net/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://stometa.dev</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://bug.pm</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://yggf.net/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://photoghenry.wordpress.com/</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://blog.dimtide.com/</loc><lastmod>2026-11-09</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://eduardoqian.com/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://hulatu.com/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://likeit.dev</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://likeit.dev</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.lymanli.com/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>http://www.jdon.com/</loc><lastmod>2026-10-11</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://tsanfer.com/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.ybusad.com</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>http://ybusad.com/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://jalenz.cn/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://xiaozhu.dev</loc><lastmod>2026-10-07</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://tingfei.space/</loc><lastmod>2026-10-07</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -1442,17 +1435,68 @@
   <url><loc>https://yangk.net/blog/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://fravilion.top</loc><lastmod>2026-09-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://tinkerlog.dpdns.org/</loc><lastmod>2026-11-19</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://blog.fantasticmao.cn</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://claudeu.com/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://blog.fantasticmao.cn</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://claudeu.com/</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://qi-blog.win/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://pddpdd.cn/</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://bitsflow.org/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://pddpdd.cn/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://bitsflow.org/</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://keyo5.dev/blog/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://wangzzleo.top/</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://saber2pr.top/zh/</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://blog.jxihub.cn</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://saber2pr.top/zh/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://blog.jxihub.cn</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.harries.blog/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://blog.oomecho.cn/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://albert.gd.cn/</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://blog.83955506.xyz/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://albert.gd.cn/</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://blog.83955506.xyz/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://yjalifebook.com/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://qq52o.me/</loc><lastmod>2026-09-21</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://blog.fyun.org</loc><lastmod>2026-02-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>http://codeinchinese.com/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://wener.me/</loc><lastmod>2026-10-10</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://yangxuan.ai</loc><lastmod>2026-06-15</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.superdaniel.cn</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://are.ink/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://blog.fgx0.cn/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://blog.phdhhan.cv/</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.geedea.pro/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.irubik.cn/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.pystone.net/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://little-know.com/</loc><lastmod>2024-05-31</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://bluepika.life/</loc><lastmod>2026-11-19</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://blog.dylanwu.space/</loc><lastmod>2025-01-21</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://alexhsu.com/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.lhooq.life/</loc><lastmod>2026-07-30</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://emptystack.top/</loc><lastmod>2026-11-24</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://nelsonboss.ink/</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://atpx.com/</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://brocalife.com/</loc><lastmod>2026-11-16</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://blog.skk.moe/</loc><lastmod>2026-11-17</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://blog.dyron503.com/</loc><lastmod>2026-06-19</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://blog.hhpeng.org/</loc><lastmod>2025-02-17</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://yuuikic.com/</loc><lastmod>2026-10-05</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.javis.me/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://liujiacai.net/</loc><lastmod>2026-10-27</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://v1sta.xyz/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://rebel1725.codeberg.page/blog/zh/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://lofilog.com/</loc><lastmod>2025-12-30</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://yumieko.kikowiwu.com/</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://l3on.site/</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.shutgnblink.blog/</loc><lastmod>2025-09-26</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://bioez.xyz/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://cyrus19.cc/</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.ntiy.com/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goldenriver.site/</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://memozine.me/</loc><lastmod>2025-11-15</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://ttio.cc/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://blog.southfox.me/</loc><lastmod>2026-11-18</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://blog.bxaw.name/</loc><lastmod>2026-11-08</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://leehenry.top/</loc><lastmod>2026-08-28</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://blog.polebug.com/</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://sanlun.bike/</loc><lastmod>2026-10-19</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://blog.konata.vip/</loc><lastmod>2026-07-10</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.tianxianzi.me/</loc><lastmod>2026-08-24</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://jesor.me/</loc><lastmod>2026-11-18</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://yukihane.work/</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://tobyqin.cn/</loc><lastmod>2026-11-21</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.sakurakugu.com</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
 </urlset>

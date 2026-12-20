@@ -180,7 +180,6 @@ HUHUHANG, https://huhuhang.com/, https://huhuhang.com/feed, 机器学习; 应用
 oldj's blog, https://oldj.net, https://oldj.net/feed, 编程; 写作; 以及涂鸦
 以梦喂马, https://www.hwdef.org/, https://www.hwdef.org/index.xml, 编程; 随笔; k8s; golang
 Yiran's Blog, http://blog.zhouyiran.link/, http://blog.zhouyiran.link/atom.xml, 编程; Linux
-沈维燕的个人博客, https://shen.bioitee.com, , 生物信息学; IT; 编程
 三省吾身丶丶, https://blog.guowenfh.com/, https://blog.guowenfh.com/atom.xml, 编程; 前端; 随笔
 回未视戒, https://huiweishijie.com, https://huiweishijie.com/feed.xml, 设计; 读书; 日记
 ITBOB'S BLOG, https://www.itbob.cn/, https://www.itbob.cn/atom.xml, 编程; Python; 爬虫; 数据分析
@@ -466,7 +465,6 @@ Surager Blog, https://surager.pub/, https://surager.pub/feed.xml, 安全; 生活
 Eluyee个人博客, https://www.eluyee.com/, https://www.eluyee.com/feed/, 跨境支付; 虚拟卡; 亚马逊
 咸糖的博客, https://vim0.com/, https://vim0.com/index.xml, 编程; 理财; 想法
 Sanzo's Blog, https://sanzo.top/, https://sanzo.top/atom.xml, 编程; 技术; 生活
-Allen Hua 的网络博客, https://hellodk.cn, https://hellodk.cn/feed/, 编程; Linux; 后端; 网络; 随笔; 生活
 7gugu's Blog, https://www.7gugu.com, https://7gugu.com/index.php/feed/, 编程; 前端; 随笔; 生活
 XTAO's Tech Blog, https://xiaotaoguo.com, , 编程; 技术; 自动驾驶; 机器人
 std::bodun::blog, https://www.bodunhu.com/blog/, https://www.bodunhu.com/blog/index.xml, Linux; OS; 网络; 理论; Programming; Others
@@ -872,13 +870,13 @@ FKY&JYQ, https://blog.fkynjyq.com, https://blog.fkynjyq.com/feed, 随笔; 技术
 菜皮日记, https://www.lipijin.com/, https://www.lipijin.com/rss, 编程; 读书; 随笔; 摄影; 做饭; 生活
 虹线, https://1q43.blog, https://1q43.blog/feed, 商业; 社科; 科技; 生活
 Seraphineの小窝, https://www.helloseraphine.top/, https://www.helloseraphine.top/atom.xml, 编程; 生活; 学习; 机器学习; 微软天坑
-东评西就, https://dongjunke.cn, https://dongjunke.cn/atom.xml, 社交媒体; 科技互联网; 思考; 读书; 随笔; 分享
+东评西就, https://dongjunke.cn/, https://dongjunke.cn/atom.xml, 社交媒体; 科技互联网; 思考; 读书; 随笔; 分享
 Ke's blog, https://mengke.me, https://mengke.me/feed.xml, 技术; 生活; 笔记
 蛮荆, https://dbwu.tech, https://dbwu.tech/index.xml, Go 语言; 云原生; CS 基础理论和软件
 文武科技柜, https://www.wangdu.site, https://www.wangdu.site/feed, 编程; 软件; 随笔; 生活; 前端
 特立独行的异类, https://www.demochen.com/, https://www.demochen.com/atom.xml, 阅读与思考; 效率与工具; 生活与成长
 Ivan's blog, https://ivanli.cc/, https://ivanli.cc/atom.xml, 编程; Web; 硬件; 全栈
-Nemo, https://nemo.cool/, https://nemo.cool/rss, 机器人; 技术; 生活; 随笔
+Nemo, https://blog.nemo.cool/, https://nemo.cool/rss, 机器人; 技术; 生活; 随笔
 秋雨 De Blog, https://www.fallrain.cn/, https://www.fallrain.cn/?feed=rss2, 编程; 后端; 技术; 分享
 方寸之间, https://smj.im, https://smj.im/rss.xml, Linux; 后端; 技术; 笔记
 莫尔索, https://liduos.com/, https://liduos.com/atom.xml, Python; SDN; 读书笔记; LLM应用开发
@@ -956,7 +954,6 @@ Shaun's Space, https://cniter.github.io, https://cniter.github.io/atom.xml, 技�
 卫星实验室, https://www.xlabs.club, https://www.xlabs.club/index.xml, 编程; 科技; 云原生; Java
 皓子的小站, https://howiehz.top/, https://howiehz.top/rss.xml, 技术; 编程; 开源; 前端; 后端; 日常; 随笔; 生活; 杂谈; Python; 分享
 ZoDream's Blog, https://zodream.cn/, https://zodream.cn/blog/rss, 编程; 开源; 全栈
-懋和道人, https://www.dao.js.cn/, https://blog.dao.js.cn/atom.xml, 李至臣; 李懋和; 南通道士; 风水; 家居风水; 住宅风水
 顶尖研发的个人博客, https://bestcoder.cn, https://bestcoder.cn/feed, 日常; 随笔; 技术
 tcmiku的档案库, https://tcmiku.github.io/, , 编程; 随笔; 教程; python
 LT-Space, http://www.lter.space/, https://lter.space/rss.xml, 编程; 随笔; 教程
@@ -1036,7 +1033,7 @@ Evan, https://evan.xin, https://evan.xin/feed, 生活
 暮冬Z羡慕的博客, https://forcheetah.github.io/, https://forcheetah.github.io/atom.xml, AI编译; 计算加速
 Maohang Gao's Blog, https://kangaroogao.com/, https://kangaroogao.com/atom.xml, 游记; 读书笔记; 随笔
 阿掖山·博客, https://blog.mountaye.com, https://blog.mountaye.com/feed.xml, 物理; 生物; 编程; 摄影; 历史
-二歪同学, https://blog.waistu.com, https://blog.waistu.com/rss.xml, 数码; 科技; 生活; 教程
+二歪同学, https://waistu.com/, https://blog.waistu.com/rss.xml, 数码; 科技; 生活; 教程
 陈星宇的主页, https://cxy0714.github.io/, https://cxy0714.github.io/index.xml, 统计学; 随笔
 清羽飞扬, https://blog.liushen.fun, https://blog.liushen.fun/atom.xml, 技术; 生活; 随笔; 记录
 Peter267, https://peter267.github.io, https://peter267.github.io/atom.xml, 生活; 技术; 教程; AIGC
@@ -1148,8 +1145,6 @@ AI学习日记, https://livk30.github.io/, https://livk30.github.io/rss.xml, AI;
 keggin's blog, https://keggin.tech/, https://keggin.tech/rss.xml, 编程; Linux; 数模; 逆向
 BWYLBT Blog, https://blog.sxizhuo.cn/, https://blog.sxizhuo.cn/rss/feed.xml, 编程; AI; 随笔; 技术
 LX blog, https://blog.liua.us.ci/, https://blog.liua.us.ci/rss.xml, 编程; AI; 生活
-码录集（CoderLog）, https://coderlog.net/, https://coderlog.net/rss.xml, 编程; AI; C#; .NET; 全栈
-Abyss的小屋, https://www.rsnocsi.cn/, https://www.rsnocsi.cn/rss, AI; 技术; 生活; 随笔
 wmhwiki, https://wmhwiki.cn/, https://wmhwiki.cn/rss.xml, 技术; 生活
 Victor42, https://victor42.eth.limo, https://victor42.eth.limo/index.xml, 科学; 数据分析; 设计; 游记; 开发者
 RYANUO的博客, https://ryanuo.cc, https://ryanuo.cc/sitemap.xml, 编程; 嵌入式; 前端; AI; 开源
@@ -1293,10 +1288,9 @@ Tony's Lab, https://u1-lab.xiaoxia.io/, https://u1-lab.xiaoxia.io/feed.xml, AI; 
 晓光的个人博客, https://blog.xiaohanys.top/, https://blog.xiaohanys.top/atom.xml, 生物信息知识库; 编程; 前端; 网站搭建; 人工智能; AI
 凡人琐忆, https://blog.qizhen.xyz, https://blog.qizhen.xyz/rss.xml, 编程; 读书; 历史; 随笔
 Gim's Ink, https://gim.ink/, https://gim.ink/api/blog/rss, 编程; 随笔
-预见之旅, https://yujianrx.top/, , 餐饮数字化; AI; 项目管理; 独立开发; 生活
+预见之旅, https://yujianrx.top/, https://yujianrx.top/rss.xml, 餐饮数字化; AI; 项目管理; 独立开发; 生活
 追梦人物的博客, https://www.zmrenwu.com, https://www.zmrenwu.com/rss.xml, 编程
 王登科-DK博客, https://greatdk.com, https://greatdk.com/feed, 编程; 创业
-司马他, https://www.congcong.us, https://www.congcong.us/feed, 生活; 随笔; 编程
 Chancel's blog, https://www.chancel.me/, https://www.chancel.me/rest/api/v1/feed, 技术; 编程; 网络
 atin的个人小站, https://atin.asia, https://atin.asia/rss.xml, 技术; 独立开发; 生活; Android
 ControlNet Blog, https://controlnet.space/, https://controlnet.space/atom.xml, 编程; 技术; 笔记
@@ -1370,7 +1364,6 @@ AI 冲浪指南, https://aisurf.cc, https://aisurf.cc/rss.xml, AI; 教程; 网�
 Off-Beat, https://off-beat.cn, https://off-beat.cn/index.xml, 随笔; 读书; 音乐; 生活
 绘念の窝, https://103000.vip, https://103000.vip/feed.xml, 读书; 随笔; 游戏; 旅行
 静静的小窝, https://wznmickey.com, https://wznmickey.com/rss2.xml, 编程; 算法; 生活; 随笔
-0x1 ZeroINK, https://blog.zjackie.ink, https://blog.zjackie.ink/zh/index.xml, 加密货币; 区块链; 安全; 研究; 编程; 技术; 隐私; 开源
 牢废物的博客, https://www.io.hk.cn/, https://www.io.hk.cn/rss.xml, 编程; 技术; 工具; 日常
 江狐说 WayneTalk - 开源软件、AI 应用与实用工具教程, https://waynetalk.com, https://waynetalk.com/feed/, 技术; 开源; AI; 工具; 教程
 Wuxh · 吴小红, https://wxhboy.cn, https://wxhboy.cn/feed.xml, 技术; 前端; 随笔
@@ -1428,7 +1421,7 @@ Latent Grove · 潜野, https://blog.dimtide.com/, https://blog.dimtide.com/rss.
 Lyman's Blog, https://www.lymanli.com/, , 独立开发; 编程; AI
 解道jdon.com, http://www.jdon.com/, https://www.jdon.com/jivejdon/rss, 编程
 Tsanfer's Blog, https://tsanfer.com/, , 编程; 技术
-骁之屋 - 孙天骁的随身记录个人网站, https://www.ybusad.com, https://www.ybusad.com/rss, 生活; 随记; 技术; 思考
+骁之屋 - 孙天骁的随身记录个人网站, http://ybusad.com/, https://www.ybusad.com/rss, 生活; 随记; 技术; 思考
 Jalen, https://jalenz.cn/, https://jalenz.cn/atom.xml, 算法; 生活; 折腾
 小猪, https://xiaozhu.dev, https://xiaozhu.dev/index.xml, 技术; 编程; 前端; 学习
 Fat Blog - 挺肥的博客, https://tingfei.space/, https://tingfei.space/index.xml, 区块链; 科幻; Rust; 美食
@@ -1452,3 +1445,54 @@ Harries Blog™, https://www.harries.blog/, https://www.harries.blog/feed, 编�
 OOMEcho 的博客, https://blog.oomecho.cn/, https://blog.oomecho.cn/blog/rss.xml, 编程; 独立开发; 随笔
 Albert Yang, https://albert.gd.cn/, https://albert.gd.cn/rss.xml, 随笔; 技术; 设计; 人文; 思考
 楠神的blog, https://blog.83955506.xyz/, https://blog.83955506.xyz/atom.xml, 电商; AI; 技术; 生活
+不点语书, https://yjalifebook.com/, https://yjalifebook.com/feed/, 这里是不点语书，一块「思考」的自留地。
+沈唁志, https://qq52o.me/, https://qq52o.me/feed, 编程; 后端; 技术; 随笔
+ZhensJoke 飞云算, https://blog.fyun.org, https://blog.fyun.org/feed, 编程; 生活; 折腾
+用中文编程, http://codeinchinese.com/, http://codeinchinese.com/feed.xml, 生活
+Wener's Live & Life, https://wener.me/, https://wener.me/story/rss.xml, 生活; 技术; 编程; 文化; 杂谈; 架构; 设计; 笔记
+杨轩的博客:AI×投资实盘记录, https://yangxuan.ai, https://yangxuan.ai/feed/, AI; 投资; 量化
+Daniel的博客, https://www.superdaniel.cn, https://www.superdaniel.cn/rss.xml, 产品经理; 供应链; 财税合规; 独立开发; 读书; 随笔
+述尔 - 一个产品经理的碎碎念, https://are.ink/, https://are.ink/feed.xml, 产品经理; AI; 随笔; 生活; 读书笔记
+Fgaoxing的博客, https://blog.fgx0.cn/, https://blog.fgx0.cn/atom.xml, 技术; 开源; 随笔; 笔记
+摄影流水账, https://blog.phdhhan.cv/, https://blog.phdhhan.cv/feed/, 摄影
+极客死亡计划, https://www.geedea.pro/, https://www.geedea.pro/index.xml, 技术; 编程; 随笔; 周刊; 小说; 阅读
+irubik · 魔方与 AI 学习笔记, https://www.irubik.cn/, https://www.irubik.cn/rss.xml, 魔方; 编程; AI
+石心 · 见林知识笔记, https://www.pystone.net/, https://www.pystone.net/atom.xml, 编程; 软件工程; AI; Agent; 独立开发
+一点儿知识, https://little-know.com/, https://little-know.com/feed/, 独立站; 联盟营销; AI; 工具; 笔记
+Bluepikachu, https://bluepika.life/, https://bluepika.life/rss.xml, 设计; 游戏; 数码; 生活; 随笔
+瓠樽, https://blog.dylanwu.space/, https://blog.dylanwu.space/feed.xml, 编程; 技术; 随笔; 文学
+Alex Hsu 徐小翔, https://alexhsu.com/, https://alexhsu.com/rss.xml, 独立开发; 生活; 随笔; 思考
+杜尚此在沙龙, https://www.lhooq.life/, https://lhooq.life/words/index.xml, 随笔; 游戏; 生活; 思考
+空栈顶, https://emptystack.top/, https://emptystack.top/atom.xml, 编程; 技术; 折腾; 随笔; 旅行
+一直游到海水变蓝, https://nelsonboss.ink/, https://nelsonboss.ink/rss.xml, 随笔; 生活; 日常
+atpX, https://atpx.com/, https://atpx.com/feed.xml, 生活; 数码; 随笔; 技术
+夜海行舟, https://brocalife.com/, https://brocalife.com/feed/, 随笔; 生活; 音乐
+Sukka's Blog, https://blog.skk.moe/, https://blog.skk.moe/atom.xml, 编程; 前端; 技术; 网络
+dyron503's, https://blog.dyron503.com/, https://blog.dyron503.com/atom, 游戏; 设计; 编程; 随笔
+H.-H.'s Blog, https://blog.hhpeng.org/, https://blog.hhpeng.org/feed/, 随笔; 生活; 记录
+桜庭夜 杂话铺子, https://yuuikic.com/, https://yuuikic.com/rss.xml, 生活; 随笔; 旅行; 前端
+查令十字街 84 号, https://www.javis.me/, https://www.javis.me/feed/, 生活; 读书; 影视; 旅行
+刘家财的个人网站, https://liujiacai.net/, https://liujiacai.net/index.xml, 编程; 技术; Zig; Linux
+景の域, https://v1sta.xyz/, https://v1sta.xyz/feed/, ACG; 绘画; 日常; 随笔; 技术
+Rebel Zhang 的博客, https://rebel1725.codeberg.page/blog/zh/, https://rebel1725.codeberg.page/blog/zh/index.xml, 编程; Linux; 开源; 技术
+Lofi'Log 低保真日志, https://lofilog.com/, https://lofilog.com/index.xml, 随笔; 生活; 思考; 读书
+明琪的日记, https://yumieko.kikowiwu.com/, https://yumieko.kikowiwu.com/feed.xml, 日记; 随笔; 生活; 思考
+l3on.site, https://l3on.site/, https://l3on.site/feed/, 生活; 随笔; 数码; 思考
+关门说话, https://www.shutgnblink.blog/, https://www.shutgnblink.blog/index.xml, 生活; 旅行; 随笔; 加拿大
+小倪 BioEZ, https://bioez.xyz/, https://bioez.xyz/rss.xml, 随笔; 生活; 文学; 科普
+CC的数字花园, https://cyrus19.cc/, https://cyrus19.cc/feed, 随笔; 生活; 游戏; 二次元
+非理勿试, https://www.ntiy.com/, https://www.ntiy.com/feed, 随笔; 生活; 摄影; 思考
+金色河流, https://goldenriver.site/, https://goldenriver.site/index.xml, 随笔; 生活; 思考; 周刊
+Memozine, https://memozine.me/, https://memozine.me/atom.xml, 随笔; 生活; 读书; 工作
+記緒漂流, https://ttio.cc/, https://ttio.cc/feed.xml, 编程; 技术; 折腾; 随笔
+狐狸反走矣, https://blog.southfox.me/, https://blog.southfox.me/feed.xml, 随笔; 思考; 生活; 技术
+白熊阿丸的小屋, https://blog.bxaw.name/, https://blog.bxaw.name/feed/, 随笔; 生活; 心理
+伏枥之间, https://leehenry.top/, https://leehenry.top/rss.xml, 随笔; 生活; 思考; 工作
+保持思考、等待、斋戒, https://blog.polebug.com/, https://blog.polebug.com/atom.xml, 随笔; 生活; 思考; 工作; AI
+三輪, https://sanlun.bike/, https://sanlun.bike/feed, 生活; 影视; 随笔
+此方方有限公司, https://blog.konata.vip/, https://blog.konata.vip/feed, 生活; AI; 技术; 随笔
+天仙子, https://www.tianxianzi.me/, https://www.tianxianzi.me/index.xml, 生活; 旅行; 读书; 影视; 随笔
+大破进击, https://jesor.me/, https://jesor.me/feed.xml, 游戏; 数码; 科技; 生活; 随笔
+霜刀, https://yukihane.work/, https://yukihane.work/feed.xml, 推理; 读书; 二次元; 随笔
+Practice, https://tobyqin.cn/, https://tobyqin.cn/feed.xml, 编程; 技术; AI; 管理
+Sakurakuguの小窝, https://www.sakurakugu.com, https://www.sakurakugu.com/rss.xml, 编程; 笔记; 生活; 随笔

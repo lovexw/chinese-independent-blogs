@@ -1,11 +1,11 @@
 # 沉睡博客清单（确认 2 年以上未更新）
 
-> 由 `scripts/stale-report.mjs` 于 2026-12-13 生成，每周自动更新。
-> 判定标准：该博客 RSS 中最新一篇文章的时间早于 2024-12-13（距今 2 年前）。
+> 由 `scripts/stale-report.mjs` 于 2026-12-20 生成，每周自动更新。
+> 判定标准：该博客 RSS 中最新一篇文章的时间早于 2024-12-20（距今 2 年前）。
 > 这份清单**不会自动删除**，是否剔除由维护者酌情决定；确认要删的，直接删除 `blogs-original.csv` 对应行即可。
-> 另有 150 个博客没有 RSS 或 feed 中无时间，无法判定更新时间（未列入本清单，站点中显示“更新时间未知”并排在沉睡博客之后）。
+> 另有 151 个博客没有 RSS 或 feed 中无时间，无法判定更新时间（未列入本清单，站点中显示“更新时间未知”并排在沉睡博客之后）。
 
-共 192 个（站点中已自动降低排序优先级并标注 💤）。
+共 196 个（站点中已自动降低排序优先级并标注 💤）。
 
 ## 2016 年
 
@@ -175,6 +175,7 @@
 - [ ] [铁匠's blog](http://blog.fengjx.com/) — 最后更新 2024-05-12
 - [ ] [Ryan' Lab](https://gaoran.cc/) — 最后更新 2024-05-20 ｜ RSS: https://gaoran.cc/feed
 - [ ] [Ryan' Lab](https://blog.gaoran.xyz/) — 最后更新 2024-05-20 ｜ RSS: https://blog.gaoran.xyz/rss/feed.xml
+- [ ] [一点儿知识](https://little-know.com/) — 最后更新 2024-05-31 ｜ RSS: https://little-know.com/feed/
 - [ ] [Fred Wu's Blog](https://persumi.com/u/fredwu) — 最后更新 2024-06-09 ｜ RSS: https://persumi.com/u/fredwu/feed/atom
 - [ ] [易良同学的博客](https://yiliang.site/) — 最后更新 2024-06-10 ｜ RSS: https://yiliang.site/sitemap.xml
 - [ ] [大小碗诗话](https://christianpoet.github.io) — 最后更新 2024-06-11 ｜ RSS: https://christianpoet.github.io/atom.xml
@@ -217,3 +218,6 @@
 - [ ] [Leo's blog](https://leonis.cc) — 最后更新 2024-12-01 ｜ RSS: https://leonis.cc/feed.xml
 - [ ] [刘悦的技术博客](https://v3u.cn) — 最后更新 2024-12-09
 - [ ] [ikeno blog](https://blog.ikeno.top/) — 最后更新 2024-12-13 ｜ RSS: https://blog.ikeno.top/rss.xml
+- [ ] [Ayx 博客](https://imayx.top/) — 最后更新 2024-12-17 ｜ RSS: https://imayx.top/index.xml
+- [ ] [Diff客旅日记](https://diff.im/blog/) — 最后更新 2024-12-20 ｜ RSS: https://diff.im/blog/?feed=rss2
+- [ ] [象帝浮华生](https://www.ahianzhang.com/) — 最后更新 2024-12-20 ｜ RSS: https://www.ahianzhang.com/index.xml
